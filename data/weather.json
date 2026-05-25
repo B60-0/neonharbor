@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "weather": [
+    { "id": "clear", "displayName": "Clear Harbor", "visibilityMultiplier": 1.0, "salesModifier": 1.0, "policeVisibilityModifier": 1.0 },
+    { "id": "light_rain", "displayName": "Light Rain", "visibilityMultiplier": 0.9, "salesModifier": 1.05, "policeVisibilityModifier": 0.9 },
+    { "id": "heavy_rain", "displayName": "Heavy Rain", "visibilityMultiplier": 0.68, "salesModifier": 1.12, "policeVisibilityModifier": 0.72 },
+    { "id": "harbor_mist", "displayName": "Harbor Mist", "visibilityMultiplier": 0.58, "salesModifier": 0.96, "policeVisibilityModifier": 0.65 },
+    { "id": "neon_fog", "displayName": "Neon Fog", "visibilityMultiplier": 0.5, "salesModifier": 1.08, "policeVisibilityModifier": 0.58 },
+    { "id": "heat_glare", "displayName": "Heat Glare", "visibilityMultiplier": 1.08, "salesModifier": 0.94, "policeVisibilityModifier": 1.12 }
+  ]
+}
