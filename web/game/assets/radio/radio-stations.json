@@ -1,0 +1,130 @@
+{
+  "schema": "neon-harbor.radio.stations.v1",
+  "version": 1,
+  "stations": [
+    {
+      "id": "station_nh_tidewire",
+      "displayName": "Tidewire 88.3",
+      "shortName": "Tidewire",
+      "hostId": "dj_talia_reef",
+      "tone": "warm night-shift city guide",
+      "defaultDistrictIds": ["rust_quay", "old_marina", "rainmarket"],
+      "musicProfile": {
+        "genres": ["harbor synth", "soft electro", "low-tempo city pop"],
+        "tempoBpmRange": [82, 116],
+        "energy": "medium",
+        "instrumentation": ["analog pads", "muted drum machines", "bright mallets", "distant bass"]
+      },
+      "scheduleBlocks": [
+        {
+          "id": "tidewire_blue_hour",
+          "localTimeRange": "18:00-22:00",
+          "mood": "commute glow",
+          "playlistTags": ["evening", "wet_streets", "soft_drive"]
+        },
+        {
+          "id": "tidewire_after_midnight",
+          "localTimeRange": "22:00-04:00",
+          "mood": "late harbor signal",
+          "playlistTags": ["night", "fog", "quiet_work"]
+        }
+      ],
+      "stingerIds": ["stinger_tidewire_hour_mark", "stinger_rainmarket_signal"],
+      "barkPoolIds": ["barks_talia_city", "barks_talia_weather"],
+      "contentNotes": ["Original fictional station. No real lyrics or licensed song references."]
+    },
+    {
+      "id": "station_canal9",
+      "displayName": "Canal 9 Dispatch",
+      "shortName": "Canal 9",
+      "hostId": "dj_marco_keyline",
+      "tone": "wry logistics desk with a pulse",
+      "defaultDistrictIds": ["canal_stack", "warehouse_crescent", "glass_ferry"],
+      "musicProfile": {
+        "genres": ["industrial downtempo", "warehouse dub", "machine funk"],
+        "tempoBpmRange": [92, 128],
+        "energy": "steady",
+        "instrumentation": ["sub pulses", "metallic percussion", "tape hiss", "compressed keys"]
+      },
+      "scheduleBlocks": [
+        {
+          "id": "canal9_shift_change",
+          "localTimeRange": "05:00-09:00",
+          "mood": "early freight rhythm",
+          "playlistTags": ["morning", "loading_bays", "low_sun"]
+        },
+        {
+          "id": "canal9_crane_lights",
+          "localTimeRange": "20:00-02:00",
+          "mood": "crane-light stride",
+          "playlistTags": ["night", "industrial", "route_planning"]
+        }
+      ],
+      "stingerIds": ["stinger_canal9_manifest_bell", "stinger_bridge_lift"],
+      "barkPoolIds": ["barks_marco_logistics", "barks_marco_districts"],
+      "contentNotes": ["Logistics flavor remains abstract and non-actionable."]
+    },
+    {
+      "id": "station_moonpool",
+      "displayName": "Moonpool FM",
+      "shortName": "Moonpool",
+      "hostId": "dj_iona_lumen",
+      "tone": "dreamy art-school signal from below street level",
+      "defaultDistrictIds": ["glimmer_lane", "pearldrift", "lantern_steps"],
+      "musicProfile": {
+        "genres": ["ambient jazz", "vapor lounge", "nocturne house"],
+        "tempoBpmRange": [70, 110],
+        "energy": "low",
+        "instrumentation": ["electric piano", "brush kits", "breathy synths", "upright bass samples"]
+      },
+      "scheduleBlocks": [
+        {
+          "id": "moonpool_gallery_open",
+          "localTimeRange": "12:00-18:00",
+          "mood": "rainy gallery drift",
+          "playlistTags": ["day", "interior", "contemplative"]
+        },
+        {
+          "id": "moonpool_tunnel_late",
+          "localTimeRange": "23:00-05:00",
+          "mood": "subway shimmer",
+          "playlistTags": ["late", "underground", "haze"]
+        }
+      ],
+      "stingerIds": ["stinger_moonpool_chime", "stinger_gallery_reverb"],
+      "barkPoolIds": ["barks_iona_art", "barks_iona_late"],
+      "contentNotes": ["All show and track descriptors are invented for Neon Harbor."]
+    },
+    {
+      "id": "station_breakwater_public",
+      "displayName": "Breakwater Public",
+      "shortName": "Breakwater",
+      "hostId": "dj_sam_osprey",
+      "tone": "calm civic announcements and weathered local stories",
+      "defaultDistrictIds": ["civic_isle", "north_ferry", "breakwater_row"],
+      "musicProfile": {
+        "genres": ["local acoustic", "public access synth", "soft documentary beds"],
+        "tempoBpmRange": [60, 96],
+        "energy": "low",
+        "instrumentation": ["clean guitar", "marimba", "field-recorded textures", "gentle pads"]
+      },
+      "scheduleBlocks": [
+        {
+          "id": "breakwater_morning_notice",
+          "localTimeRange": "06:00-10:00",
+          "mood": "municipal morning",
+          "playlistTags": ["morning", "weather", "commute"]
+        },
+        {
+          "id": "breakwater_fogwatch",
+          "localTimeRange": "16:00-20:00",
+          "mood": "fogwatch bulletin",
+          "playlistTags": ["evening", "public_notice", "soft_news"]
+        }
+      ],
+      "stingerIds": ["stinger_breakwater_interval", "stinger_ferry_notice"],
+      "barkPoolIds": ["barks_sam_public", "barks_sam_weather"],
+      "contentNotes": ["Civic flavor only. No real agencies, alerts, or instructions."]
+    }
+  ]
+}

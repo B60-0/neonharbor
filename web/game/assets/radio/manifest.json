@@ -1,0 +1,26 @@
+[
+  {
+    "id": "radio-stations",
+    "file": "radio-stations.json",
+    "title": "Neon Harbor Fictional Radio Station Definitions",
+    "tags": ["radio", "stations", "browser-3d", "fictional"]
+  },
+  {
+    "id": "ambient-loops",
+    "file": "ambient-loops.json",
+    "title": "District Ambient Audio Loop Metadata",
+    "tags": ["audio", "ambient", "loops", "districts"]
+  },
+  {
+    "id": "radio-stingers",
+    "file": "stingers.json",
+    "title": "Radio and World Stinger Metadata",
+    "tags": ["radio", "stingers", "transitions", "fictional"]
+  },
+  {
+    "id": "dj-barks",
+    "file": "dj-barks.json",
+    "title": "DJ Bark Text Pools",
+    "tags": ["radio", "dialogue", "barks", "fictional"]
+  }
+]

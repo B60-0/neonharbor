@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "packId": "neon-harbor-browser-signage-starter",
+  "description": "Fictional neon sign definitions for Neon Harbor browser gameplay scenes.",
+  "units": {
+    "dimensions": "meters",
+    "colors": "hex",
+    "placementTags": "world-builder semantic tags"
+  },
+  "signs": [
+    {
+      "id": "sign-rust-quay-tide-motel-arrow",
+      "text": "TIDE MOTEL",
+      "districtId": "rust_quay",
+      "colors": ["#ff6b8a", "#56d6ff", "#111827"],
+      "dimensions": { "width": 2.4, "height": 1.2, "depth": 0.18 },
+      "placementTags": ["exterior", "facade_mount", "motel", "wayfinding", "flicker_slow"]
+    },
+    {
+      "id": "sign-rust-quay-rain-laundry",
+      "text": "RAIN SPIN",
+      "districtId": "rust_quay",
+      "colors": ["#8af7ff", "#ffffff", "#283036"],
+      "dimensions": { "width": 2.1, "height": 0.65, "depth": 0.14 },
+      "placementTags": ["exterior", "window_strip", "laundry", "sidewalk", "soft_glow"]
+    },
+    {
+      "id": "sign-rust-quay-salt-pawn",
+      "text": "SALT PAWN",
+      "districtId": "rust_quay",
+      "colors": ["#f6d365", "#fda085", "#1f2526"],
+      "dimensions": { "width": 1.9, "height": 0.9, "depth": 0.2 },
+      "placementTags": ["exterior", "corner_mount", "vendor", "alley_visible", "warm_glow"]
+    },
+    {
+      "id": "sign-rust-quay-low-tide-noodles",
+      "text": "LOW TIDE",
+      "districtId": "rust_quay",
+      "colors": ["#22d3ee", "#fef3c7", "#3f2f1f"],
+      "dimensions": { "width": 2.6, "height": 0.75, "depth": 0.16 },
+      "placementTags": ["exterior", "awning_mount", "food_stall", "market_edge", "rain_safe"]
+    },
+    {
+      "id": "sign-rust-quay-anchor-rooms",
+      "text": "ANCHOR ROOMS",
+      "districtId": "rust_quay",
+      "colors": ["#c084fc", "#38bdf8", "#111827"],
+      "dimensions": { "width": 0.95, "height": 3.1, "depth": 0.22 },
+      "placementTags": ["exterior", "vertical_neon", "lodging", "upper_facade", "landmark"]
+    },
+    {
+      "id": "sign-lantern-row-lumen-diner",
+      "text": "LUMEN",
+      "districtId": "lantern_row",
+      "colors": ["#ff4d6d", "#fef08a", "#334155"],
+      "dimensions": { "width": 2.8, "height": 0.95, "depth": 0.18 },
+      "placementTags": ["exterior", "facade_mount", "diner", "plaza", "neon_script"]
+    },
+    {
+      "id": "sign-lantern-row-orchid-flats",
+      "text": "ORCHID",
+      "districtId": "lantern_row",
+      "colors": ["#f9a8d4", "#fef3c7", "#252938"],
+      "dimensions": { "width": 1.5, "height": 0.7, "depth": 0.1 },
+      "placementTags": ["exterior", "lobby_plaque", "apartment", "entryway", "premium_hint"]
+    },
+    {
+      "id": "sign-lantern-row-paper-moon",
+      "text": "PAPER MOON",
+      "districtId": "lantern_row",
+      "colors": ["#f97316", "#fef3c7", "#2f3542"],
+      "dimensions": { "width": 2.2, "height": 1.05, "depth": 0.16 },
+      "placementTags": ["exterior", "hanging_panel", "tea_shop", "pedestrian_zone", "lantern_light"]
+    },
+    {
+      "id": "sign-lantern-row-newsbox-arcade",
+      "text": "NEWSBOX",
+      "districtId": "lantern_row",
+      "colors": ["#c084fc", "#22d3ee", "#1f1c2c"],
+      "dimensions": { "width": 3.4, "height": 1.2, "depth": 0.28 },
+      "placementTags": ["exterior", "marquee", "arcade", "side_activity", "animated_chase"]
+    },
+    {
+      "id": "sign-lantern-row-lotus-parts",
+      "text": "LOTUS PARTS",
+      "districtId": "lantern_row",
+      "colors": ["#facc15", "#93c5fd", "#39464f"],
+      "dimensions": { "width": 2.3, "height": 0.8, "depth": 0.17 },
+      "placementTags": ["exterior", "hanging_panel", "tool_vendor", "service_lane", "cool_glow"]
+    },
+    {
+      "id": "sign-glass-market-harbor-auto",
+      "text": "HARBOR AUTO",
+      "districtId": "glass_market",
+      "colors": ["#60a5fa", "#f8fafc", "#0f172a"],
+      "dimensions": { "width": 3.8, "height": 0.85, "depth": 0.2 },
+      "placementTags": ["exterior", "backlit_logo", "vehicle_vendor", "showroom", "clean_glow"]
+    },
+    {
+      "id": "sign-glass-market-crystal-grocer",
+      "text": "CRYSTAL GROCER",
+      "districtId": "glass_market",
+      "colors": ["#34d399", "#ecfccb", "#475569"],
+      "dimensions": { "width": 3.2, "height": 0.75, "depth": 0.15 },
+      "placementTags": ["exterior", "canopy_band", "vendor", "market", "well_lit"]
+    },
+    {
+      "id": "sign-glass-market-meter-lofts",
+      "text": "808",
+      "districtId": "glass_market",
+      "colors": ["#f0abfc", "#bae6fd", "#24313f"],
+      "dimensions": { "width": 1.1, "height": 1.1, "depth": 0.12 },
+      "placementTags": ["exterior", "address_glow", "apartment", "entryway", "highrise"]
+    },
+    {
+      "id": "sign-glass-market-night-print",
+      "text": "NIGHT PRINT",
+      "districtId": "glass_market",
+      "colors": ["#e5e7eb", "#38bdf8", "#2c3035"],
+      "dimensions": { "width": 2.5, "height": 0.8, "depth": 0.13 },
+      "placementTags": ["exterior", "painted_wall_neon", "business_front", "side_street", "quiet_glow"]
+    },
+    {
+      "id": "sign-glass-market-blue-atrium",
+      "text": "BLUE ATRIUM",
+      "districtId": "glass_market",
+      "colors": ["#7dd3fc", "#d1d5db", "#1f2937"],
+      "dimensions": { "width": 2.9, "height": 1.0, "depth": 0.16 },
+      "placementTags": ["interior", "lobby_wall", "office", "glass_market", "reflection_test"]
+    },
+    {
+      "id": "sign-tideworks-wake-warehouse",
+      "text": "WAKE",
+      "districtId": "tideworks",
+      "colors": ["#f97316", "#fef3c7", "#1f2937"],
+      "dimensions": { "width": 2.4, "height": 1.1, "depth": 0.2 },
+      "placementTags": ["exterior", "warehouse_wall", "loading_bay", "industrial", "distant_read"]
+    },
+    {
+      "id": "sign-tideworks-sable-chain",
+      "text": "SABLE",
+      "districtId": "tideworks",
+      "colors": ["#a7f3d0", "#94a3b8", "#111827"],
+      "dimensions": { "width": 2.0, "height": 0.7, "depth": 0.14 },
+      "placementTags": ["exterior", "gate_banner", "supplier", "yard_entry", "low_flicker"]
+    },
+    {
+      "id": "sign-tideworks-fog-coldstore",
+      "text": "COLD",
+      "districtId": "tideworks",
+      "colors": ["#67e8f9", "#f8fafc", "#334155"],
+      "dimensions": { "width": 1.8, "height": 0.8, "depth": 0.16 },
+      "placementTags": ["exterior", "cooler_panel", "storage", "warehouse", "mist_glow"]
+    },
+    {
+      "id": "sign-tideworks-crane-yard",
+      "text": "YARD",
+      "districtId": "tideworks",
+      "colors": ["#fbbf24", "#f8fafc", "#27313a"],
+      "dimensions": { "width": 1.4, "height": 0.6, "depth": 0.1 },
+      "placementTags": ["exterior", "utility_light", "checkpoint", "crane_base", "route_boundary"]
+    },
+    {
+      "id": "sign-tideworks-rivet-canteen",
+      "text": "RIVET",
+      "districtId": "tideworks",
+      "colors": ["#fb923c", "#fde68a", "#374151"],
+      "dimensions": { "width": 2.2, "height": 0.9, "depth": 0.18 },
+      "placementTags": ["exterior", "facade_mount", "worker_break", "canteen", "warm_glow"]
+    },
+    {
+      "id": "sign-coral-heights-coral-manor",
+      "text": "CORAL",
+      "districtId": "coral_heights",
+      "colors": ["#fb7185", "#fff7ed", "#60505f"],
+      "dimensions": { "width": 1.6, "height": 0.65, "depth": 0.1 },
+      "placementTags": ["exterior", "stone_plaque", "premium_property", "entryway", "subtle_glow"]
+    },
+    {
+      "id": "sign-coral-heights-koi-crown",
+      "text": "KOI",
+      "districtId": "coral_heights",
+      "colors": ["#fb7185", "#5eead4", "#4b5563"],
+      "dimensions": { "width": 2.1, "height": 1.0, "depth": 0.16 },
+      "placementTags": ["exterior", "crown_glow", "apartment", "rooftop", "skyline_visible"]
+    },
+    {
+      "id": "sign-coral-heights-decor-gallery",
+      "text": "DECOR",
+      "districtId": "coral_heights",
+      "colors": ["#fda4af", "#f8fafc", "#384152"],
+      "dimensions": { "width": 2.0, "height": 0.6, "depth": 0.12 },
+      "placementTags": ["exterior", "minimal_lit", "furniture_vendor", "promenade", "premium_hint"]
+    },
+    {
+      "id": "sign-coral-heights-causeway-gate",
+      "text": "GATE",
+      "districtId": "coral_heights",
+      "colors": ["#fbbf24", "#111827", "#ede9e0"],
+      "dimensions": { "width": 1.3, "height": 0.55, "depth": 0.1 },
+      "placementTags": ["exterior", "warning_bar", "checkpoint", "causeway", "official"]
+    },
+    {
+      "id": "sign-coral-heights-sunwell-spa",
+      "text": "SUNWELL",
+      "districtId": "coral_heights",
+      "colors": ["#fef3c7", "#38bdf8", "#64748b"],
+      "dimensions": { "width": 2.4, "height": 0.75, "depth": 0.14 },
+      "placementTags": ["interior", "wall_mount", "premium_vendor", "lobby", "soft_glow"]
+    },
+    {
+      "id": "sign-skyline-pier-ticket-booth",
+      "text": "TICKETS",
+      "districtId": "skyline_pier",
+      "colors": ["#fbbf24", "#f43f5e", "#2b3340"],
+      "dimensions": { "width": 2.2, "height": 0.8, "depth": 0.18 },
+      "placementTags": ["exterior", "bulb_frame", "dead_drop", "booth", "animated_bulbs"]
+    },
+    {
+      "id": "sign-skyline-pier-turnstiles",
+      "text": "PIER",
+      "districtId": "skyline_pier",
+      "colors": ["#38bdf8", "#f8fafc", "#0f172a"],
+      "dimensions": { "width": 1.7, "height": 0.6, "depth": 0.12 },
+      "placementTags": ["exterior", "transit_strip", "checkpoint", "queue_area", "wayfinding"]
+    },
+    {
+      "id": "sign-skyline-pier-wave-suite",
+      "text": "WAVE",
+      "districtId": "skyline_pier",
+      "colors": ["#22d3ee", "#e0f2fe", "#0f172a"],
+      "dimensions": { "width": 2.8, "height": 1.1, "depth": 0.18 },
+      "placementTags": ["exterior", "skyline_crown", "premium_property", "rooftop", "distant_read"]
+    },
+    {
+      "id": "sign-skyline-pier-night-gallery",
+      "text": "GALLERY",
+      "districtId": "skyline_pier",
+      "colors": ["#c4b5fd", "#f8fafc", "#111827"],
+      "dimensions": { "width": 2.7, "height": 0.85, "depth": 0.16 },
+      "placementTags": ["exterior", "lightbox", "premium_vendor", "pier_walk", "clean_glow"]
+    },
+    {
+      "id": "sign-skyline-pier-orbit-club",
+      "text": "ORBIT",
+      "districtId": "skyline_pier",
+      "colors": ["#e0aaff", "#80ffdb", "#10002b"],
+      "dimensions": { "width": 3.1, "height": 1.3, "depth": 0.26 },
+      "placementTags": ["exterior", "marquee", "nightlife", "facade_mount", "quest_meeting_marker"]
+    },
+    {
+      "id": "sign-storm-drains-cistern-vault",
+      "text": "VAULT",
+      "districtId": "storm_drains",
+      "colors": ["#86efac", "#d9f99d", "#141a1d"],
+      "dimensions": { "width": 1.5, "height": 0.55, "depth": 0.08 },
+      "placementTags": ["interior", "paint_marker", "hidden_storage", "damp_wall", "low_light"]
+    },
+    {
+      "id": "sign-storm-drains-old-pump",
+      "text": "PUMP",
+      "districtId": "storm_drains",
+      "colors": ["#f59e0b", "#f8fafc", "#1f2937"],
+      "dimensions": { "width": 1.2, "height": 0.5, "depth": 0.08 },
+      "placementTags": ["interior", "rusted_plate", "utility", "control_room", "ambient_blink"]
+    },
+    {
+      "id": "sign-storm-drains-marrow-supply",
+      "text": "SUPPLY",
+      "districtId": "storm_drains",
+      "colors": ["#5eead4", "#fef9c3", "#1b2026"],
+      "dimensions": { "width": 1.8, "height": 0.65, "depth": 0.12 },
+      "placementTags": ["interior", "single_tube", "supplier", "service_counter", "damp_safe"]
+    },
+    {
+      "id": "sign-storm-drains-floodgate",
+      "text": "GATE",
+      "districtId": "storm_drains",
+      "colors": ["#a7f3d0", "#e5e7eb", "#0f172a"],
+      "dimensions": { "width": 1.1, "height": 0.45, "depth": 0.07 },
+      "placementTags": ["interior", "chalk_neon", "discovery", "tunnel_corner", "subtle_marker"]
+    },
+    {
+      "id": "sign-storm-drains-echo-room",
+      "text": "ECHO",
+      "districtId": "storm_drains",
+      "colors": ["#93c5fd", "#a7f3d0", "#263238"],
+      "dimensions": { "width": 1.4, "height": 0.55, "depth": 0.09 },
+      "placementTags": ["interior", "pipe_mount", "safehouse_hint", "side_route", "soft_glow"]
+    }
+  ]
+}

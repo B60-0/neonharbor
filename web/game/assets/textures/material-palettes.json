@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "packId": "neon-harbor-browser-material-palettes",
+  "description": "Procedural low-poly material palette definitions for Neon Harbor browser rendering.",
+  "units": {
+    "baseColor": "hex",
+    "emissiveColor": "hex",
+    "roughness": "0-1 scalar",
+    "metalness": "0-1 scalar"
+  },
+  "materials": [
+    {
+      "id": "mat-asphalt-dry",
+      "displayName": "Dry Harbor Asphalt",
+      "baseColor": "#2b3033",
+      "roughness": 0.86,
+      "metalness": 0,
+      "tags": ["road", "exterior", "ground", "matte", "urban"]
+    },
+    {
+      "id": "mat-asphalt-wet",
+      "displayName": "Wet Night Asphalt",
+      "baseColor": "#151a1f",
+      "roughness": 0.28,
+      "metalness": 0,
+      "tags": ["road", "exterior", "ground", "rain", "reflective"]
+    },
+    {
+      "id": "mat-asphalt-painted-line",
+      "displayName": "Faded Road Stripe",
+      "baseColor": "#d8d1a3",
+      "roughness": 0.72,
+      "metalness": 0,
+      "tags": ["road", "marking", "paint", "weathered", "traffic"]
+    },
+    {
+      "id": "mat-brick-red-weathered",
+      "displayName": "Weathered Red Brick",
+      "baseColor": "#8f3f34",
+      "roughness": 0.88,
+      "metalness": 0,
+      "tags": ["wall", "masonry", "exterior", "alley", "warm"]
+    },
+    {
+      "id": "mat-brick-dark-rain",
+      "displayName": "Rain-Dark Brick",
+      "baseColor": "#4a2729",
+      "roughness": 0.52,
+      "metalness": 0,
+      "tags": ["wall", "masonry", "exterior", "rain", "old_city"]
+    },
+    {
+      "id": "mat-glass-clear",
+      "displayName": "Clear Storefront Glass",
+      "baseColor": "#a9d8e8",
+      "roughness": 0.08,
+      "metalness": 0,
+      "tags": ["glass", "window", "transparent", "reflective", "storefront"]
+    },
+    {
+      "id": "mat-glass-tinted-teal",
+      "displayName": "Teal Tinted Glass",
+      "baseColor": "#4ba6a6",
+      "roughness": 0.12,
+      "metalness": 0,
+      "tags": ["glass", "window", "tinted", "modern", "market"]
+    },
+    {
+      "id": "mat-glass-smoked",
+      "displayName": "Smoked Office Glass",
+      "baseColor": "#384b58",
+      "roughness": 0.18,
+      "metalness": 0,
+      "tags": ["glass", "window", "tinted", "office", "reflective"]
+    },
+    {
+      "id": "mat-metal-brushed-steel",
+      "displayName": "Brushed Steel",
+      "baseColor": "#a8b0b5",
+      "roughness": 0.36,
+      "metalness": 1,
+      "tags": ["metal", "structural", "cool", "reflective", "industrial"]
+    },
+    {
+      "id": "mat-metal-rusted-iron",
+      "displayName": "Rusted Iron",
+      "baseColor": "#7a4430",
+      "roughness": 0.84,
+      "metalness": 0.76,
+      "tags": ["metal", "rust", "weathered", "dock", "industrial"]
+    },
+    {
+      "id": "mat-metal-painted-blue",
+      "displayName": "Chipped Blue Metal",
+      "baseColor": "#2f5d7c",
+      "roughness": 0.68,
+      "metalness": 0.58,
+      "tags": ["metal", "painted", "weathered", "container", "cool"]
+    },
+    {
+      "id": "mat-metal-chrome-sign",
+      "displayName": "Polished Chrome Sign",
+      "baseColor": "#d5dde1",
+      "roughness": 0.16,
+      "metalness": 1,
+      "tags": ["metal", "signage", "reflective", "modern", "trim"]
+    },
+    {
+      "id": "mat-water-canal-night",
+      "displayName": "Night Canal Water",
+      "baseColor": "#12333a",
+      "roughness": 0.18,
+      "metalness": 0,
+      "tags": ["water", "canal", "exterior", "reflective", "night"]
+    },
+    {
+      "id": "mat-water-harbor-green",
+      "displayName": "Harbor Green Water",
+      "baseColor": "#1f5a54",
+      "roughness": 0.24,
+      "metalness": 0,
+      "tags": ["water", "harbor", "exterior", "reflective", "coastal"]
+    },
+    {
+      "id": "mat-water-puddle-neon",
+      "displayName": "Neon Puddle",
+      "baseColor": "#19343d",
+      "roughness": 0.1,
+      "metalness": 0,
+      "emissiveColor": "#123c4f",
+      "tags": ["water", "puddle", "rain", "neon_reflection", "ground"]
+    },
+    {
+      "id": "mat-concrete-clean",
+      "displayName": "Clean Poured Concrete",
+      "baseColor": "#a9aa9e",
+      "roughness": 0.78,
+      "metalness": 0,
+      "tags": ["concrete", "wall", "floor", "matte", "modern"]
+    },
+    {
+      "id": "mat-concrete-stained",
+      "displayName": "Stained Service Concrete",
+      "baseColor": "#77786d",
+      "roughness": 0.9,
+      "metalness": 0,
+      "tags": ["concrete", "floor", "utility", "weathered", "industrial"]
+    },
+    {
+      "id": "mat-concrete-wet",
+      "displayName": "Wet Sidewalk Concrete",
+      "baseColor": "#686d69",
+      "roughness": 0.38,
+      "metalness": 0,
+      "tags": ["concrete", "sidewalk", "rain", "reflective", "exterior"]
+    },
+    {
+      "id": "mat-neon-cyan",
+      "displayName": "Cyan Neon Tube",
+      "baseColor": "#5be7ff",
+      "roughness": 0.2,
+      "metalness": 0,
+      "emissiveColor": "#19d8ff",
+      "tags": ["neon", "emissive", "signage", "cyan", "night_lighting"]
+    },
+    {
+      "id": "mat-neon-magenta",
+      "displayName": "Magenta Neon Tube",
+      "baseColor": "#ff5ad6",
+      "roughness": 0.2,
+      "metalness": 0,
+      "emissiveColor": "#ff1ebc",
+      "tags": ["neon", "emissive", "signage", "magenta", "night_lighting"]
+    },
+    {
+      "id": "mat-neon-amber",
+      "displayName": "Amber Neon Tube",
+      "baseColor": "#ffc24d",
+      "roughness": 0.22,
+      "metalness": 0,
+      "emissiveColor": "#ff9f1a",
+      "tags": ["neon", "emissive", "signage", "amber", "night_lighting"]
+    },
+    {
+      "id": "mat-neon-green",
+      "displayName": "Green Neon Tube",
+      "baseColor": "#6dff95",
+      "roughness": 0.2,
+      "metalness": 0,
+      "emissiveColor": "#24e06f",
+      "tags": ["neon", "emissive", "signage", "green", "night_lighting"]
+    },
+    {
+      "id": "mat-upholstery-vinyl-red",
+      "displayName": "Red Booth Vinyl",
+      "baseColor": "#9e2635",
+      "roughness": 0.42,
+      "metalness": 0,
+      "tags": ["upholstery", "vinyl", "interior", "seating", "booth"]
+    },
+    {
+      "id": "mat-upholstery-cloth-charcoal",
+      "displayName": "Charcoal Seat Cloth",
+      "baseColor": "#34383b",
+      "roughness": 0.94,
+      "metalness": 0,
+      "tags": ["upholstery", "cloth", "interior", "seating", "matte"]
+    },
+    {
+      "id": "mat-upholstery-worn-tan",
+      "displayName": "Worn Tan Upholstery",
+      "baseColor": "#a87955",
+      "roughness": 0.82,
+      "metalness": 0,
+      "tags": ["upholstery", "worn", "interior", "vehicle", "warm"]
+    },
+    {
+      "id": "mat-wood-plywood",
+      "displayName": "Cheap Plywood",
+      "baseColor": "#b8885b",
+      "roughness": 0.76,
+      "metalness": 0,
+      "tags": ["wood", "construction", "interior", "matte", "temporary"]
+    },
+    {
+      "id": "mat-wood-dark-varnish",
+      "displayName": "Dark Varnished Wood",
+      "baseColor": "#5b3427",
+      "roughness": 0.34,
+      "metalness": 0,
+      "tags": ["wood", "interior", "furniture", "polished", "warm"]
+    },
+    {
+      "id": "mat-wood-saltworn-plank",
+      "displayName": "Saltworn Dock Plank",
+      "baseColor": "#7b7464",
+      "roughness": 0.92,
+      "metalness": 0,
+      "tags": ["wood", "dock", "exterior", "weathered", "coastal"]
+    },
+    {
+      "id": "mat-plastic-black",
+      "displayName": "Black Molded Plastic",
+      "baseColor": "#1f2326",
+      "roughness": 0.58,
+      "metalness": 0,
+      "tags": ["plastic", "utility", "interior", "equipment", "dark"]
+    },
+    {
+      "id": "mat-plastic-white",
+      "displayName": "White Utility Plastic",
+      "baseColor": "#d9ddd8",
+      "roughness": 0.5,
+      "metalness": 0,
+      "tags": ["plastic", "utility", "interior", "equipment", "light"]
+    },
+    {
+      "id": "mat-plastic-safety-orange",
+      "displayName": "Safety Orange Plastic",
+      "baseColor": "#f97316",
+      "roughness": 0.54,
+      "metalness": 0,
+      "tags": ["plastic", "safety", "barrier", "construction", "bright"]
+    },
+    {
+      "id": "mat-rubber-black",
+      "displayName": "Black Tire Rubber",
+      "baseColor": "#171717",
+      "roughness": 0.74,
+      "metalness": 0,
+      "tags": ["rubber", "vehicle", "wheel", "matte", "dark"]
+    },
+    {
+      "id": "mat-rubber-wet",
+      "displayName": "Wet Rubber Mat",
+      "baseColor": "#121617",
+      "roughness": 0.36,
+      "metalness": 0,
+      "tags": ["rubber", "floor", "rain", "interior", "reflective"]
+    },
+    {
+      "id": "mat-tile-ceramic-white",
+      "displayName": "White Ceramic Tile",
+      "baseColor": "#e6e8df",
+      "roughness": 0.3,
+      "metalness": 0,
+      "tags": ["tile", "ceramic", "interior", "kitchen", "reflective"]
+    },
+    {
+      "id": "mat-tile-subway-teal",
+      "displayName": "Teal Subway Tile",
+      "baseColor": "#3c9c99",
+      "roughness": 0.34,
+      "metalness": 0,
+      "tags": ["tile", "ceramic", "interior", "market", "reflective"]
+    },
+    {
+      "id": "mat-fabric-awning-stripe",
+      "displayName": "Striped Market Awning",
+      "baseColor": "#d94a58",
+      "roughness": 0.86,
+      "metalness": 0,
+      "tags": ["fabric", "awning", "exterior", "market", "matte"]
+    },
+    {
+      "id": "mat-fabric-tarp-blue",
+      "displayName": "Blue Rain Tarp",
+      "baseColor": "#256f9c",
+      "roughness": 0.48,
+      "metalness": 0,
+      "tags": ["fabric", "tarp", "exterior", "rain", "dock"]
+    },
+    {
+      "id": "mat-leather-black",
+      "displayName": "Black Worn Leather",
+      "baseColor": "#24201f",
+      "roughness": 0.46,
+      "metalness": 0,
+      "tags": ["leather", "interior", "seating", "worn", "dark"]
+    },
+    {
+      "id": "mat-paper-poster-faded",
+      "displayName": "Faded Poster Paper",
+      "baseColor": "#c8b98d",
+      "roughness": 0.96,
+      "metalness": 0,
+      "tags": ["paper", "poster", "wall_detail", "weathered", "matte"]
+    },
+    {
+      "id": "mat-paint-graffiti-coral",
+      "displayName": "Coral Spray Paint",
+      "baseColor": "#ff6b75",
+      "roughness": 0.64,
+      "metalness": 0,
+      "tags": ["paint", "graffiti", "wall_detail", "bright", "urban"]
+    },
+    {
+      "id": "mat-stone-seawall",
+      "displayName": "Seawall Stone",
+      "baseColor": "#6f7773",
+      "roughness": 0.9,
+      "metalness": 0,
+      "tags": ["stone", "seawall", "exterior", "coastal", "matte"]
+    },
+    {
+      "id": "mat-foliage-planter-green",
+      "displayName": "Planter Leaf Green",
+      "baseColor": "#2f7d55",
+      "roughness": 0.82,
+      "metalness": 0,
+      "tags": ["foliage", "planter", "exterior", "greenery", "matte"]
+    },
+    {
+      "id": "mat-soil-planter-damp",
+      "displayName": "Damp Planter Soil",
+      "baseColor": "#3d3027",
+      "roughness": 0.68,
+      "metalness": 0,
+      "tags": ["soil", "planter", "damp", "exterior", "ground"]
+    }
+  ]
+}

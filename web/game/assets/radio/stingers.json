@@ -1,0 +1,86 @@
+{
+  "schema": "neon-harbor.radio.stingers.v1",
+  "version": 1,
+  "stingers": [
+    {
+      "id": "stinger_tidewire_hour_mark",
+      "displayName": "Tidewire Hour Mark",
+      "stationId": "station_nh_tidewire",
+      "durationSeconds": 4.2,
+      "trigger": "hour_mark",
+      "mood": "sleek",
+      "description": "Three soft synth pips, a short wave wash, and a whispered station ident.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_tidewire_hour_mark.ogg"
+    },
+    {
+      "id": "stinger_rainmarket_signal",
+      "displayName": "Rainmarket Signal",
+      "stationId": "station_nh_tidewire",
+      "durationSeconds": 3.6,
+      "trigger": "district_enter",
+      "mood": "rainy",
+      "description": "Bright droplets on glass, then a warm bass swell.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_rainmarket_signal.ogg"
+    },
+    {
+      "id": "stinger_canal9_manifest_bell",
+      "displayName": "Canal 9 Manifest Bell",
+      "stationId": "station_canal9",
+      "durationSeconds": 3.1,
+      "trigger": "route_update",
+      "mood": "mechanical",
+      "description": "A fictional desk bell, printer chirp, and compressed kick hit.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_canal9_manifest_bell.ogg"
+    },
+    {
+      "id": "stinger_bridge_lift",
+      "displayName": "Bridge Lift",
+      "stationId": "station_canal9",
+      "durationSeconds": 5.0,
+      "trigger": "district_enter",
+      "mood": "industrial",
+      "description": "Low bridge motors rise under a clipped synth chord.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_bridge_lift.ogg"
+    },
+    {
+      "id": "stinger_moonpool_chime",
+      "displayName": "Moonpool Chime",
+      "stationId": "station_moonpool",
+      "durationSeconds": 4.8,
+      "trigger": "track_transition",
+      "mood": "dreamy",
+      "description": "Glass chimes, reversed piano, and a soft room-tone swell.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_moonpool_chime.ogg"
+    },
+    {
+      "id": "stinger_gallery_reverb",
+      "displayName": "Gallery Reverb",
+      "stationId": "station_moonpool",
+      "durationSeconds": 3.9,
+      "trigger": "district_enter",
+      "mood": "hushed",
+      "description": "Footsteps in a tiled hall dissolve into electric piano.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_gallery_reverb.ogg"
+    },
+    {
+      "id": "stinger_breakwater_interval",
+      "displayName": "Breakwater Interval",
+      "stationId": "station_breakwater_public",
+      "durationSeconds": 4.5,
+      "trigger": "bulletin_intro",
+      "mood": "calm",
+      "description": "Public access interval tones over a gentle harbor bed.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_breakwater_interval.ogg"
+    },
+    {
+      "id": "stinger_ferry_notice",
+      "displayName": "Ferry Notice",
+      "stationId": "station_breakwater_public",
+      "durationSeconds": 3.4,
+      "trigger": "weather_change",
+      "mood": "clear",
+      "description": "A polite chime and soft ferry horn texture for civic notices.",
+      "fictionalAudioPath": "audio/radio/stingers/stinger_ferry_notice.ogg"
+    }
+  ]
+}
