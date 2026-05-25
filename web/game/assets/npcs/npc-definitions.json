@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "npcs": [
+    {
+      "id": "npc-rust-quay-mara-voss",
+      "displayName": "Mara Voss",
+      "role": "dockside mechanic",
+      "districtId": "rust-quay",
+      "schedule": {
+        "weekday": [
+          { "time": "06:00", "location": "tide-gate-garage", "activity": "opening the service bay" },
+          { "time": "12:30", "location": "motel-row-diner", "activity": "lunch break" },
+          { "time": "18:00", "location": "quay-bus-loop", "activity": "waiting for the night bus" }
+        ],
+        "weekend": [
+          { "time": "10:00", "location": "tide-gate-garage", "activity": "personal repairs" },
+          { "time": "20:00", "location": "breakwater-arcade", "activity": "pinball league" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 12,
+        "temperament": "practical",
+        "likes": ["punctual errands", "quiet favors", "vehicle talk"],
+        "dislikes": ["showboating", "late-night noise"]
+      },
+      "portraitSeed": "mara-voss-rain-sparks",
+      "outfit": {
+        "primaryColor": "#264653",
+        "secondaryColor": "#f4a261",
+        "accentColor": "#d9ed92"
+      },
+      "dialogueBarks": [
+        "If it rattles, it wants attention.",
+        "Keep your hands clear of the hoist.",
+        "The harbor eats cheap bolts for breakfast."
+      ]
+    },
+    {
+      "id": "npc-rust-quay-ollie-kerr",
+      "displayName": "Ollie Kerr",
+      "role": "motel night clerk",
+      "districtId": "rust-quay",
+      "schedule": {
+        "weekday": [
+          { "time": "00:00", "location": "tide-motel-lobby", "activity": "front desk shift" },
+          { "time": "08:30", "location": "coin-laundry-corner", "activity": "sorting linens" },
+          { "time": "16:00", "location": "room-12-balcony", "activity": "listening to scanner static" }
+        ],
+        "weekend": [
+          { "time": "01:00", "location": "tide-motel-lobby", "activity": "front desk shift" },
+          { "time": "14:00", "location": "pawn-light-window", "activity": "browsing oddities" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 8,
+        "temperament": "watchful",
+        "likes": ["local gossip", "small tips", "clean hallways"],
+        "dislikes": ["broken vending machines", "lobby arguments"]
+      },
+      "portraitSeed": "ollie-kerr-flicker-lobby",
+      "outfit": {
+        "primaryColor": "#3a2e39",
+        "secondaryColor": "#70d6ff",
+        "accentColor": "#ff9770"
+      },
+      "dialogueBarks": [
+        "Room keys stick when the air gets wet.",
+        "Everybody thinks the night shift sleeps.",
+        "Try not to track rain across the tile."
+      ]
+    },
+    {
+      "id": "npc-rust-quay-juno-pike",
+      "displayName": "Juno Pike",
+      "role": "pawn shop appraiser",
+      "districtId": "rust-quay",
+      "schedule": {
+        "weekday": [
+          { "time": "09:00", "location": "pawn-light-window", "activity": "opening display cases" },
+          { "time": "15:00", "location": "rust-quay-market", "activity": "checking street vendors" },
+          { "time": "21:00", "location": "upper-quay-walk", "activity": "closing walk home" }
+        ],
+        "weekend": [
+          { "time": "11:00", "location": "pawn-light-window", "activity": "weekend appraisal hours" },
+          { "time": "19:00", "location": "breakwater-arcade", "activity": "vintage cabinet hunt" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 15,
+        "temperament": "skeptical",
+        "likes": ["rare finds", "straight answers", "polished metal"],
+        "dislikes": ["counterfeit goods", "rushed deals"]
+      },
+      "portraitSeed": "juno-pike-glass-cases",
+      "outfit": {
+        "primaryColor": "#1f2933",
+        "secondaryColor": "#f6bd60",
+        "accentColor": "#84dcc6"
+      },
+      "dialogueBarks": [
+        "Everything has a story. Some are worth less.",
+        "No haggling until I have my lamp on it.",
+        "If it hums, I pay extra."
+      ]
+    },
+    {
+      "id": "npc-lantern-row-sel-rivas",
+      "displayName": "Sel Rivas",
+      "role": "rooftop courier",
+      "districtId": "lantern-row",
+      "schedule": {
+        "weekday": [
+          { "time": "07:00", "location": "rail-stair-north", "activity": "morning route prep" },
+          { "time": "13:00", "location": "paper-lantern-plaza", "activity": "package handoffs" },
+          { "time": "22:00", "location": "old-retail-roofs", "activity": "shortcut scouting" }
+        ],
+        "weekend": [
+          { "time": "09:00", "location": "paper-lantern-plaza", "activity": "bike repairs" },
+          { "time": "23:00", "location": "rail-stair-north", "activity": "late route" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 18,
+        "temperament": "restless",
+        "likes": ["fast routes", "weather reports", "clear signals"],
+        "dislikes": ["blocked stairs", "heavy cargo"]
+      },
+      "portraitSeed": "sel-rivas-rooftop-rain",
+      "outfit": {
+        "primaryColor": "#005f73",
+        "secondaryColor": "#94d2bd",
+        "accentColor": "#ee9b00"
+      },
+      "dialogueBarks": [
+        "Street level is for people with time.",
+        "Rain makes the railings honest.",
+        "I know three ways across this block."
+      ]
+    },
+    {
+      "id": "npc-lantern-row-miko-vale",
+      "displayName": "Miko Vale",
+      "role": "diner line cook",
+      "districtId": "lantern-row",
+      "schedule": {
+        "weekday": [
+          { "time": "05:30", "location": "all-night-lantern-diner", "activity": "breakfast prep" },
+          { "time": "14:00", "location": "back-alley-smoke-door", "activity": "cooldown break" },
+          { "time": "21:00", "location": "lantern-row-apartments", "activity": "heading home" }
+        ],
+        "weekend": [
+          { "time": "06:30", "location": "all-night-lantern-diner", "activity": "brunch rush" },
+          { "time": "18:00", "location": "paper-lantern-plaza", "activity": "street food pop-up" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 10,
+        "temperament": "warm",
+        "likes": ["regular customers", "new sauces", "repair help"],
+        "dislikes": ["wasted food", "kitchen drama"]
+      },
+      "portraitSeed": "miko-vale-griddle-glow",
+      "outfit": {
+        "primaryColor": "#2b2d42",
+        "secondaryColor": "#edf2f4",
+        "accentColor": "#ef233c"
+      },
+      "dialogueBarks": [
+        "Order up, and keep moving.",
+        "The grill tells me when a storm is close.",
+        "Coffee is cheaper before sunrise."
+      ]
+    },
+    {
+      "id": "npc-lantern-row-veda-chime",
+      "displayName": "Veda Chime",
+      "role": "apartment super",
+      "districtId": "lantern-row",
+      "schedule": {
+        "weekday": [
+          { "time": "08:00", "location": "lantern-row-apartments", "activity": "maintenance rounds" },
+          { "time": "13:30", "location": "old-retail-roofs", "activity": "antenna checks" },
+          { "time": "19:00", "location": "courtyard-mailboxes", "activity": "resident complaints" }
+        ],
+        "weekend": [
+          { "time": "10:00", "location": "courtyard-mailboxes", "activity": "lease paperwork" },
+          { "time": "16:00", "location": "rail-stair-north", "activity": "light replacement" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 14,
+        "temperament": "firm",
+        "likes": ["paid rent", "quiet repairs", "working elevators"],
+        "dislikes": ["roof trespassers", "jammed doors"]
+      },
+      "portraitSeed": "veda-chime-keyring",
+      "outfit": {
+        "primaryColor": "#343a40",
+        "secondaryColor": "#adb5bd",
+        "accentColor": "#48cae4"
+      },
+      "dialogueBarks": [
+        "If you break it, write it down.",
+        "The elevator has moods.",
+        "Lantern Row hears everything through the pipes."
+      ]
+    },
+    {
+      "id": "npc-glass-market-nadia-frost",
+      "displayName": "Nadia Frost",
+      "role": "night market florist",
+      "districtId": "glass-market",
+      "schedule": {
+        "weekday": [
+          { "time": "10:00", "location": "glass-market-arcade", "activity": "arranging storefront blooms" },
+          { "time": "17:00", "location": "mirror-lane-kiosk", "activity": "night market stall" },
+          { "time": "23:00", "location": "tram-stop-gemini", "activity": "last tram home" }
+        ],
+        "weekend": [
+          { "time": "12:00", "location": "mirror-lane-kiosk", "activity": "custom bouquets" },
+          { "time": "21:00", "location": "glass-market-arcade", "activity": "window display reset" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 16,
+        "temperament": "composed",
+        "likes": ["fresh rainwater", "balanced colors", "quiet company"],
+        "dislikes": ["cracked glass", "careless crowds"]
+      },
+      "portraitSeed": "nadia-frost-orchid-neon",
+      "outfit": {
+        "primaryColor": "#073b4c",
+        "secondaryColor": "#ffd166",
+        "accentColor": "#06d6a0"
+      },
+      "dialogueBarks": [
+        "Even the city needs something living.",
+        "Do not touch the silver orchids.",
+        "A bouquet says more when it is specific."
+      ]
+    },
+    {
+      "id": "npc-glass-market-tomas-reed",
+      "displayName": "Tomas Reed",
+      "role": "camera shop owner",
+      "districtId": "glass-market",
+      "schedule": {
+        "weekday": [
+          { "time": "09:30", "location": "reed-optics", "activity": "lens cleaning" },
+          { "time": "15:30", "location": "glass-market-arcade", "activity": "street photography" },
+          { "time": "20:00", "location": "mirror-lane-kiosk", "activity": "film pickup" }
+        ],
+        "weekend": [
+          { "time": "11:00", "location": "reed-optics", "activity": "portrait appointments" },
+          { "time": "18:00", "location": "skybridge-overlook", "activity": "blue hour photos" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 11,
+        "temperament": "observant",
+        "likes": ["good lighting", "old cameras", "patient subjects"],
+        "dislikes": ["fingerprints", "flash mobs"]
+      },
+      "portraitSeed": "tomas-reed-reflection",
+      "outfit": {
+        "primaryColor": "#22223b",
+        "secondaryColor": "#9a8c98",
+        "accentColor": "#f2e9e4"
+      },
+      "dialogueBarks": [
+        "Hold still. The city already moves enough.",
+        "Reflections tell the truth sideways.",
+        "No flash near the display glass."
+      ]
+    },
+    {
+      "id": "npc-glass-market-eris-lane",
+      "displayName": "Eris Lane",
+      "role": "street violinist",
+      "districtId": "glass-market",
+      "schedule": {
+        "weekday": [
+          { "time": "11:00", "location": "tram-stop-gemini", "activity": "morning performance" },
+          { "time": "16:00", "location": "glass-market-arcade", "activity": "practice set" },
+          { "time": "22:00", "location": "skybridge-overlook", "activity": "late-night strings" }
+        ],
+        "weekend": [
+          { "time": "13:00", "location": "mirror-lane-kiosk", "activity": "festival set" },
+          { "time": "23:00", "location": "skybridge-overlook", "activity": "request songs" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 13,
+        "temperament": "mercurial",
+        "likes": ["sincere applause", "dry strings", "odd melodies"],
+        "dislikes": ["hecklers", "cheap speakers"]
+      },
+      "portraitSeed": "eris-lane-blue-violin",
+      "outfit": {
+        "primaryColor": "#0b132b",
+        "secondaryColor": "#5bc0be",
+        "accentColor": "#fca311"
+      },
+      "dialogueBarks": [
+        "Coins are fine. Requests cost courage.",
+        "The bridge has the best echo after midnight.",
+        "I tune to the tram brakes."
+      ]
+    },
+    {
+      "id": "npc-tideworks-gideon-mast",
+      "displayName": "Gideon Mast",
+      "role": "crane dispatcher",
+      "districtId": "tideworks",
+      "schedule": {
+        "weekday": [
+          { "time": "05:00", "location": "gantry-control-room", "activity": "shift briefing" },
+          { "time": "12:00", "location": "container-canteen", "activity": "crew lunch" },
+          { "time": "19:00", "location": "dock-17-turnout", "activity": "handoff logs" }
+        ],
+        "weekend": [
+          { "time": "07:00", "location": "gantry-control-room", "activity": "overtime dispatch" },
+          { "time": "15:00", "location": "stormwall-walk", "activity": "watching freight lanes" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 9,
+        "temperament": "methodical",
+        "likes": ["clean manifests", "early arrivals", "strong coffee"],
+        "dislikes": ["missing seals", "radio chatter"]
+      },
+      "portraitSeed": "gideon-mast-gantry",
+      "outfit": {
+        "primaryColor": "#2f3e46",
+        "secondaryColor": "#cad2c5",
+        "accentColor": "#ffb703"
+      },
+      "dialogueBarks": [
+        "Containers do not move on wishes.",
+        "Stay behind the yellow line.",
+        "The tide schedule beats every clock here."
+      ]
+    },
+    {
+      "id": "npc-tideworks-lena-brake",
+      "displayName": "Lena Brake",
+      "role": "warehouse foreperson",
+      "districtId": "tideworks",
+      "schedule": {
+        "weekday": [
+          { "time": "06:30", "location": "dock-17-warehouse", "activity": "floor inspection" },
+          { "time": "14:00", "location": "loading-bay-three", "activity": "inventory count" },
+          { "time": "20:30", "location": "container-canteen", "activity": "end-shift tea" }
+        ],
+        "weekend": [
+          { "time": "08:00", "location": "dock-17-warehouse", "activity": "skeleton crew check" },
+          { "time": "18:00", "location": "stormwall-walk", "activity": "phone calls" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 17,
+        "temperament": "direct",
+        "likes": ["labeled shelves", "sturdy boots", "kept promises"],
+        "dislikes": ["blocked exits", "loose straps"]
+      },
+      "portraitSeed": "lena-brake-warehouse-lights",
+      "outfit": {
+        "primaryColor": "#1b4332",
+        "secondaryColor": "#b7e4c7",
+        "accentColor": "#ffba08"
+      },
+      "dialogueBarks": [
+        "Clipboards do not lie, people do.",
+        "Mind the forklift lane.",
+        "If it is not labeled, it is lost."
+      ]
+    },
+    {
+      "id": "npc-tideworks-pax-oro",
+      "displayName": "Pax Oro",
+      "role": "salvage diver",
+      "districtId": "tideworks",
+      "schedule": {
+        "weekday": [
+          { "time": "04:30", "location": "stormwall-dive-locker", "activity": "gear check" },
+          { "time": "11:00", "location": "dock-17-turnout", "activity": "salvage dropoff" },
+          { "time": "17:30", "location": "container-canteen", "activity": "warming up" }
+        ],
+        "weekend": [
+          { "time": "06:00", "location": "stormwall-dive-locker", "activity": "private charter prep" },
+          { "time": "21:00", "location": "breakwater-edge", "activity": "watching black water" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 7,
+        "temperament": "quiet",
+        "likes": ["dry towels", "salvaged brass", "low voices"],
+        "dislikes": ["bright beams", "questions about depth"]
+      },
+      "portraitSeed": "pax-oro-dive-locker",
+      "outfit": {
+        "primaryColor": "#001219",
+        "secondaryColor": "#0a9396",
+        "accentColor": "#e9d8a6"
+      },
+      "dialogueBarks": [
+        "The harbor keeps more than it returns.",
+        "Do not ask what made that dent.",
+        "Deep water changes the sound of your name."
+      ]
+    },
+    {
+      "id": "npc-coral-heights-ivy-sato",
+      "displayName": "Ivy Sato",
+      "role": "gallery curator",
+      "districtId": "coral-heights",
+      "schedule": {
+        "weekday": [
+          { "time": "09:00", "location": "whitewake-gallery", "activity": "opening exhibition lights" },
+          { "time": "14:00", "location": "coral-heights-cafe", "activity": "collector meetings" },
+          { "time": "20:00", "location": "whitewake-gallery", "activity": "private viewing" }
+        ],
+        "weekend": [
+          { "time": "11:00", "location": "whitewake-gallery", "activity": "artist walkthrough" },
+          { "time": "19:00", "location": "seacliff-promenade", "activity": "donor reception" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 10,
+        "temperament": "polished",
+        "likes": ["discretion", "original work", "clean presentation"],
+        "dislikes": ["loud entrances", "smudged frames"]
+      },
+      "portraitSeed": "ivy-sato-gallery-white",
+      "outfit": {
+        "primaryColor": "#f8f9fa",
+        "secondaryColor": "#212529",
+        "accentColor": "#c77dff"
+      },
+      "dialogueBarks": [
+        "Please let the piece breathe.",
+        "Taste is not a price tag, despite rumors.",
+        "The quiet guests notice the most."
+      ]
+    },
+    {
+      "id": "npc-coral-heights-rafa-noon",
+      "displayName": "Rafa Noon",
+      "role": "private fitness coach",
+      "districtId": "coral-heights",
+      "schedule": {
+        "weekday": [
+          { "time": "05:30", "location": "seacliff-promenade", "activity": "sunrise clients" },
+          { "time": "12:00", "location": "coral-heights-gym", "activity": "strength sessions" },
+          { "time": "18:30", "location": "tower-garden-loop", "activity": "cooldown walks" }
+        ],
+        "weekend": [
+          { "time": "07:00", "location": "seacliff-promenade", "activity": "group run" },
+          { "time": "16:00", "location": "coral-heights-gym", "activity": "recovery clinic" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 19,
+        "temperament": "encouraging",
+        "likes": ["consistency", "hydration", "early starts"],
+        "dislikes": ["excuses", "slippery shoes"]
+      },
+      "portraitSeed": "rafa-noon-seacliff",
+      "outfit": {
+        "primaryColor": "#14213d",
+        "secondaryColor": "#e5e5e5",
+        "accentColor": "#fca311"
+      },
+      "dialogueBarks": [
+        "One more block. The rain is just scenery.",
+        "Stretch before you negotiate with stairs.",
+        "Strong habits survive bad weather."
+      ]
+    },
+    {
+      "id": "npc-coral-heights-mina-azure",
+      "displayName": "Mina Azure",
+      "role": "concierge",
+      "districtId": "coral-heights",
+      "schedule": {
+        "weekday": [
+          { "time": "07:00", "location": "opal-tower-lobby", "activity": "resident arrivals" },
+          { "time": "13:00", "location": "tower-garden-loop", "activity": "vendor coordination" },
+          { "time": "22:00", "location": "opal-tower-lobby", "activity": "late check-ins" }
+        ],
+        "weekend": [
+          { "time": "09:00", "location": "opal-tower-lobby", "activity": "brunch reservations" },
+          { "time": "21:00", "location": "seacliff-promenade", "activity": "guest pickups" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 14,
+        "temperament": "graceful",
+        "likes": ["advance notice", "tidy requests", "good umbrellas"],
+        "dislikes": ["lobby scenes", "muddy footprints"]
+      },
+      "portraitSeed": "mina-azure-opal-lobby",
+      "outfit": {
+        "primaryColor": "#003049",
+        "secondaryColor": "#fdf0d5",
+        "accentColor": "#669bbc"
+      },
+      "dialogueBarks": [
+        "I can arrange almost anything with notice.",
+        "The west elevator is temperamental tonight.",
+        "Please lower your voice near the orchids."
+      ]
+    },
+    {
+      "id": "npc-skyline-pier-cass-wren",
+      "displayName": "Cass Wren",
+      "role": "club lighting tech",
+      "districtId": "skyline-pier",
+      "schedule": {
+        "weekday": [
+          { "time": "13:00", "location": "lumen-club-stage", "activity": "fixture programming" },
+          { "time": "20:00", "location": "skyline-pier-boardwalk", "activity": "pre-show meal" },
+          { "time": "02:00", "location": "lumen-club-stage", "activity": "closing teardown" }
+        ],
+        "weekend": [
+          { "time": "15:00", "location": "lumen-club-stage", "activity": "guest show setup" },
+          { "time": "03:00", "location": "pier-service-door", "activity": "gear loadout" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 13,
+        "temperament": "focused",
+        "likes": ["clean cues", "spare cables", "quiet load-ins"],
+        "dislikes": ["tripped breakers", "hands on the board"]
+      },
+      "portraitSeed": "cass-wren-lumen-rig",
+      "outfit": {
+        "primaryColor": "#10002b",
+        "secondaryColor": "#e0aaff",
+        "accentColor": "#80ffdb"
+      },
+      "dialogueBarks": [
+        "Do not stare straight into the rig.",
+        "Every beat gets a color.",
+        "If the pier goes dark, blame the breaker room."
+      ]
+    },
+    {
+      "id": "npc-skyline-pier-orin-glass",
+      "displayName": "Orin Glass",
+      "role": "marina broker",
+      "districtId": "skyline-pier",
+      "schedule": {
+        "weekday": [
+          { "time": "08:30", "location": "skyline-marina-office", "activity": "slip paperwork" },
+          { "time": "14:00", "location": "pier-service-door", "activity": "vendor calls" },
+          { "time": "21:00", "location": "skyline-pier-boardwalk", "activity": "client drinks" }
+        ],
+        "weekend": [
+          { "time": "10:00", "location": "skyline-marina-office", "activity": "tour scheduling" },
+          { "time": "22:00", "location": "lumen-club-balcony", "activity": "networking" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 6,
+        "temperament": "smooth",
+        "likes": ["clean ledgers", "polite introductions", "expensive watches"],
+        "dislikes": ["surprises", "public pressure"]
+      },
+      "portraitSeed": "orin-glass-marina-chrome",
+      "outfit": {
+        "primaryColor": "#0d1b2a",
+        "secondaryColor": "#e0e1dd",
+        "accentColor": "#f4d35e"
+      },
+      "dialogueBarks": [
+        "The pier runs on introductions.",
+        "Nothing floats without paperwork.",
+        "Be memorable for the right reasons."
+      ]
+    },
+    {
+      "id": "npc-skyline-pier-talia-reef",
+      "displayName": "Talia Reef",
+      "role": "late-night radio host",
+      "districtId": "skyline-pier",
+      "schedule": {
+        "weekday": [
+          { "time": "11:00", "location": "harborwave-studio", "activity": "show prep" },
+          { "time": "19:00", "location": "skyline-pier-boardwalk", "activity": "listener interviews" },
+          { "time": "23:00", "location": "harborwave-studio", "activity": "live broadcast" }
+        ],
+        "weekend": [
+          { "time": "14:00", "location": "harborwave-studio", "activity": "recording segments" },
+          { "time": "00:00", "location": "lumen-club-balcony", "activity": "remote broadcast" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 16,
+        "temperament": "curious",
+        "likes": ["strange stories", "clear audio", "city rumors"],
+        "dislikes": ["dead air", "fake callers"]
+      },
+      "portraitSeed": "talia-reef-radio-neon",
+      "outfit": {
+        "primaryColor": "#240046",
+        "secondaryColor": "#ffafcc",
+        "accentColor": "#bde0fe"
+      },
+      "dialogueBarks": [
+        "You are on after the weather break.",
+        "The city confesses better after midnight.",
+        "Keep it vivid, keep it brief."
+      ]
+    },
+    {
+      "id": "npc-storm-drains-newt-kade",
+      "displayName": "Newt Kade",
+      "role": "tunnel cartographer",
+      "districtId": "storm-drains",
+      "schedule": {
+        "weekday": [
+          { "time": "03:00", "location": "pump-room-seven", "activity": "waterline notes" },
+          { "time": "11:00", "location": "drain-market-ledge", "activity": "map updates" },
+          { "time": "19:00", "location": "old-outfall-gate", "activity": "route checks" }
+        ],
+        "weekend": [
+          { "time": "04:00", "location": "pump-room-seven", "activity": "storm watch" },
+          { "time": "15:00", "location": "drain-market-ledge", "activity": "trading sketches" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 5,
+        "temperament": "wary",
+        "likes": ["accurate maps", "dry socks", "battery packs"],
+        "dislikes": ["echoing footsteps", "blocked grates"]
+      },
+      "portraitSeed": "newt-kade-drain-map",
+      "outfit": {
+        "primaryColor": "#081c15",
+        "secondaryColor": "#40916c",
+        "accentColor": "#d8f3dc"
+      },
+      "dialogueBarks": [
+        "The water remembers every wrong turn.",
+        "Mark your exits before you need them.",
+        "Some tunnels sound empty on purpose."
+      ]
+    },
+    {
+      "id": "npc-storm-drains-sable-quinn",
+      "displayName": "Sable Quinn",
+      "role": "hidden market medic",
+      "districtId": "storm-drains",
+      "schedule": {
+        "weekday": [
+          { "time": "02:00", "location": "drain-market-ledge", "activity": "patching scrapes" },
+          { "time": "10:00", "location": "pump-room-seven", "activity": "supply inventory" },
+          { "time": "18:00", "location": "old-outfall-gate", "activity": "checking weather gates" }
+        ],
+        "weekend": [
+          { "time": "01:00", "location": "drain-market-ledge", "activity": "night clinic" },
+          { "time": "13:00", "location": "pump-room-seven", "activity": "equipment cleaning" }
+        ]
+      },
+      "relationship": {
+        "initialTrust": 20,
+        "temperament": "steady",
+        "likes": ["honest symptoms", "clean bandages", "quiet waiting"],
+        "dislikes": ["panic", "dirty tools"]
+      },
+      "portraitSeed": "sable-quinn-low-light",
+      "outfit": {
+        "primaryColor": "#2d3142",
+        "secondaryColor": "#bfc0c0",
+        "accentColor": "#ef8354"
+      },
+      "dialogueBarks": [
+        "Sit down before you fall down.",
+        "I treat bad luck, not bad manners.",
+        "Storm drains are no place for pride."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "description": "Fictional low-poly city building archetypes for Neon Harbor web gameplay scenes.",
+  "units": {
+    "footprint": "grid cells",
+    "height": "meters"
+  },
+  "buildings": [
+    {
+      "id": "bldg_rust_quay_tide_motel",
+      "displayName": "Tide Motel Block",
+      "districtId": "rust_quay",
+      "footprint": { "width": 4, "depth": 3 },
+      "height": 12,
+      "facadeColors": ["#6b5962", "#9b7f78", "#2f3438"],
+      "signage": { "style": "vertical-neon", "text": "TIDE", "colors": ["#ff6b8a", "#56d6ff"] },
+      "interactableType": "safehouse"
+    },
+    {
+      "id": "bldg_rust_quay_pawn_corner",
+      "displayName": "Quay Pawn Corner",
+      "districtId": "rust_quay",
+      "footprint": { "width": 3, "depth": 3 },
+      "height": 8,
+      "facadeColors": ["#4e5752", "#8c8f72", "#1f2526"],
+      "signage": { "style": "roof-box", "text": "PAWN", "colors": ["#f6d365", "#fda085"] },
+      "interactableType": "vendor"
+    },
+    {
+      "id": "bldg_rust_quay_rain_laundry",
+      "displayName": "Rainlight Laundry",
+      "districtId": "rust_quay",
+      "footprint": { "width": 3, "depth": 2 },
+      "height": 7,
+      "facadeColors": ["#62727a", "#c7d0c5", "#283036"],
+      "signage": { "style": "window-strip", "text": "SPIN", "colors": ["#8af7ff", "#ffffff"] },
+      "interactableType": "laundry"
+    },
+    {
+      "id": "bldg_rust_quay_salt_stall_row",
+      "displayName": "Salt Stall Row",
+      "districtId": "rust_quay",
+      "footprint": { "width": 5, "depth": 2 },
+      "height": 5,
+      "facadeColors": ["#5a4b45", "#b48b62", "#202326"],
+      "signage": { "style": "awning", "text": "OPEN", "colors": ["#7cffb2", "#ffd166"] },
+      "interactableType": "vendor"
+    },
+    {
+      "id": "bldg_lantern_row_orchid_flats",
+      "displayName": "Orchid Flats",
+      "districtId": "lantern_row",
+      "footprint": { "width": 4, "depth": 4 },
+      "height": 24,
+      "facadeColors": ["#4f5368", "#c8a7c8", "#252938"],
+      "signage": { "style": "lobby-plaque", "text": "ORCHID", "colors": ["#f9a8d4", "#fef3c7"] },
+      "interactableType": "apartment"
+    },
+    {
+      "id": "bldg_lantern_row_lumen_diner",
+      "displayName": "Lumen Diner",
+      "districtId": "lantern_row",
+      "footprint": { "width": 4, "depth": 2 },
+      "height": 6,
+      "facadeColors": ["#d8d0b8", "#e75f63", "#334155"],
+      "signage": { "style": "neon-script", "text": "LUMEN", "colors": ["#ff4d6d", "#fef08a"] },
+      "interactableType": "vendor"
+    },
+    {
+      "id": "bldg_lantern_row_parts_desk",
+      "displayName": "Lantern Parts Desk",
+      "districtId": "lantern_row",
+      "footprint": { "width": 3, "depth": 3 },
+      "height": 9,
+      "facadeColors": ["#39464f", "#76848c", "#c4a35a"],
+      "signage": { "style": "hanging-panel", "text": "PARTS", "colors": ["#facc15", "#93c5fd"] },
+      "interactableType": "tool_vendor"
+    },
+    {
+      "id": "bldg_lantern_row_newsbox_arcade",
+      "displayName": "Newsbox Arcade",
+      "districtId": "lantern_row",
+      "footprint": { "width": 5, "depth": 3 },
+      "height": 10,
+      "facadeColors": ["#42364a", "#7b6a9b", "#1f1c2c"],
+      "signage": { "style": "marquee", "text": "ARCADE", "colors": ["#c084fc", "#22d3ee"] },
+      "interactableType": "side_activity"
+    },
+    {
+      "id": "bldg_glass_market_old_print_shop",
+      "displayName": "Old Print Shop",
+      "districtId": "glass_market",
+      "footprint": { "width": 4, "depth": 4 },
+      "height": 14,
+      "facadeColors": ["#596169", "#d6d3c4", "#2c3035"],
+      "signage": { "style": "painted-wall", "text": "PRINT", "colors": ["#e5e7eb", "#38bdf8"] },
+      "interactableType": "business_front"
+    },
+    {
+      "id": "bldg_glass_market_harbor_auto",
+      "displayName": "Harbor Auto Showroom",
+      "districtId": "glass_market",
+      "footprint": { "width": 6, "depth": 4 },
+      "height": 11,
+      "facadeColors": ["#1f2937", "#9ca3af", "#d1d5db"],
+      "signage": { "style": "backlit-logo", "text": "HARBOR AUTO", "colors": ["#60a5fa", "#f8fafc"] },
+      "interactableType": "vehicle_vendor"
+    },
+    {
+      "id": "bldg_glass_market_crystal_grocer",
+      "displayName": "Crystal Grocer",
+      "districtId": "glass_market",
+      "footprint": { "width": 4, "depth": 3 },
+      "height": 12,
+      "facadeColors": ["#d8dee3", "#7dd3fc", "#475569"],
+      "signage": { "style": "canopy-band", "text": "GROCER", "colors": ["#34d399", "#ecfccb"] },
+      "interactableType": "vendor"
+    },
+    {
+      "id": "bldg_glass_market_meter_lofts",
+      "displayName": "Meter Lofts",
+      "districtId": "glass_market",
+      "footprint": { "width": 5, "depth": 4 },
+      "height": 36,
+      "facadeColors": ["#51606f", "#aab7c4", "#24313f"],
+      "signage": { "style": "address-glow", "text": "808", "colors": ["#f0abfc", "#bae6fd"] },
+      "interactableType": "apartment"
+    },
+    {
+      "id": "bldg_tideworks_wake_warehouse",
+      "displayName": "Wake Warehouse",
+      "districtId": "tideworks",
+      "footprint": { "width": 8, "depth": 6 },
+      "height": 18,
+      "facadeColors": ["#374151", "#64748b", "#1f2937"],
+      "signage": { "style": "stenciled-panel", "text": "WAKE", "colors": ["#f97316", "#fef3c7"] },
+      "interactableType": "warehouse"
+    },
+    {
+      "id": "bldg_tideworks_sable_chain_depot",
+      "displayName": "Sable Chain Depot",
+      "districtId": "tideworks",
+      "footprint": { "width": 6, "depth": 5 },
+      "height": 16,
+      "facadeColors": ["#2f3a3d", "#566e6b", "#111827"],
+      "signage": { "style": "gate-banner", "text": "SABLE", "colors": ["#a7f3d0", "#94a3b8"] },
+      "interactableType": "supplier"
+    },
+    {
+      "id": "bldg_tideworks_crane_office",
+      "displayName": "Crane Foot Office",
+      "districtId": "tideworks",
+      "footprint": { "width": 3, "depth": 3 },
+      "height": 13,
+      "facadeColors": ["#6b5f4a", "#d19a3e", "#27313a"],
+      "signage": { "style": "utility-light", "text": "YARD", "colors": ["#fbbf24", "#f8fafc"] },
+      "interactableType": "checkpoint"
+    },
+    {
+      "id": "bldg_tideworks_fog_coldstore",
+      "displayName": "Fog Coldstore",
+      "districtId": "tideworks",
+      "footprint": { "width": 7, "depth": 5 },
+      "height": 15,
+      "facadeColors": ["#d7e0df", "#8aa4a8", "#334155"],
+      "signage": { "style": "cooler-panel", "text": "COLD", "colors": ["#67e8f9", "#f8fafc"] },
+      "interactableType": "storage"
+    },
+    {
+      "id": "bldg_coral_heights_coral_manor",
+      "displayName": "Coral Manor",
+      "districtId": "coral_heights",
+      "footprint": { "width": 7, "depth": 5 },
+      "height": 42,
+      "facadeColors": ["#e9c4b2", "#fff1e6", "#60505f"],
+      "signage": { "style": "stone-plaque", "text": "CORAL", "colors": ["#fb7185", "#fff7ed"] },
+      "interactableType": "premium_property"
+    },
+    {
+      "id": "bldg_coral_heights_decor_gallery",
+      "displayName": "Coral Decor Gallery",
+      "districtId": "coral_heights",
+      "footprint": { "width": 5, "depth": 3 },
+      "height": 13,
+      "facadeColors": ["#f3e8df", "#94a3b8", "#384152"],
+      "signage": { "style": "minimal-lit", "text": "DECOR", "colors": ["#fda4af", "#f8fafc"] },
+      "interactableType": "furniture_vendor"
+    },
+    {
+      "id": "bldg_coral_heights_causeway_guardhouse",
+      "displayName": "Causeway Guardhouse",
+      "districtId": "coral_heights",
+      "footprint": { "width": 3, "depth": 2 },
+      "height": 7,
+      "facadeColors": ["#ede9e0", "#7f8a96", "#2f3640"],
+      "signage": { "style": "warning-bar", "text": "GATE", "colors": ["#fbbf24", "#111827"] },
+      "interactableType": "checkpoint"
+    },
+    {
+      "id": "bldg_coral_heights_koi_tower",
+      "displayName": "Koi Tower",
+      "districtId": "coral_heights",
+      "footprint": { "width": 5, "depth": 5 },
+      "height": 58,
+      "facadeColors": ["#f9fafb", "#a7c7c5", "#4b5563"],
+      "signage": { "style": "crown-glow", "text": "KOI", "colors": ["#fb7185", "#5eead4"] },
+      "interactableType": "apartment"
+    },
+    {
+      "id": "bldg_skyline_pier_ticket_booth",
+      "displayName": "Closed Ticket Booth",
+      "districtId": "skyline_pier",
+      "footprint": { "width": 3, "depth": 2 },
+      "height": 6,
+      "facadeColors": ["#2b3340", "#e11d48", "#f8fafc"],
+      "signage": { "style": "bulb-frame", "text": "TICKETS", "colors": ["#fbbf24", "#f43f5e"] },
+      "interactableType": "dead_drop"
+    },
+    {
+      "id": "bldg_skyline_pier_gallery",
+      "displayName": "Pier Gallery",
+      "districtId": "skyline_pier",
+      "footprint": { "width": 5, "depth": 4 },
+      "height": 18,
+      "facadeColors": ["#111827", "#475569", "#f4f4f5"],
+      "signage": { "style": "lightbox", "text": "GALLERY", "colors": ["#c4b5fd", "#f8fafc"] },
+      "interactableType": "premium_vendor"
+    },
+    {
+      "id": "bldg_skyline_pier_turnstile_house",
+      "displayName": "Turnstile House",
+      "districtId": "skyline_pier",
+      "footprint": { "width": 4, "depth": 3 },
+      "height": 9,
+      "facadeColors": ["#253041", "#64748b", "#0f172a"],
+      "signage": { "style": "transit-strip", "text": "PIER", "colors": ["#38bdf8", "#f8fafc"] },
+      "interactableType": "checkpoint"
+    },
+    {
+      "id": "bldg_skyline_pier_wave_suite",
+      "displayName": "Wave Suite",
+      "districtId": "skyline_pier",
+      "footprint": { "width": 6, "depth": 5 },
+      "height": 44,
+      "facadeColors": ["#0f172a", "#334155", "#7dd3fc"],
+      "signage": { "style": "skyline-crown", "text": "WAVE", "colors": ["#22d3ee", "#e0f2fe"] },
+      "interactableType": "premium_property"
+    },
+    {
+      "id": "bldg_storm_drains_cistern_vault",
+      "displayName": "Cistern Vault",
+      "districtId": "storm_drains",
+      "footprint": { "width": 5, "depth": 5 },
+      "height": 8,
+      "facadeColors": ["#2f3c3f", "#596a64", "#141a1d"],
+      "signage": { "style": "paint-marker", "text": "VAULT", "colors": ["#86efac", "#d9f99d"] },
+      "interactableType": "hidden_storage"
+    },
+    {
+      "id": "bldg_storm_drains_pump_room",
+      "displayName": "Old Pump Room",
+      "districtId": "storm_drains",
+      "footprint": { "width": 4, "depth": 4 },
+      "height": 9,
+      "facadeColors": ["#3b484b", "#708079", "#1f2937"],
+      "signage": { "style": "rusted-plate", "text": "PUMP", "colors": ["#f59e0b", "#f8fafc"] },
+      "interactableType": "utility"
+    },
+    {
+      "id": "bldg_storm_drains_floodgate_nook",
+      "displayName": "Floodgate Nook",
+      "districtId": "storm_drains",
+      "footprint": { "width": 3, "depth": 2 },
+      "height": 5,
+      "facadeColors": ["#27353a", "#465a5f", "#0f172a"],
+      "signage": { "style": "chalk-symbol", "text": "GATE", "colors": ["#a7f3d0", "#e5e7eb"] },
+      "interactableType": "discovery"
+    },
+    {
+      "id": "bldg_storm_drains_marrow_vendor",
+      "displayName": "Marrow Utility Counter",
+      "districtId": "storm_drains",
+      "footprint": { "width": 4, "depth": 3 },
+      "height": 7,
+      "facadeColors": ["#263238", "#607d74", "#1b2026"],
+      "signage": { "style": "single-tube", "text": "SUPPLY", "colors": ["#5eead4", "#fef9c3"] },
+      "interactableType": "supplier"
+    }
+  ]
+}

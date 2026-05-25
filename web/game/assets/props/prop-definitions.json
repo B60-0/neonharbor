@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "packId": "neon-harbor-browser-prop-starter",
+  "description": "Fictional low-poly prop definitions for Neon Harbor browser gameplay scenes.",
+  "units": {
+    "dimensions": "meters",
+    "colors": "hex",
+    "placementTags": "world-builder semantic tags"
+  },
+  "props": [
+    {
+      "id": "prop-rust-quay-bent-streetlight",
+      "displayName": "Bent Quay Streetlight",
+      "category": "streetlight",
+      "dimensions": { "width": 0.35, "depth": 0.35, "height": 4.8 },
+      "colors": ["#263238", "#607d8b", "#7dd3fc"],
+      "placementTags": ["exterior", "sidewalk", "rust_quay", "night_lighting", "rain_safe"],
+      "interactableHints": ["casts_pool_light", "can_flicker", "blocks_small_path"]
+    },
+    {
+      "id": "prop-lantern-row-paper-lamp-post",
+      "displayName": "Paper Lamp Post",
+      "category": "streetlight",
+      "dimensions": { "width": 0.55, "depth": 0.55, "height": 3.2 },
+      "colors": ["#2f3542", "#f97316", "#fef3c7"],
+      "placementTags": ["exterior", "plaza", "lantern_row", "pedestrian_zone", "night_lighting"],
+      "interactableHints": ["ambient_glow", "fragile_cover", "good_landmark"]
+    },
+    {
+      "id": "prop-glass-market-chrome-bollard-light",
+      "displayName": "Chrome Bollard Light",
+      "category": "streetlight",
+      "dimensions": { "width": 0.28, "depth": 0.28, "height": 0.95 },
+      "colors": ["#d1d5db", "#475569", "#bae6fd"],
+      "placementTags": ["exterior", "walkway", "glass_market", "edge_marker", "night_lighting"],
+      "interactableHints": ["low_obstacle", "reflective_surface", "vehicle_boundary"]
+    },
+    {
+      "id": "prop-rust-quay-rain-bin",
+      "displayName": "Rain-Slick Waste Bin",
+      "category": "bin",
+      "dimensions": { "width": 0.7, "depth": 0.55, "height": 1.05 },
+      "colors": ["#1f2937", "#4b5563", "#22c55e"],
+      "placementTags": ["exterior", "alley", "rust_quay", "trash_for_cash", "cover_small"],
+      "interactableHints": ["searchable_container", "minor_loot", "can_tip_over"]
+    },
+    {
+      "id": "prop-glass-market-recycle-trio",
+      "displayName": "Market Recycle Trio",
+      "category": "bin",
+      "dimensions": { "width": 1.8, "depth": 0.55, "height": 1.1 },
+      "colors": ["#0891b2", "#16a34a", "#facc15", "#334155"],
+      "placementTags": ["exterior", "market", "glass_market", "sidewalk", "trash_for_cash"],
+      "interactableHints": ["searchable_container", "sorting_visual", "blocks_medium_path"]
+    },
+    {
+      "id": "prop-storm-drains-rusted-service-bin",
+      "displayName": "Rusted Service Bin",
+      "category": "bin",
+      "dimensions": { "width": 1.2, "depth": 0.8, "height": 1.15 },
+      "colors": ["#3f3f34", "#92400e", "#111827"],
+      "placementTags": ["interior", "storm_drains", "utility", "damp", "cover_medium"],
+      "interactableHints": ["searchable_container", "metal_clang", "conceals_small_pickup"]
+    },
+    {
+      "id": "prop-lantern-row-plaza-bench",
+      "displayName": "Lantern Plaza Bench",
+      "category": "bench",
+      "dimensions": { "width": 2.2, "depth": 0.65, "height": 0.9 },
+      "colors": ["#374151", "#c084fc", "#f8fafc"],
+      "placementTags": ["exterior", "plaza", "lantern_row", "rest_spot", "npc_idle"],
+      "interactableHints": ["sit_prompt", "npc_meeting_point", "cover_low"]
+    },
+    {
+      "id": "prop-coral-heights-terrace-bench",
+      "displayName": "Terrace Bench",
+      "category": "bench",
+      "dimensions": { "width": 2.4, "depth": 0.7, "height": 0.85 },
+      "colors": ["#f8fafc", "#94a3b8", "#fb7185"],
+      "placementTags": ["exterior", "coral_heights", "promenade", "premium", "npc_idle"],
+      "interactableHints": ["sit_prompt", "photo_spot", "clean_surface"]
+    },
+    {
+      "id": "prop-tideworks-pallet-bench",
+      "displayName": "Pallet Break Bench",
+      "category": "bench",
+      "dimensions": { "width": 2.0, "depth": 0.75, "height": 0.8 },
+      "colors": ["#6b4f3a", "#374151", "#f59e0b"],
+      "placementTags": ["exterior", "tideworks", "loading_bay", "worker_break", "cover_low"],
+      "interactableHints": ["sit_prompt", "rough_surface", "near_worker_npc"]
+    },
+    {
+      "id": "prop-rust-quay-motel-sign",
+      "displayName": "Tide Motel Arrow Sign",
+      "category": "sign",
+      "dimensions": { "width": 1.7, "depth": 0.25, "height": 2.6 },
+      "colors": ["#111827", "#ff6b8a", "#56d6ff"],
+      "placementTags": ["exterior", "rust_quay", "motel", "wayfinding", "neon_signage"],
+      "interactableHints": ["landmark", "emissive_neon", "readable_text"]
+    },
+    {
+      "id": "prop-tideworks-loading-zone-sign",
+      "displayName": "Loading Zone Sign",
+      "category": "sign",
+      "dimensions": { "width": 0.9, "depth": 0.16, "height": 2.1 },
+      "colors": ["#1f2937", "#fbbf24", "#f8fafc"],
+      "placementTags": ["exterior", "tideworks", "loading_bay", "traffic", "wayfinding"],
+      "interactableHints": ["readable_text", "route_boundary", "vehicle_hint"]
+    },
+    {
+      "id": "prop-skyline-pier-club-marquee",
+      "displayName": "Pier Club Marquee",
+      "category": "sign",
+      "dimensions": { "width": 3.2, "depth": 0.45, "height": 1.3 },
+      "colors": ["#10002b", "#e0aaff", "#80ffdb"],
+      "placementTags": ["exterior", "skyline_pier", "nightlife", "facade_mount", "neon_signage"],
+      "interactableHints": ["ambient_glow", "readable_text", "quest_meeting_marker"]
+    },
+    {
+      "id": "prop-glass-market-atm-kiosk",
+      "displayName": "Glass Market ATM",
+      "category": "atm",
+      "dimensions": { "width": 0.9, "depth": 0.75, "height": 1.7 },
+      "colors": ["#0f172a", "#60a5fa", "#d1d5db"],
+      "placementTags": ["exterior", "glass_market", "money", "sidewalk", "well_lit"],
+      "interactableHints": ["atm_prompt", "cash_withdrawal", "weekly_reset"]
+    },
+    {
+      "id": "prop-coral-heights-lobby-atm",
+      "displayName": "Lobby ATM",
+      "category": "atm",
+      "dimensions": { "width": 0.85, "depth": 0.65, "height": 1.6 },
+      "colors": ["#f8fafc", "#64748b", "#38bdf8"],
+      "placementTags": ["interior", "coral_heights", "lobby", "money", "premium"],
+      "interactableHints": ["atm_prompt", "cash_withdrawal", "quiet_zone"]
+    },
+    {
+      "id": "prop-lantern-row-soda-vending",
+      "displayName": "Lantern Soda Vending",
+      "category": "vending",
+      "dimensions": { "width": 0.95, "depth": 0.85, "height": 1.95 },
+      "colors": ["#ef4444", "#fef3c7", "#1f2937"],
+      "placementTags": ["exterior", "lantern_row", "diner", "side_activity", "well_lit"],
+      "interactableHints": ["vending_prompt", "small_purchase", "can_jam"]
+    },
+    {
+      "id": "prop-rust-quay-motel-snack-machine",
+      "displayName": "Motel Snack Machine",
+      "category": "vending",
+      "dimensions": { "width": 1.0, "depth": 0.8, "height": 1.9 },
+      "colors": ["#312e81", "#fbbf24", "#94a3b8"],
+      "placementTags": ["interior", "rust_quay", "motel", "lobby", "side_activity"],
+      "interactableHints": ["vending_prompt", "small_purchase", "flickering_panel"]
+    },
+    {
+      "id": "prop-skyline-pier-ticket-vending",
+      "displayName": "Pier Ticket Vending",
+      "category": "vending",
+      "dimensions": { "width": 1.15, "depth": 0.75, "height": 1.75 },
+      "colors": ["#253041", "#38bdf8", "#f8fafc"],
+      "placementTags": ["exterior", "skyline_pier", "ticketing", "queue_area", "wayfinding"],
+      "interactableHints": ["vending_prompt", "ticket_stub_pickup", "queue_anchor"]
+    },
+    {
+      "id": "prop-tideworks-blue-loading-crate",
+      "displayName": "Blue Loading Crate",
+      "category": "loading_crate",
+      "dimensions": { "width": 1.4, "depth": 1.1, "height": 1.0 },
+      "colors": ["#1d4ed8", "#93c5fd", "#1f2937"],
+      "placementTags": ["exterior", "tideworks", "loading_bay", "stackable", "cover_medium"],
+      "interactableHints": ["pushable_light", "climb_step", "blocks_medium_path"]
+    },
+    {
+      "id": "prop-tideworks-tarped-cargo-stack",
+      "displayName": "Tarped Cargo Stack",
+      "category": "loading_crate",
+      "dimensions": { "width": 2.4, "depth": 1.6, "height": 1.45 },
+      "colors": ["#334155", "#64748b", "#22c55e"],
+      "placementTags": ["exterior", "tideworks", "warehouse", "cover_high", "stackable"],
+      "interactableHints": ["cover_object", "conceals_route", "rain_shedding"]
+    },
+    {
+      "id": "prop-rust-quay-cardboard-crates",
+      "displayName": "Cardboard Crate Cluster",
+      "category": "loading_crate",
+      "dimensions": { "width": 1.6, "depth": 1.2, "height": 1.25 },
+      "colors": ["#a16207", "#d6a45f", "#3f2f1f"],
+      "placementTags": ["exterior", "rust_quay", "alley", "stackable", "cover_medium"],
+      "interactableHints": ["breakable_light", "minor_loot", "rustle_audio"]
+    },
+    {
+      "id": "prop-safehouse-foldout-couch",
+      "displayName": "Foldout Safehouse Couch",
+      "category": "safehouse_furniture",
+      "dimensions": { "width": 2.1, "depth": 0.95, "height": 0.8 },
+      "colors": ["#3f3f46", "#7c3aed", "#111827"],
+      "placementTags": ["interior", "safehouse", "living_area", "rest_spot", "furniture"],
+      "interactableHints": ["rest_prompt", "stash_under_seat", "comfort_low"]
+    },
+    {
+      "id": "prop-safehouse-work-table",
+      "displayName": "Scuffed Work Table",
+      "category": "safehouse_furniture",
+      "dimensions": { "width": 1.8, "depth": 0.9, "height": 0.9 },
+      "colors": ["#4b5563", "#a3a3a3", "#f59e0b"],
+      "placementTags": ["interior", "safehouse", "work_area", "crafting_adjacent", "furniture"],
+      "interactableHints": ["surface_for_items", "station_adjacent", "inspection_prompt"]
+    },
+    {
+      "id": "prop-safehouse-metal-locker",
+      "displayName": "Metal Safehouse Locker",
+      "category": "safehouse_furniture",
+      "dimensions": { "width": 0.85, "depth": 0.65, "height": 1.9 },
+      "colors": ["#1f2937", "#64748b", "#22d3ee"],
+      "placementTags": ["interior", "safehouse", "storage", "wall_aligned", "furniture"],
+      "interactableHints": ["stash_prompt", "lockable_storage", "inventory_container"]
+    },
+    {
+      "id": "prop-safehouse-rolling-mattress",
+      "displayName": "Rolling Mattress",
+      "category": "safehouse_furniture",
+      "dimensions": { "width": 1.1, "depth": 2.05, "height": 0.35 },
+      "colors": ["#475569", "#cbd5e1", "#0f172a"],
+      "placementTags": ["interior", "safehouse", "sleep_area", "rest_spot", "furniture"],
+      "interactableHints": ["rest_prompt", "moveable_light", "low_profile"]
+    },
+    {
+      "id": "prop-station-mixing-scale",
+      "displayName": "Mixing Station Scale",
+      "category": "station_prop",
+      "dimensions": { "width": 0.45, "depth": 0.35, "height": 0.25 },
+      "colors": ["#0f172a", "#94a3b8", "#5eead4"],
+      "placementTags": ["interior", "station", "mixing", "tabletop", "safehouse"],
+      "interactableHints": ["station_detail", "precision_tool", "do_not_use_as_standalone"]
+    },
+    {
+      "id": "prop-station-sealer-unit",
+      "displayName": "Compact Sealer Unit",
+      "category": "station_prop",
+      "dimensions": { "width": 0.75, "depth": 0.45, "height": 0.38 },
+      "colors": ["#374151", "#f97316", "#f8fafc"],
+      "placementTags": ["interior", "station", "packaging", "tabletop", "safehouse"],
+      "interactableHints": ["station_detail", "packaging_prompt", "soft_machine_hum"]
+    },
+    {
+      "id": "prop-station-ingredient-shelf",
+      "displayName": "Ingredient Shelf",
+      "category": "station_prop",
+      "dimensions": { "width": 1.3, "depth": 0.42, "height": 1.8 },
+      "colors": ["#1f2937", "#6b7280", "#a7f3d0"],
+      "placementTags": ["interior", "station", "storage", "wall_aligned", "safehouse"],
+      "interactableHints": ["inventory_visual", "station_adjacent", "blocks_small_path"]
+    },
+    {
+      "id": "prop-station-ledger-board",
+      "displayName": "Ledger Pin Board",
+      "category": "station_prop",
+      "dimensions": { "width": 1.2, "depth": 0.08, "height": 0.85 },
+      "colors": ["#422006", "#fef3c7", "#38bdf8"],
+      "placementTags": ["interior", "station", "planning", "wall_mount", "safehouse"],
+      "interactableHints": ["readable_summary", "quest_note_anchor", "nonblocking"]
+    },
+    {
+      "id": "prop-storm-drains-pump-console",
+      "displayName": "Old Pump Console",
+      "category": "station_prop",
+      "dimensions": { "width": 1.45, "depth": 0.7, "height": 1.25 },
+      "colors": ["#263238", "#607d74", "#f59e0b"],
+      "placementTags": ["interior", "storm_drains", "utility", "control_panel", "damp"],
+      "interactableHints": ["inspection_prompt", "ambient_blink", "route_gate_flavor"]
+    },
+    {
+      "id": "prop-skyline-pier-queue-rail",
+      "displayName": "Pier Queue Rail",
+      "category": "barrier",
+      "dimensions": { "width": 2.0, "depth": 0.18, "height": 1.05 },
+      "colors": ["#0f172a", "#38bdf8", "#cbd5e1"],
+      "placementTags": ["exterior", "skyline_pier", "queue_area", "pedestrian_control", "modular"],
+      "interactableHints": ["route_boundary", "vault_blocker", "low_visibility_at_night"]
+    }
+  ]
+}

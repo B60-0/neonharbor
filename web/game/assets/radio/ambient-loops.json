@@ -1,0 +1,91 @@
+{
+  "schema": "neon-harbor.radio.ambient-loops.v1",
+  "version": 1,
+  "loops": [
+    {
+      "id": "amb_rust_quay_rain_neon",
+      "displayName": "Rust Quay Rain Neon",
+      "districtIds": ["rust_quay"],
+      "category": "exterior",
+      "durationSeconds": 72,
+      "loopMode": "seamless",
+      "layers": ["fine_rain", "distant_horns", "neon_transformer_hum", "wet_tire_passbys"],
+      "mix": {
+        "baseGainDb": -13,
+        "duckingGroup": "radio_underlay",
+        "spatialRadiusMeters": 46
+      },
+      "timeTags": ["evening", "night"],
+      "weatherTags": ["rain", "fog"],
+      "fictionalAudioPath": "audio/ambient/amb_rust_quay_rain_neon.ogg"
+    },
+    {
+      "id": "amb_canal_stack_crane_shift",
+      "displayName": "Canal Stack Crane Shift",
+      "districtIds": ["canal_stack", "warehouse_crescent"],
+      "category": "industrial",
+      "durationSeconds": 64,
+      "loopMode": "seamless",
+      "layers": ["distant_cranes", "metal_gate_clacks", "low_freight_rumble", "water_slap"],
+      "mix": {
+        "baseGainDb": -15,
+        "duckingGroup": "radio_underlay",
+        "spatialRadiusMeters": 58
+      },
+      "timeTags": ["morning", "night"],
+      "weatherTags": ["clear", "rain"],
+      "fictionalAudioPath": "audio/ambient/amb_canal_stack_crane_shift.ogg"
+    },
+    {
+      "id": "amb_moonpool_tunnel_breathe",
+      "displayName": "Moonpool Tunnel Breathe",
+      "districtIds": ["glimmer_lane", "pearldrift"],
+      "category": "interior",
+      "durationSeconds": 80,
+      "loopMode": "seamless",
+      "layers": ["ventilation_sigh", "distant_train_air", "soft_crowd_murmur", "signage_buzz"],
+      "mix": {
+        "baseGainDb": -16,
+        "duckingGroup": "radio_underlay",
+        "spatialRadiusMeters": 34
+      },
+      "timeTags": ["day", "late"],
+      "weatherTags": ["any"],
+      "fictionalAudioPath": "audio/ambient/amb_moonpool_tunnel_breathe.ogg"
+    },
+    {
+      "id": "amb_breakwater_ferry_wake",
+      "displayName": "Breakwater Ferry Wake",
+      "districtIds": ["north_ferry", "breakwater_row"],
+      "category": "waterfront",
+      "durationSeconds": 68,
+      "loopMode": "seamless",
+      "layers": ["ferry_wake", "gull_like_synth_calls", "rope_creaks", "distant_public_chime"],
+      "mix": {
+        "baseGainDb": -14,
+        "duckingGroup": "radio_underlay",
+        "spatialRadiusMeters": 52
+      },
+      "timeTags": ["morning", "afternoon", "evening"],
+      "weatherTags": ["clear", "fog"],
+      "fictionalAudioPath": "audio/ambient/amb_breakwater_ferry_wake.ogg"
+    },
+    {
+      "id": "amb_safehouse_low_power",
+      "displayName": "Safehouse Low Power",
+      "districtIds": ["safehouse"],
+      "category": "safehouse",
+      "durationSeconds": 60,
+      "loopMode": "seamless",
+      "layers": ["small_fridge_hum", "pipe_ticks", "soft_wall_rain", "distant_radio_bleed"],
+      "mix": {
+        "baseGainDb": -18,
+        "duckingGroup": "interior_bed",
+        "spatialRadiusMeters": 18
+      },
+      "timeTags": ["any"],
+      "weatherTags": ["any"],
+      "fictionalAudioPath": "audio/ambient/amb_safehouse_low_power.ogg"
+    }
+  ]
+}

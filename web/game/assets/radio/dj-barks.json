@@ -1,0 +1,102 @@
+{
+  "schema": "neon-harbor.radio.dj-barks.v1",
+  "version": 1,
+  "barkPools": [
+    {
+      "id": "barks_talia_city",
+      "stationId": "station_nh_tidewire",
+      "hostId": "dj_talia_reef",
+      "tags": ["city", "night", "soft_drive"],
+      "lines": [
+        "Tidewire is keeping the lamps warm while the harbor thinks out loud.",
+        "If the street looks doubled, that is just neon doing its favorite trick.",
+        "Rust Quay, blink twice if the rain is winning. We already know the answer.",
+        "Small errands, big weather, clean turns. That is the city tonight."
+      ]
+    },
+    {
+      "id": "barks_talia_weather",
+      "stationId": "station_nh_tidewire",
+      "hostId": "dj_talia_reef",
+      "tags": ["weather", "rain", "fog"],
+      "lines": [
+        "Fog is coming in low over the east slips, so give yourself room to breathe.",
+        "Rain on the glass, signal in the walls, Tidewire in the middle.",
+        "Blue hour has officially overstayed its welcome, which is how we like it.",
+        "Keep your coat close and your headlights honest."
+      ]
+    },
+    {
+      "id": "barks_marco_logistics",
+      "stationId": "station_canal9",
+      "hostId": "dj_marco_keyline",
+      "tags": ["freight", "routes", "work"],
+      "lines": [
+        "Canal 9 Dispatch: fictional freight, real tempo, no paperwork until sunrise.",
+        "If a route looks simple from above, somebody forgot to draw the puddles.",
+        "Shift change is a rhythm section with badges, boots, and bad coffee.",
+        "Keep the manifest tidy and the rumors tidier."
+      ]
+    },
+    {
+      "id": "barks_marco_districts",
+      "stationId": "station_canal9",
+      "hostId": "dj_marco_keyline",
+      "tags": ["districts", "industrial", "bridges"],
+      "lines": [
+        "Bridge lights are cycling on Canal Stack, which means patience is now a local currency.",
+        "Warehouse Crescent is humming like it knows the chorus.",
+        "Glass Ferry traffic is moving in careful little waves tonight.",
+        "If you hear the crane bells, that is the harbor counting time."
+      ]
+    },
+    {
+      "id": "barks_iona_art",
+      "stationId": "station_moonpool",
+      "hostId": "dj_iona_lumen",
+      "tags": ["art", "interior", "dreamy"],
+      "lines": [
+        "Moonpool FM, broadcasting from a room that refuses to be accurately measured.",
+        "Tonight's color is somewhere between elevator brass and rainwater.",
+        "Leave the gallery slowly. The paintings need a moment to forget you.",
+        "We are under the street, above the noise, and beside the point."
+      ]
+    },
+    {
+      "id": "barks_iona_late",
+      "stationId": "station_moonpool",
+      "hostId": "dj_iona_lumen",
+      "tags": ["late", "quiet", "underground"],
+      "lines": [
+        "The tunnel air is patient tonight. Try to borrow some.",
+        "Late listeners, this one is for the footsteps that almost became plans.",
+        "Do not chase every echo. Some are just checking the room.",
+        "Moonpool keeps the lights low so your thoughts can sit up front."
+      ]
+    },
+    {
+      "id": "barks_sam_public",
+      "stationId": "station_breakwater_public",
+      "hostId": "dj_sam_osprey",
+      "tags": ["public", "local", "civic"],
+      "lines": [
+        "Breakwater Public thanks you for keeping the crosswalks neighborly.",
+        "The community board is full, the coffee is patient, and the phones mostly work.",
+        "Lost and found has gained one red umbrella and lost all confidence in labels.",
+        "Harbor stories continue after this brief instrumental pause."
+      ]
+    },
+    {
+      "id": "barks_sam_weather",
+      "stationId": "station_breakwater_public",
+      "hostId": "dj_sam_osprey",
+      "tags": ["weather", "ferry", "fog"],
+      "lines": [
+        "Ferry wake is mild, fog is moderate, and the gull-like synths remain unofficial.",
+        "North Ferry platforms are slick, so move like the floor has opinions.",
+        "Breakwater Row has clear lamps and low clouds for the next stretch.",
+        "Weather note: the harbor is shiny, stubborn, and open for careful business."
+      ]
+    }
+  ]
+}
