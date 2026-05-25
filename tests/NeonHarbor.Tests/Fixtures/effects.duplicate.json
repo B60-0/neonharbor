@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "kind": "effects",
+  "items": [
+    {
+      "id": "effect.focus_glow",
+      "displayName": "Focus Glow"
+    },
+    {
+      "id": "effect.focus_glow",
+      "displayName": "Duplicate Focus Glow"
+    }
+  ]
+}
