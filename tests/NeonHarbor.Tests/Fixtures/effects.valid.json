@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "effects",
+  "items": [
+    {
+      "id": "effect.focus_glow",
+      "displayName": "Focus Glow",
+      "summary": "A fictional clarity-themed gameplay effect.",
+      "tags": ["fictional", "placeholder"]
+    },
+    {
+      "id": "effect.lumen_calm",
+      "displayName": "Lumen Calm",
+      "summary": "A fictional steadiness-themed gameplay effect.",
+      "tags": ["fictional", "placeholder"]
+    }
+  ]
+}
