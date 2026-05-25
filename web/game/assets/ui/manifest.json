@@ -1,0 +1,98 @@
+[
+  {
+    "id": "map",
+    "file": "map.svg",
+    "title": "Map",
+    "tags": ["ui", "navigation", "districts", "location"]
+  },
+  {
+    "id": "phone",
+    "file": "phone.svg",
+    "title": "Phone",
+    "tags": ["ui", "apps", "messages", "contacts"]
+  },
+  {
+    "id": "cash",
+    "file": "cash.svg",
+    "title": "Cash",
+    "tags": ["ui", "money", "wallet", "economy"]
+  },
+  {
+    "id": "account",
+    "file": "account.svg",
+    "title": "Account",
+    "tags": ["ui", "profile", "player", "identity"]
+  },
+  {
+    "id": "wanted",
+    "file": "wanted.svg",
+    "title": "Wanted",
+    "tags": ["ui", "alert", "heat", "police"]
+  },
+  {
+    "id": "inventory",
+    "file": "inventory.svg",
+    "title": "Inventory",
+    "tags": ["ui", "items", "storage", "container"]
+  },
+  {
+    "id": "orders",
+    "file": "orders.svg",
+    "title": "Orders",
+    "tags": ["ui", "tasks", "ledger", "requests"]
+  },
+  {
+    "id": "broker",
+    "file": "broker.svg",
+    "title": "Broker",
+    "tags": ["ui", "contact", "market", "business"]
+  },
+  {
+    "id": "supplier",
+    "file": "supplier.svg",
+    "title": "Supplier",
+    "tags": ["ui", "logistics", "delivery", "stock"]
+  },
+  {
+    "id": "vehicle",
+    "file": "vehicle.svg",
+    "title": "Vehicle",
+    "tags": ["ui", "transport", "garage", "travel"]
+  },
+  {
+    "id": "safehouse",
+    "file": "safehouse.svg",
+    "title": "Safehouse",
+    "tags": ["ui", "property", "home", "base"]
+  },
+  {
+    "id": "customer",
+    "file": "customer.svg",
+    "title": "Customer",
+    "tags": ["ui", "contact", "demand", "chat"]
+  },
+  {
+    "id": "employee",
+    "file": "employee.svg",
+    "title": "Employee",
+    "tags": ["ui", "staff", "automation", "crew"]
+  },
+  {
+    "id": "weather",
+    "file": "weather.svg",
+    "title": "Weather",
+    "tags": ["ui", "forecast", "rain", "conditions"]
+  },
+  {
+    "id": "save",
+    "file": "save.svg",
+    "title": "Save",
+    "tags": ["ui", "system", "storage", "checkpoint"]
+  },
+  {
+    "id": "settings",
+    "file": "settings.svg",
+    "title": "Settings",
+    "tags": ["ui", "system", "options", "preferences"]
+  }
+]

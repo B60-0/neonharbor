@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+  <title id="title">Safehouse</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 10.25 12 4l8 6.25"/>
+    <path d="M6.25 9.5v10h11.5v-10"/>
+    <path d="M10 19.5v-5h4v5"/>
+    <path d="M9.25 11.75h5.5"/>
+    <path d="M12 9.5v4.5"/>
+  </g>
+</svg>

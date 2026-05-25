@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+  <title id="title">Employee</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="7.25" r="2.75"/>
+    <path d="M5.75 19.5c.7-3.3 2.78-5 6.25-5s5.55 1.7 6.25 5"/>
+    <path d="M9.75 14.75 12 18l2.25-3.25"/>
+    <path d="M8.25 5.25h7.5"/>
+  </g>
+</svg>

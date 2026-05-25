@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+  <title id="title">Orders</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 3.5h8.5L19 7v13.5H7z"/>
+    <path d="M15.5 3.5V7H19"/>
+    <path d="M10 10h5"/>
+    <path d="M10 13.5h5"/>
+    <path d="M10 17h3"/>
+    <path d="M5 7.5v13h10"/>
+  </g>
+</svg>
