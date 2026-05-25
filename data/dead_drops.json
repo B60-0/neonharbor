@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "kind": "dead_drops",
+  "items": [
+    {
+      "id": "dead_drop.rust_quay_locker",
+      "districtId": "rust_quay",
+      "displayName": "Rust Quay Locker",
+      "enabled": true,
+      "position": {
+        "x": 12,
+        "y": 0,
+        "z": -4
+      },
+      "allowedSupplierIds": ["vendor_tide_kiosk"]
+    },
+    {
+      "id": "dead_drop.glass_market_kiosk",
+      "districtId": "glass_market",
+      "displayName": "Glass Market Kiosk",
+      "enabled": true,
+      "position": {
+        "x": 31,
+        "y": 0,
+        "z": 9
+      },
+      "allowedSupplierIds": ["supplier_emberlock"]
+    },
+    {
+      "id": "dead_drop.tideworks_crate",
+      "districtId": "tideworks",
+      "displayName": "Tideworks Crate",
+      "enabled": true,
+      "position": {
+        "x": -18,
+        "y": 0,
+        "z": 44
+      },
+      "allowedSupplierIds": ["supplier_sable_chain"]
+    },
+    {
+      "id": "dead_drop.storm_drains_cache",
+      "districtId": "storm_drains",
+      "displayName": "Storm Drains Cache",
+      "enabled": true,
+      "position": {
+        "x": -6,
+        "y": -3,
+        "z": 18
+      },
+      "allowedSupplierIds": ["supplier_vault_marrow"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "businesses": [
+    { "id": "saltlamp_laundry", "displayName": "Saltlamp Laundry", "districtId": "rust_quay", "price": 6000, "buildableWidth": 3, "buildableDepth": 3, "maxLaunderingAmount": 3000, "processingMinutes": 1440, "employeeCap": 0 },
+    { "id": "ember_arcade", "displayName": "Ember Arcade", "districtId": "glass_market", "price": 18000, "buildableWidth": 5, "buildableDepth": 4, "maxLaunderingAmount": 5000, "processingMinutes": 1440, "employeeCap": 0 },
+    { "id": "tideglass_carwash", "displayName": "Tideglass Carwash", "districtId": "tideworks", "price": 42000, "buildableWidth": 7, "buildableDepth": 5, "maxLaunderingAmount": 7000, "processingMinutes": 1440, "employeeCap": 0 },
+    { "id": "coral_receipts", "displayName": "Coral Receipts", "districtId": "coral_heights", "price": 120000, "buildableWidth": 6, "buildableDepth": 6, "maxLaunderingAmount": 5000, "processingMinutes": 1440, "employeeCap": 0 }
+  ]
+}

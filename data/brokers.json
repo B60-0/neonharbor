@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "brokers": [
+    { "id": "broker_rust_quay", "displayName": "Timo Lane", "districtId": "rust_quay", "hireCost": 500, "revenueCut": 0.2, "inventorySlots": 10, "customerCap": 10 },
+    { "id": "broker_lantern", "displayName": "Nessa Park", "districtId": "lantern_row", "hireCost": 1000, "revenueCut": 0.2, "inventorySlots": 10, "customerCap": 10 },
+    { "id": "broker_glass", "displayName": "Brigg Cole", "districtId": "glass_market", "hireCost": 2000, "revenueCut": 0.2, "inventorySlots": 12, "customerCap": 10 },
+    { "id": "broker_tide", "displayName": "Jade Morrow", "districtId": "tideworks", "hireCost": 3000, "revenueCut": 0.2, "inventorySlots": 12, "customerCap": 10 },
+    { "id": "broker_coral", "displayName": "Wei Arden", "districtId": "coral_heights", "hireCost": 4000, "revenueCut": 0.2, "inventorySlots": 14, "customerCap": 10 },
+    { "id": "broker_sky", "displayName": "Leon Vale", "districtId": "skyline_pier", "hireCost": 5000, "revenueCut": 0.2, "inventorySlots": 14, "customerCap": 10 }
+  ]
+}

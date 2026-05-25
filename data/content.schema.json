@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://neonharbor.local/schemas/content.schema.json",
+  "title": "Neon Harbor Content Pack",
+  "type": "object",
+  "required": [ "schemaVersion" ],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "effects": { "type": "array", "items": { "$ref": "#/$defs/effect" } },
+    "additives": { "type": "array", "items": { "$ref": "#/$defs/additive" } },
+    "products": { "type": "array", "items": { "$ref": "#/$defs/product" } },
+    "packages": { "type": "array", "items": { "$ref": "#/$defs/package" } },
+    "customers": { "type": "array", "items": { "$ref": "#/$defs/customer" } },
+    "brokers": { "type": "array", "items": { "$ref": "#/$defs/broker" } },
+    "suppliers": { "type": "array", "items": { "$ref": "#/$defs/supplier" } },
+    "employeeRoles": { "type": "array", "items": { "$ref": "#/$defs/employeeRole" } },
+    "vehicles": { "type": "array", "items": { "$ref": "#/$defs/vehicle" } },
+    "properties": { "type": "array", "items": { "$ref": "#/$defs/property" } },
+    "businesses": { "type": "array", "items": { "$ref": "#/$defs/business" } },
+    "districts": { "type": "array", "items": { "$ref": "#/$defs/district" } },
+    "policeRules": { "type": "array", "items": { "$ref": "#/$defs/policeRule" } },
+    "weather": { "type": "array", "items": { "$ref": "#/$defs/weather" } },
+    "rivalEvents": { "type": "array", "items": { "$ref": "#/$defs/rivalEvent" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9._\\-/:]+$" },
+    "named": {
+      "type": "object",
+      "required": [ "id", "displayName" ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "displayName": { "type": "string", "minLength": 1 }
+      }
+    },
+    "effect": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "properties": {
+            "valueModifier": { "type": "integer" },
+            "riskModifier": { "type": "integer" },
+            "tags": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ]
+    },
+    "additive": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "baseEffectId" ],
+          "properties": {
+            "cost": { "type": "integer", "minimum": 0 },
+            "unlockId": { "type": "string" },
+            "baseEffectId": { "$ref": "#/$defs/id" },
+            "replacementRules": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [ "fromEffectId", "toEffectId" ],
+                "properties": {
+                  "fromEffectId": { "$ref": "#/$defs/id" },
+                  "toEffectId": { "$ref": "#/$defs/id" }
+                }
+              }
+            },
+            "tags": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ]
+    },
+    "product": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "family", "defaultQuality" ],
+          "properties": {
+            "family": { "type": "string", "minLength": 1 },
+            "baseValue": { "type": "integer", "minimum": 0 },
+            "defaultQuality": { "type": "string", "minLength": 1 },
+            "unlockId": { "type": "string" },
+            "startingEffectIds": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+          }
+        }
+      ]
+    },
+    "package": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "unitCapacity", "stackLimit" ],
+          "properties": {
+            "unitCapacity": { "type": "integer", "minimum": 1 },
+            "stackLimit": { "type": "integer", "minimum": 1 },
+            "unlockId": { "type": "string" }
+          }
+        }
+      ]
+    },
+    "customer": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "districtId" ],
+          "properties": {
+            "districtId": { "$ref": "#/$defs/id" },
+            "minQuality": { "type": "string" },
+            "favoriteEffectIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+            "productAffinityIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+            "baseBudget": { "type": "integer", "minimum": 0 },
+            "minOrdersPerWeek": { "type": "integer", "minimum": 0 },
+            "maxOrdersPerWeek": { "type": "integer", "minimum": 0 },
+            "policeCallChance": { "type": "number", "minimum": 0 }
+          }
+        }
+      ]
+    },
+    "broker": { "$ref": "#/$defs/customerLikeActor" },
+    "supplier": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "districtId" ],
+          "properties": {
+            "districtId": { "$ref": "#/$defs/id" },
+            "maxItemsPerOrder": { "type": "integer", "minimum": 0 },
+            "catalog": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [ "definitionType", "definitionId" ],
+                "properties": {
+                  "definitionType": { "enum": [ "additive", "product", "package" ] },
+                  "definitionId": { "$ref": "#/$defs/id" },
+                  "price": { "type": "integer", "minimum": 0 }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "employeeRole": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "roleKey" ],
+          "properties": {
+            "roleKey": { "type": "string", "minLength": 1 },
+            "baseDailyWage": { "type": "integer", "minimum": 0 },
+            "supportedStationTags": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ]
+    },
+    "vehicle": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "properties": {
+            "price": { "type": "integer", "minimum": 0 },
+            "cargoSlots": { "type": "integer", "minimum": 0 },
+            "speedRating": { "type": "integer", "minimum": 0 },
+            "topSpeed": { "type": "number", "minimum": 0 },
+            "acceleration": { "type": "number", "minimum": 0 },
+            "spawnLocationId": { "$ref": "#/$defs/id" },
+            "defaultParkingLocationId": { "$ref": "#/$defs/id" }
+          }
+        }
+      ]
+    },
+    "property": { "$ref": "#/$defs/place" },
+    "business": { "$ref": "#/$defs/place" },
+    "district": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "policeRuleId" ],
+          "properties": {
+            "unlockId": { "type": "string" },
+            "policeRuleId": { "$ref": "#/$defs/id" },
+            "startingRivalInfluence": { "type": "integer" },
+            "weatherProfileIds": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+          }
+        }
+      ]
+    },
+    "policeRule": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "properties": {
+            "patrolDensity": { "type": "number", "minimum": 0 },
+            "curfewStartHour": { "type": "integer", "minimum": 0, "maximum": 23 },
+            "curfewEndHour": { "type": "integer", "minimum": 0, "maximum": 23 },
+            "checkpointScheduleIds": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ]
+    },
+    "weather": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "properties": {
+            "visibilityMultiplier": { "type": "number", "minimum": 0 },
+            "salesModifier": { "type": "number", "minimum": 0 },
+            "policeVisibilityModifier": { "type": "number", "minimum": 0 }
+          }
+        }
+      ]
+    },
+    "rivalEvent": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "eventType" ],
+          "properties": {
+            "eventType": { "type": "string", "minLength": 1 },
+            "districtId": { "type": "string" },
+            "minRivalState": { "type": "string" },
+            "weight": { "type": "integer", "minimum": 0 }
+          }
+        }
+      ]
+    },
+    "customerLikeActor": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "districtId" ],
+          "properties": {
+            "districtId": { "$ref": "#/$defs/id" },
+            "hireCost": { "type": "integer", "minimum": 0 },
+            "revenueCut": { "type": "number", "minimum": 0 },
+            "inventorySlots": { "type": "integer", "minimum": 0 },
+            "customerCap": { "type": "integer", "minimum": 0 }
+          }
+        }
+      ]
+    },
+    "place": {
+      "allOf": [
+        { "$ref": "#/$defs/named" },
+        {
+          "type": "object",
+          "required": [ "districtId" ],
+          "properties": {
+            "districtId": { "$ref": "#/$defs/id" },
+            "price": { "type": "integer", "minimum": 0 },
+            "buildableWidth": { "type": "integer", "minimum": 0 },
+            "buildableDepth": { "type": "integer", "minimum": 0 },
+            "loadingBays": { "type": "integer", "minimum": 0 },
+            "employeeCap": { "type": "integer", "minimum": 0 },
+            "baseTemperature": { "type": "number" },
+            "hasWater": { "type": "boolean" },
+            "hasPower": { "type": "boolean" },
+            "supportedFeatures": { "type": "array", "items": { "type": "string" } },
+            "maxLaunderingAmount": { "type": "integer", "minimum": 0 },
+            "processingMinutes": { "type": "integer", "minimum": 1 },
+            "employeeCapacity": { "type": "integer", "minimum": 0 }
+          }
+        }
+      ]
+    }
+  }
+}

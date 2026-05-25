@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "districts": [
+    {
+      "id": "rust_quay",
+      "displayName": "Rust Quay",
+      "unlockId": "drifter_i",
+      "policeRuleId": "rust_quay_low",
+      "startingRivalInfluence": 10,
+      "weatherProfileIds": [ "clear", "light_rain", "harbor_mist" ],
+      "unlockStage": "Tutorial / Rank 1",
+      "customerStandardRange": "Very Low to Low",
+      "identity": "Motel row, pawn shop, cheap convenience store, and the first safehouse.",
+      "basePolicePressure": 0.15,
+      "rivalInfluence": 0.05,
+      "unlockCondition": { "alwaysUnlocked": true },
+      "customerIds": [ "mira_ash", "cust_ollie_park", "cust_reed_mallow", "cust_tansy_cho", "cust_lio_cairn", "cust_penny_vail", "cust_mara_sunn", "cust_kit_arden" ],
+      "supplierIds": [ "vendor_tide_kiosk" ],
+      "deadDropCandidates": [
+        { "id": "dd_rust_quay_drain", "displayName": "Drain Locker", "coordinate": { "x": 8, "y": 4, "z": 0 }, "facingDegrees": 90, "tags": [ "hidden", "cool" ] },
+        { "id": "dd_rust_quay_payphone", "displayName": "Payphone Shelf", "coordinate": { "x": 14, "y": 9, "z": 0 }, "facingDegrees": 180, "tags": [ "street" ] }
+      ],
+      "checkpoints": [
+        { "id": "checkpoint_rust_quay_bridge", "displayName": "Quay Bridge Checkpoint", "coordinate": { "x": 20, "y": 0, "z": 0 }, "facingDegrees": 270, "schedule": { "startHour": 20, "endHour": 2, "daysOfWeek": [] }, "tags": [ "vehicle" ] }
+      ],
+      "vendors": [
+        { "id": "vendor_quaystop", "displayName": "Quaystop Counter", "coordinate": { "x": 2, "y": 1, "z": 0 }, "facingDegrees": 0, "tags": [ "legal", "starter" ] }
+      ],
+      "properties": [
+        { "id": "prop_tide_motel_room", "displayName": "Tide Motel Room", "coordinate": { "x": 4, "y": 3, "z": 0 }, "facingDegrees": 0, "tags": [ "safehouse", "starter" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "graffiti_rust_quay_01", "displayName": "Motel Back Wall", "coordinate": { "x": 5, "y": 2, "z": 0 }, "facingDegrees": 180, "tags": [ "graffiti" ] }
+      ]
+    },
+    {
+      "id": "lantern_row",
+      "displayName": "Lantern Row",
+      "unlockId": "drifter_iii",
+      "policeRuleId": "police_lantern_row",
+      "startingRivalInfluence": 18,
+      "weatherProfileIds": [ "clear", "light_rain", "neon_fog" ],
+      "unlockStage": "Early",
+      "customerStandardRange": "Low",
+      "identity": "Apartments, diners, old retail, and first broker expansion.",
+      "basePolicePressure": 0.28,
+      "rivalInfluence": 0.18,
+      "unlockCondition": { "requiredRankBand": "Drifter", "requiredRankTier": 3, "requiredContactIds": [ "contact_mara_quill" ] },
+      "customerIds": [ "cust_joss_ember", "cust_lumi_cross", "cust_pax_sun", "cust_della_rain", "cust_orin_lark", "cust_vexa_pond", "cust_milo_bright", "cust_sable_quin" ],
+      "supplierIds": [],
+      "deadDropCandidates": [
+        { "id": "dd_lantern_newsbox", "displayName": "Lantern Newsbox", "coordinate": { "x": 42, "y": 6, "z": 0 }, "facingDegrees": 90, "tags": [ "street" ] }
+      ],
+      "checkpoints": [
+        { "id": "checkpoint_lantern_underpass", "displayName": "Underpass Checkpoint", "coordinate": { "x": 51, "y": 3, "z": 0 }, "facingDegrees": 45, "schedule": { "startHour": 18, "endHour": 23, "daysOfWeek": [ 4, 5, 6 ] }, "tags": [ "vehicle", "weekend" ] }
+      ],
+      "vendors": [
+        { "id": "vendor_lantern_parts", "displayName": "Lantern Parts Desk", "coordinate": { "x": 44, "y": 10, "z": 0 }, "facingDegrees": 0, "tags": [ "tools" ] }
+      ],
+      "properties": [
+        { "id": "prop_orchid_flat", "displayName": "Orchid Flat", "coordinate": { "x": 46, "y": 12, "z": 0 }, "facingDegrees": 180, "tags": [ "apartment" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "graffiti_lantern_01", "displayName": "Diner Alley Wall", "coordinate": { "x": 48, "y": 9, "z": 0 }, "facingDegrees": 180, "tags": [ "graffiti" ] }
+      ]
+    },
+    {
+      "id": "glass_market",
+      "displayName": "Glass Market",
+      "unlockId": "fixer_i",
+      "policeRuleId": "police_glass_market",
+      "startingRivalInfluence": 30,
+      "weatherProfileIds": [ "clear", "heat_glare", "light_rain" ],
+      "unlockStage": "Mid",
+      "customerStandardRange": "Moderate",
+      "identity": "Downtown shops, legal vendors, auto dealer, and first fronts.",
+      "basePolicePressure": 0.45,
+      "rivalInfluence": 0.3,
+      "unlockCondition": { "requiredRankBand": "Fixer", "requiredRankTier": 1, "requiredStoryFlagIds": [ "story_market_intro" ] },
+      "customerIds": [ "cust_vell_arc", "cust_mina_slate", "cust_rook_ten", "cust_senna_glass", "cust_ivo_kern", "cust_lark_noon", "cust_tova_blue", "cust_bryn_meter" ],
+      "supplierIds": [ "supplier_emberlock" ],
+      "deadDropCandidates": [
+        { "id": "dd_glass_parking_meter", "displayName": "Broken Parking Meter", "coordinate": { "x": 80, "y": 18, "z": 0 }, "facingDegrees": 270, "tags": [ "street" ] }
+      ],
+      "checkpoints": [
+        { "id": "checkpoint_glass_plaza", "displayName": "Market Plaza Checkpoint", "coordinate": { "x": 90, "y": 18, "z": 0 }, "facingDegrees": 90, "schedule": { "startHour": 12, "endHour": 17, "daysOfWeek": [] }, "tags": [ "foot", "vehicle" ] }
+      ],
+      "vendors": [
+        { "id": "vendor_harbor_auto", "displayName": "Harbor Auto", "coordinate": { "x": 83, "y": 26, "z": 0 }, "facingDegrees": 0, "tags": [ "vehicles" ] }
+      ],
+      "properties": [
+        { "id": "prop_old_print_shop", "displayName": "Old Print Shop", "coordinate": { "x": 76, "y": 22, "z": 0 }, "facingDegrees": 180, "tags": [ "employee_capable" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "graffiti_glass_01", "displayName": "Closed Arcade Shutter", "coordinate": { "x": 79, "y": 20, "z": 0 }, "facingDegrees": 180, "tags": [ "graffiti" ] }
+      ]
+    },
+    {
+      "id": "tideworks",
+      "displayName": "Tideworks",
+      "unlockId": "captain_ii",
+      "policeRuleId": "police_tideworks",
+      "startingRivalInfluence": 42,
+      "weatherProfileIds": [ "heavy_rain", "harbor_mist", "clear" ],
+      "unlockStage": "Mid-late",
+      "customerStandardRange": "Moderate",
+      "identity": "Industrial docks, warehouses, supplier routes, and large properties.",
+      "basePolicePressure": 0.6,
+      "rivalInfluence": 0.42,
+      "unlockCondition": { "requiredRankBand": "Captain", "requiredRankTier": 2, "requiredStoryFlagIds": [ "story_tideworks_permit" ] },
+      "customerIds": [ "cust_hale_wynn", "cust_ivory_nox", "cust_sora_vent", "cust_calder_pike", "cust_nim_jetty", "cust_elowen_crane", "cust_dax_marlin", "cust_rosa_fenn" ],
+      "supplierIds": [ "supplier_sable_chain" ],
+      "deadDropCandidates": [
+        { "id": "dd_tideworks_crane", "displayName": "Crane Foot Locker", "coordinate": { "x": 122, "y": -18, "z": 0 }, "facingDegrees": 0, "tags": [ "industrial" ] }
+      ],
+      "checkpoints": [
+        { "id": "checkpoint_tideworks_gate", "displayName": "Dock Gate Checkpoint", "coordinate": { "x": 112, "y": -9, "z": 0 }, "facingDegrees": 90, "schedule": { "startHour": 6, "endHour": 10, "daysOfWeek": [ 1, 2, 3, 4, 5 ] }, "tags": [ "commute", "vehicle" ] }
+      ],
+      "vendors": [
+        { "id": "vendor_sable_chain", "displayName": "Sable Chain Depot", "coordinate": { "x": 118, "y": -20, "z": 0 }, "facingDegrees": 0, "tags": [ "supplier" ] }
+      ],
+      "properties": [
+        { "id": "prop_wake_warehouse", "displayName": "Wake Warehouse", "coordinate": { "x": 126, "y": -22, "z": 0 }, "facingDegrees": 180, "tags": [ "warehouse", "loading_bay" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "graffiti_tideworks_01", "displayName": "Container Stack", "coordinate": { "x": 124, "y": -19, "z": 0 }, "facingDegrees": 270, "tags": [ "graffiti" ] }
+      ]
+    },
+    {
+      "id": "coral_heights",
+      "displayName": "Coral Heights",
+      "unlockId": "mogul_i",
+      "policeRuleId": "police_coral_heights",
+      "startingRivalInfluence": 55,
+      "weatherProfileIds": [ "clear", "heat_glare", "neon_fog" ],
+      "unlockStage": "Late",
+      "customerStandardRange": "High",
+      "identity": "Wealthy residential towers, larger budgets, and higher standards.",
+      "basePolicePressure": 0.72,
+      "rivalInfluence": 0.55,
+      "unlockCondition": { "requiredRankBand": "Mogul", "requiredRankTier": 1, "requiredStoryFlagIds": [ "story_coral_invite" ] },
+      "customerIds": [ "cust_pris_vale", "cust_cyra_moon", "cust_ren_glass", "cust_via_lumen", "cust_arden_koi", "cust_lena_voss", "cust_quent_rose", "cust_mira_sol" ],
+      "supplierIds": [],
+      "deadDropCandidates": [
+        { "id": "dd_coral_planter", "displayName": "Lobby Planter", "coordinate": { "x": 150, "y": 48, "z": 0 }, "facingDegrees": 45, "tags": [ "quiet" ] }
+      ],
+      "checkpoints": [
+        { "id": "checkpoint_coral_causeway", "displayName": "Causeway Checkpoint", "coordinate": { "x": 142, "y": 43, "z": 0 }, "facingDegrees": 180, "schedule": { "startHour": 17, "endHour": 22, "daysOfWeek": [] }, "tags": [ "vehicle", "high_pressure" ] }
+      ],
+      "vendors": [
+        { "id": "vendor_coral_decor", "displayName": "Coral Decor Vendor", "coordinate": { "x": 153, "y": 50, "z": 0 }, "facingDegrees": 0, "tags": [ "furniture" ] }
+      ],
+      "properties": [
+        { "id": "prop_coral_manor", "displayName": "Coral Manor", "coordinate": { "x": 158, "y": 54, "z": 0 }, "facingDegrees": 180, "tags": [ "endgame_property" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "graffiti_coral_01", "displayName": "Service Tunnel Tile", "coordinate": { "x": 147, "y": 45, "z": 0 }, "facingDegrees": 90, "tags": [ "graffiti" ] }
+      ]
+    },
+    {
+      "id": "skyline_pier",
+      "displayName": "Skyline Pier",
+      "unlockId": "baron_i",
+      "policeRuleId": "police_skyline_pier",
+      "startingRivalInfluence": 80,
+      "weatherProfileIds": [ "clear", "neon_fog", "heavy_rain" ],
+      "unlockStage": "Endgame",
+      "customerStandardRange": "High to Very High",
+      "identity": "Premium customers, rival headquarters pressure, and final territory play.",
+      "basePolicePressure": 0.88,
+      "rivalInfluence": 0.8,
+      "unlockCondition": { "requiredRankBand": "Baron", "requiredRankTier": 1, "requiredStoryFlagIds": [ "story_blacklight_revealed" ] },
+      "customerIds": [ "cust_aster_blue", "cust_vega_lux", "cust_marrow_kite", "cust_iona_sable", "cust_cass_pier", "cust_silas_reef", "cust_nova_helio", "cust_juno_wake" ],
+      "supplierIds": [],
+      "deadDropCandidates": [
+        { "id": "dd_skyline_ticket_booth", "displayName": "Closed Ticket Booth", "coordinate": { "x": 190, "y": 64, "z": 0 }, "facingDegrees": 180, "tags": [ "pier" ] }
+      ],
+      "checkpoints": [
+        { "id": "checkpoint_skyline_turnstile", "displayName": "Pier Turnstile Checkpoint", "coordinate": { "x": 184, "y": 60, "z": 0 }, "facingDegrees": 0, "schedule": { "startHour": 19, "endHour": 4, "daysOfWeek": [] }, "tags": [ "foot", "high_pressure" ] }
+      ],
+      "vendors": [
+        { "id": "vendor_skyline_gallery", "displayName": "Pier Gallery Vendor", "coordinate": { "x": 193, "y": 67, "z": 0 }, "facingDegrees": 0, "tags": [ "premium" ] }
+      ],
+      "properties": [
+        { "id": "prop_pier_suite", "displayName": "Pier Suite", "coordinate": { "x": 198, "y": 70, "z": 0 }, "facingDegrees": 180, "tags": [ "premium" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "graffiti_skyline_01", "displayName": "Service Lift Door", "coordinate": { "x": 188, "y": 63, "z": 0 }, "facingDegrees": 90, "tags": [ "graffiti" ] }
+      ]
+    },
+    {
+      "id": "storm_drains",
+      "displayName": "Storm Drains",
+      "unlockId": "story_found_drain_key",
+      "policeRuleId": "police_storm_drains",
+      "startingRivalInfluence": 12,
+      "weatherProfileIds": [ "harbor_mist", "heavy_rain" ],
+      "unlockStage": "Special",
+      "customerStandardRange": "Contextual",
+      "identity": "Hidden cool-temperature property and traversal shortcuts.",
+      "basePolicePressure": 0.08,
+      "rivalInfluence": 0.12,
+      "unlockCondition": { "requiredStoryFlagIds": [ "story_found_drain_key" ] },
+      "customerIds": [],
+      "supplierIds": [ "supplier_vault_marrow" ],
+      "deadDropCandidates": [
+        { "id": "dd_drain_cistern", "displayName": "Cistern Cache", "coordinate": { "x": -10, "y": -12, "z": -2 }, "facingDegrees": 0, "tags": [ "underground", "cool" ] }
+      ],
+      "checkpoints": [],
+      "vendors": [],
+      "properties": [
+        { "id": "prop_cool_vault", "displayName": "Cool Vault", "coordinate": { "x": -14, "y": -15, "z": -2 }, "facingDegrees": 180, "tags": [ "cool", "hidden" ] }
+      ],
+      "discoveryLocations": [
+        { "id": "discovery_drain_mural", "displayName": "Floodgate Mural", "coordinate": { "x": -12, "y": -11, "z": -2 }, "facingDegrees": 90, "tags": [ "discovery" ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "employeeRoles": [
+    { "id": "cleaner", "displayName": "Cleaner", "roleKey": "Cleaner", "baseDailyWage": 120, "supportedStationTags": [ "trash", "storage", "maintenance" ] },
+    { "id": "grower", "displayName": "Grower", "roleKey": "Grower", "baseDailyWage": 200, "supportedStationTags": [ "grow_pod", "drying_rack", "spore_bed", "supply_storage" ] },
+    { "id": "handler", "displayName": "Handler", "roleKey": "Handler", "baseDailyWage": 160, "supportedStationTags": [ "routing", "loading_bay", "container", "station_transfer" ] },
+    { "id": "technician", "displayName": "Technician", "roleKey": "Technician", "baseDailyWage": 260, "supportedStationTags": [ "mixing_bench", "spark_processor", "velvet_kettle", "packaging_bench" ] }
+  ]
+}

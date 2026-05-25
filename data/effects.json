@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "effects": [
+    { "id": "rush", "displayName": "Rush", "valueModifier": 8, "riskModifier": 2, "tags": [ "active", "starter" ] },
+    { "id": "calm", "displayName": "Calm", "valueModifier": 8, "riskModifier": 0, "tags": [ "quiet", "starter" ] },
+    { "id": "focus", "displayName": "Focus", "valueModifier": 10, "riskModifier": 1, "tags": [ "precision" ] },
+    { "id": "munch", "displayName": "Snacky", "valueModifier": 6, "riskModifier": 0, "tags": [ "social", "comedy" ] },
+    { "id": "fog", "displayName": "Foggy", "valueModifier": 7, "riskModifier": 4, "tags": [ "odd", "risky" ] },
+    { "id": "glow", "displayName": "Glow", "valueModifier": 12, "riskModifier": 3, "tags": [ "visible", "premium" ] },
+    { "id": "float", "displayName": "Floaty", "valueModifier": 14, "riskModifier": 3, "tags": [ "premium", "surreal" ] },
+    { "id": "tiny", "displayName": "Tiny", "valueModifier": 14, "riskModifier": 2, "tags": [ "rare", "comedy" ] },
+    { "id": "spark", "displayName": "Electric", "valueModifier": 12, "riskModifier": 3, "tags": [ "active", "midgame" ] },
+    { "id": "mirror", "displayName": "Mirrorface", "valueModifier": 16, "riskModifier": 4, "tags": [ "late", "strange" ] },
+    { "id": "slip", "displayName": "Slippery", "valueModifier": 9, "riskModifier": 2, "tags": [ "movement", "comedy" ] },
+    { "id": "spice", "displayName": "Spicy", "valueModifier": 11, "riskModifier": 2, "tags": [ "social", "midgame" ] },
+    { "id": "zen", "displayName": "Zen", "valueModifier": 13, "riskModifier": 1, "tags": [ "quiet", "premium" ] },
+    { "id": "eerie", "displayName": "Eerie", "valueModifier": 15, "riskModifier": 5, "tags": [ "risky", "late" ] },
+    { "id": "bounce", "displayName": "Bouncy", "valueModifier": 12, "riskModifier": 2, "tags": [ "movement", "active" ] },
+    { "id": "static", "displayName": "Static", "valueModifier": 10, "riskModifier": 2, "tags": [ "audio", "visual" ] }
+  ]
+}
