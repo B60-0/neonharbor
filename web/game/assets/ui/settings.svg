@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+  <title id="title">Settings</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="3"/>
+    <path d="M12 3.5v2"/>
+    <path d="M12 18.5v2"/>
+    <path d="m5.99 5.99 1.42 1.42"/>
+    <path d="m16.59 16.59 1.42 1.42"/>
+    <path d="M3.5 12h2"/>
+    <path d="M18.5 12h2"/>
+    <path d="m5.99 18.01 1.42-1.42"/>
+    <path d="m16.59 7.41 1.42-1.42"/>
+  </g>
+</svg>

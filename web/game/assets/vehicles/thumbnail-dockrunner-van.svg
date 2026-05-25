@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" role="img" aria-labelledby="title">
+  <title id="title">Dockrunner Van thumbnail</title>
+  <rect width="160" height="96" rx="8" fill="#111820"/>
+  <path d="M22 74h116" stroke="#263746" stroke-width="4" stroke-linecap="round"/>
+  <path d="M28 35h74l26 24v14H28z" fill="#f2994a"/>
+  <path d="M104 40l17 19h-23V40z" fill="#ffe3c1"/>
+  <rect x="38" y="43" width="38" height="22" rx="2" fill="#c56f2e"/>
+  <path d="M84 42v26" stroke="#ffd29c" stroke-width="3"/>
+  <circle cx="50" cy="72" r="11" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+  <circle cx="111" cy="72" r="11" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" role="img" aria-labelledby="title">
+  <title id="title">Canal Echo Hatch thumbnail</title>
+  <rect width="160" height="96" rx="8" fill="#101820"/>
+  <path d="M22 72h116" stroke="#263746" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 59l16-24h49l28 24v12H32z" fill="#56ccf2"/>
+  <path d="M55 39h19v18H43zM79 39h16l18 18H79z" fill="#d7f8ff"/>
+  <path d="M65 32h34" stroke="#7df9ff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="31" y="62" width="96" height="9" fill="#2f9fc8"/>
+  <circle cx="51" cy="70" r="10" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+  <circle cx="109" cy="70" r="10" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+  <title id="title">Vehicle</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.25 15.5h13.5l-1.4-5.5a2 2 0 0 0-1.95-1.5H8.6A2 2 0 0 0 6.65 10z"/>
+    <path d="M7 12h10"/>
+    <circle cx="7.5" cy="17.25" r="1.75"/>
+    <circle cx="16.5" cy="17.25" r="1.75"/>
+    <path d="M4.5 15.5v-2"/>
+    <path d="M19.5 15.5v-2"/>
+  </g>
+</svg>

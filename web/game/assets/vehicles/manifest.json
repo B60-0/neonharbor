@@ -1,0 +1,30 @@
+[
+  {
+    "id": "vehicle-definitions",
+    "file": "vehicle-definitions.json",
+    "title": "Browser 3D Vehicle Definitions",
+    "tags": ["vehicles", "definitions", "browser-3d", "fictional"]
+  },
+  {
+    "id": "vehicle-meshes",
+    "file": "vehicle-meshes.json",
+    "title": "Low-Poly Vehicle Mesh Metadata",
+    "tags": ["vehicles", "mesh-metadata", "low-poly", "browser-3d"]
+  },
+  {
+    "id": "vehicle-thumbnails",
+    "files": [
+      "thumbnail-quaystep-scooter.svg",
+      "thumbnail-rainbolt-moped.svg",
+      "thumbnail-rustline-compact.svg",
+      "thumbnail-canal-echo-hatch.svg",
+      "thumbnail-glasswing-coupe.svg",
+      "thumbnail-dockrunner-van.svg",
+      "thumbnail-coral-sedan.svg",
+      "thumbnail-tidehaul-box.svg",
+      "thumbnail-skyline-courier.svg"
+    ],
+    "title": "Vehicle SVG Thumbnails",
+    "tags": ["vehicles", "thumbnails", "svg", "low-poly"]
+  }
+]
