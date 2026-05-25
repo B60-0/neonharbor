@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Broker Icon</title>
+  <desc id="desc">A fictional broker contact icon with ledger and signal motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#182632"/>
+      <stop offset="1" stop-color="#0c1218"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#23f0c7"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <rect x="62" y="54" width="132" height="148" rx="16" fill="#101a22" stroke="#23f0c7" stroke-width="5"/>
+  <path d="M86 88h54M86 112h84M86 136h72" stroke="#dbeafe" stroke-linecap="round" stroke-width="7" opacity=".75"/>
+  <path d="M86 164c16-14 31-9 44 3s28 13 42-7" fill="none" stroke="url(#line)" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="178" cy="64" r="22" fill="#ffd166"/>
+  <path d="M170 64h16M178 56v16" stroke="#1a1a1a" stroke-linecap="round" stroke-width="5"/>
+  <path d="M52 75c-11 21-11 41 0 61M204 75c11 21 11 41 0 61" fill="none" stroke="#ff4fb8" stroke-linecap="round" stroke-width="5" opacity=".65"/>
+</svg>

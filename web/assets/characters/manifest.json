@@ -1,0 +1,50 @@
+[
+  {
+    "id": "player-silhouette",
+    "file": "player-silhouette.svg",
+    "title": "Player Silhouette",
+    "tags": ["player", "avatar", "silhouette", "neon"]
+  },
+  {
+    "id": "customer-raincoat",
+    "file": "customer-raincoat.svg",
+    "title": "Raincoat Customer",
+    "tags": ["customer", "portrait", "rain", "dockside"]
+  },
+  {
+    "id": "customer-nightshift",
+    "file": "customer-nightshift.svg",
+    "title": "Nightshift Customer",
+    "tags": ["customer", "portrait", "night", "service"]
+  },
+  {
+    "id": "broker-icon",
+    "file": "broker-icon.svg",
+    "title": "Broker Icon",
+    "tags": ["broker", "contact", "ledger", "market"]
+  },
+  {
+    "id": "supplier-icon",
+    "file": "supplier-icon.svg",
+    "title": "Supplier Icon",
+    "tags": ["supplier", "logistics", "crate", "harbor"]
+  },
+  {
+    "id": "employee-handler",
+    "file": "employee-handler.svg",
+    "title": "Employee Handler",
+    "tags": ["employee", "handler", "staff", "operations"]
+  },
+  {
+    "id": "rival-marker",
+    "file": "rival-marker.svg",
+    "title": "Rival Marker",
+    "tags": ["rival", "marker", "map", "warning"]
+  },
+  {
+    "id": "harbor-informant",
+    "file": "harbor-informant.svg",
+    "title": "Harbor Informant",
+    "tags": ["informant", "portrait", "harbor", "intel"]
+  }
+]

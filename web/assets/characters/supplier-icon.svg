@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Supplier Icon</title>
+  <desc id="desc">A fictional supplier logistics icon represented by crates and harbor lights.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0d2e36"/>
+      <stop offset="1" stop-color="#151015"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <path d="M42 196h172" stroke="#51d6c7" stroke-linecap="round" stroke-width="5" opacity=".45"/>
+  <rect x="72" y="91" width="112" height="86" rx="10" fill="#b66f3d"/>
+  <path d="M72 119h112M128 91v86" stroke="#5c3422" stroke-width="7"/>
+  <path d="M95 142h22M139 142h22" stroke="#ffdd8a" stroke-linecap="round" stroke-width="6"/>
+  <path d="M64 86 128 54l64 32" fill="none" stroke="#23f0c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <path d="M51 72h28M177 72h28" stroke="#ff4fb8" stroke-linecap="round" stroke-width="5" opacity=".75"/>
+  <circle cx="91" cy="194" r="9" fill="#dbeafe" opacity=".75"/>
+  <circle cx="166" cy="194" r="9" fill="#dbeafe" opacity=".75"/>
+</svg>

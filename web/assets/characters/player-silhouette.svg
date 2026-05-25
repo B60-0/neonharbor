@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Player Silhouette</title>
+  <desc id="desc">A fictional hooded player avatar with neon harbor accent lighting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#12343d"/>
+      <stop offset="1" stop-color="#08151d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0" stop-color="#15f5d2"/>
+      <stop offset="1" stop-color="#ff4fb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <circle cx="58" cy="56" r="16" fill="#15f5d2" opacity=".18"/>
+  <circle cx="204" cy="196" r="24" fill="#ff4fb8" opacity=".14"/>
+  <path d="M76 210c5-44 22-66 52-66s47 22 52 66H76Z" fill="#17242d"/>
+  <path d="M82 125c4-42 20-67 46-67s42 25 46 67c-13 12-28 18-46 18s-33-6-46-18Z" fill="#0d171e"/>
+  <path d="M98 113c6-26 16-39 30-39s24 13 30 39c-9 12-19 18-30 18s-21-6-30-18Z" fill="#1d3039"/>
+  <path d="M103 119c16 10 34 10 50 0" fill="none" stroke="url(#glow)" stroke-linecap="round" stroke-width="5"/>
+  <path d="M91 198h74" stroke="#15f5d2" stroke-linecap="round" stroke-width="4" opacity=".8"/>
+  <path d="M113 88h30" stroke="#ff4fb8" stroke-linecap="round" stroke-width="4" opacity=".7"/>
+</svg>

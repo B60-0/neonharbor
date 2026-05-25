@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Rival Marker</title>
+  <desc id="desc">A fictional rival faction map marker with warning colors.</desc>
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".45" r=".7">
+      <stop offset="0" stop-color="#3a2636"/>
+      <stop offset="1" stop-color="#100d13"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="28" fill="url(#bg)"/>
+  <path d="M128 33c45 0 78 34 78 76 0 55-78 114-78 114S50 164 50 109c0-42 33-76 78-76Z" fill="#ff4f5e"/>
+  <path d="M128 52c34 0 58 25 58 57 0 41-58 85-58 85s-58-44-58-85c0-32 24-57 58-57Z" fill="#17131a"/>
+  <path d="M96 113c16-26 48-26 64 0-7 16-18 24-32 24s-25-8-32-24Z" fill="#ff4f5e"/>
+  <circle cx="116" cy="112" r="5" fill="#ffd166"/>
+  <circle cx="140" cy="112" r="5" fill="#ffd166"/>
+  <path d="M107 88h42M112 151h32" stroke="#23f0c7" stroke-linecap="round" stroke-width="6"/>
+  <path d="M48 209h160" stroke="#ff4f5e" stroke-linecap="round" stroke-width="5" opacity=".45"/>
+</svg>
