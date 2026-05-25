@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>10.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NeonHarbor.Core\NeonHarbor.Core.csproj" />
+    <ProjectReference Include="..\NeonHarbor.Gameplay\NeonHarbor.Gameplay.csproj" />
+    <ProjectReference Include="..\NeonHarbor.World\NeonHarbor.World.csproj" />
+    <ProjectReference Include="..\NeonHarbor.UI\NeonHarbor.UI.csproj" />
+  </ItemGroup>
+</Project>
