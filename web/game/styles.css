@@ -1,0 +1,259 @@
+:root {
+  color-scheme: dark;
+  --bg: #05070a;
+  --panel: rgba(9, 15, 21, 0.82);
+  --line: rgba(143, 221, 255, 0.26);
+  --text: #eef8ff;
+  --muted: #9fb4c0;
+  --cyan: #38d7ff;
+  --pink: #ff5f9c;
+  --gold: #ffd166;
+  --green: #a8f060;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  min-height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(22, 41, 56, 0.92);
+  color: var(--text);
+  cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+  border-color: var(--cyan);
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+.hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.meters {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(98px, auto));
+  gap: 8px;
+}
+
+.meters span,
+.objective,
+.prompt,
+.phone,
+.debug-panel {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+}
+
+.meters span {
+  padding: 8px 10px;
+  color: var(--green);
+}
+
+.objective {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  width: min(520px, calc(100vw - 28px));
+  padding: 12px;
+}
+
+.objective strong,
+.objective span {
+  display: block;
+}
+
+.objective span {
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.prompt {
+  position: absolute;
+  left: 50%;
+  bottom: 18%;
+  transform: translateX(-50%);
+  padding: 10px 14px;
+  color: var(--gold);
+}
+
+.minimap {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  width: 180px;
+  height: 180px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(4, 8, 12, 0.75);
+}
+
+.phone,
+.debug-panel {
+  pointer-events: auto;
+}
+
+.phone {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  width: min(390px, calc(100vw - 36px));
+  max-height: min(650px, calc(100vh - 36px));
+  overflow: hidden;
+}
+
+.phone-head,
+.phone-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.phone-tabs {
+  justify-content: stretch;
+}
+
+.phone-tabs button {
+  flex: 1;
+}
+
+.phone-body {
+  padding: 12px;
+  overflow: auto;
+  max-height: 500px;
+}
+
+.phone-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: rgba(15, 26, 36, 0.92);
+}
+
+.phone-card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.phone-card span {
+  color: var(--muted);
+}
+
+.debug-panel {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  transform: translateX(-50%);
+  width: min(720px, calc(100vw - 28px));
+  overflow: hidden;
+}
+
+.debug-panel form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 10px;
+}
+
+.debug-panel input {
+  min-height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #05080c;
+  color: var(--text);
+  padding: 0 10px;
+}
+
+.debug-panel pre {
+  margin: 0;
+  max-height: 260px;
+  overflow: auto;
+  border-top: 1px solid var(--line);
+  padding: 10px;
+  color: #bfffd6;
+  white-space: pre-wrap;
+}
+
+.boot {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 16px;
+  text-align: center;
+  background:
+    linear-gradient(180deg, rgba(5, 7, 10, 0.58), rgba(5, 7, 10, 0.9)),
+    url("../assets/environment/district-backdrop.svg");
+  background-size: cover;
+  z-index: 10;
+}
+
+.boot h1 {
+  margin: 0;
+  font-size: clamp(38px, 7vw, 92px);
+  line-height: 0.95;
+}
+
+.boot p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.boot button {
+  min-width: 220px;
+  min-height: 44px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .meters {
+    grid-template-columns: repeat(2, minmax(98px, auto));
+  }
+
+  .minimap {
+    width: 132px;
+    height: 132px;
+  }
+}

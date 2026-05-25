@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Harbor Web</title>
+    <meta http-equiv="refresh" content="0; url=./game/index.html">
+    <link rel="canonical" href="./game/index.html">
+    <link rel="stylesheet" href="./styles.css">
+    <script>
+      window.location.replace("./game/index.html");
+    </script>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>Neon Harbor</h1>
+          <p id="subtitle">Loading harbor systems...</p>
+        </div>
+        <div class="meters" aria-label="Player meters">
+          <span id="cashMeter">$0 cash</span>
+          <span id="accountMeter">$0 account</span>
+          <span id="wantedMeter">Wanted 0</span>
+          <span id="rankMeter">Drifter I</span>
+        </div>
+      </header>
+
+      <main class="game-grid">
+        <section class="map-panel" aria-labelledby="mapTitle">
+          <div class="panel-head">
+            <h2 id="mapTitle">City Map</h2>
+            <button id="advanceTime" type="button">Advance</button>
+          </div>
+          <div id="districtMap" class="district-map"></div>
+          <div id="scene" class="scene" aria-live="polite"></div>
+        </section>
+
+        <section class="orders-panel" aria-labelledby="ordersTitle">
+          <div class="panel-head">
+            <h2 id="ordersTitle">Orders</h2>
+            <button id="generateOrders" type="button">Generate</button>
+          </div>
+          <div id="orders" class="stack-list"></div>
+        </section>
+
+        <section class="inventory-panel" aria-labelledby="inventoryTitle">
+          <div class="panel-head">
+            <h2 id="inventoryTitle">Operations</h2>
+            <button id="makeBatch" type="button">Make Batch</button>
+          </div>
+          <div id="inventory" class="inventory"></div>
+          <div class="action-row">
+            <button id="sellDirect" type="button">Direct Sale</button>
+            <button id="brokerTick" type="button">Broker Tick</button>
+            <button id="supplierDrop" type="button">Supplier Drop</button>
+            <button id="launderCash" type="button">Launder</button>
+          </div>
+        </section>
+
+        <section class="telemetry-panel" aria-labelledby="telemetryTitle">
+          <div class="panel-head">
+            <h2 id="telemetryTitle">Telemetry</h2>
+            <button id="resetRun" type="button">Reset</button>
+          </div>
+          <div id="telemetry" class="telemetry-grid"></div>
+          <div id="assetStrip" class="asset-strip"></div>
+        </section>
+
+        <section class="console-panel" aria-labelledby="consoleTitle">
+          <div class="panel-head">
+            <h2 id="consoleTitle">Debug Console</h2>
+            <button id="helpCommand" type="button">Help</button>
+          </div>
+          <form id="debugForm" class="console-form">
+            <input id="debugInput" autocomplete="off" spellcheck="false" value="nh_help" aria-label="Debug command">
+            <button type="submit">Run</button>
+          </form>
+          <pre id="consoleLog" class="console-log"></pre>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

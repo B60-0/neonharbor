@@ -1,0 +1,16 @@
+{
+  "name": "neon-harbor-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/smoke.mjs",
+    "test:browser": "node tests/game-browser-smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}
