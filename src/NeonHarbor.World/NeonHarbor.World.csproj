@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>NeonHarbor.World</AssemblyName>
+    <RootNamespace>NeonHarbor.World</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NeonHarbor.Core\NeonHarbor.Core.csproj" />
+  </ItemGroup>
+</Project>
