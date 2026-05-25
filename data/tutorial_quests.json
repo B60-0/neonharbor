@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "tutorial_quests",
+  "items": [
+    {
+      "id": "quest.tutorial.raincheck",
+      "displayName": "Raincheck at Tide Motel",
+      "storyText": "Jetty leaves a cracked phone and a Tide Motel keycard envelope under the harbor rain sign.",
+      "steps": [
+        {
+          "id": "step.tutorial.move",
+          "title": "Find Your Feet",
+          "objectiveText": "Move around the Rust Quay motel lot.",
+          "completionSignalId": "tutorial.moved",
+          "blockedHint": "Use the movement controls before checking the phone.",
+          "placeholderDialogue": "Jetty: Start with your shoes. The city can wait ten seconds."
+        },
+        {
+          "id": "step.tutorial.phone",
+          "title": "Answer the Borrowed Phone",
+          "objectiveText": "Open the phone and read Jetty's pinned message.",
+          "completionSignalId": "tutorial.phone_opened",
+          "blockedHint": "Open the phone from the motel lot.",
+          "placeholderDialogue": "Jetty: If the screen flickers, tap the corner. It likes encouragement."
+        },
+        {
+          "id": "step.tutorial.collect_cash",
+          "title": "Collect the Tide Envelope",
+          "objectiveText": "Collect the starting cash hidden at the Tide Motel desk.",
+          "completionSignalId": "tutorial.starting_cash_collected",
+          "blockedHint": "The envelope is at the motel desk. Pick it up before shopping.",
+          "placeholderDialogue": "Jetty: I left enough for a starter kit, supplies, and one bad coffee.",
+          "rewards": [
+            { "id": "reward.tutorial.starting_cash", "kind": "cash", "amount": 220 }
+          ]
+        },
+        {
+          "id": "step.tutorial.buy_supplies",
+          "title": "Buy Starter Supplies",
+          "objectiveText": "Buy a fictional Bloom starter kit and pouches from the Quaystop counter.",
+          "completionSignalId": "tutorial.supplies_bought",
+          "blockedHint": "Bring cash to Quaystop and buy the fictional Bloom starter kit plus pouches.",
+          "placeholderDialogue": "Mara: The seafoam kit is legal-ish as long as nobody asks poetic questions."
+        },
+        {
+          "id": "step.tutorial.produce_bloom",
+          "title": "Start the First Bloom",
+          "objectiveText": "Use the starter station to produce your first Seafoam Bloom Goods.",
+          "completionSignalId": "tutorial.first_bloom_produced",
+          "blockedHint": "Load the starter kit into the grow pod and wait for the fictional Bloom output.",
+          "placeholderDialogue": "Jetty: Keep it simple. Bloom Goods are a game system, not a chemistry lesson."
+        },
+        {
+          "id": "step.tutorial.package_bloom",
+          "title": "Package the Goods",
+          "objectiveText": "Package the first Bloom Goods into pouches.",
+          "completionSignalId": "tutorial.bloom_packaged",
+          "blockedHint": "Use the packaging bench with empty pouches and the finished Bloom Goods.",
+          "placeholderDialogue": "Mara: Loose goods make people nervous. Pouches make people organized."
+        },
+        {
+          "id": "step.tutorial.free_sample",
+          "title": "Offer a Free Sample",
+          "objectiveText": "Give Mira Ash a free sample to unlock her as a customer.",
+          "completionSignalId": "tutorial.free_sample_given",
+          "blockedHint": "Find Mira near the vending lights and give a packaged free sample.",
+          "placeholderDialogue": "Mira: First one is a handshake. After that, I pay like everybody else.",
+          "rewards": [
+            { "id": "reward.tutorial.mira_known", "kind": "customerKnown", "targetId": "mira_ash" }
+          ]
+        },
+        {
+          "id": "step.tutorial.first_sale",
+          "title": "Complete the First Sale",
+          "objectiveText": "Complete Mira's first paid order.",
+          "completionSignalId": "tutorial.first_sale_completed",
+          "blockedHint": "Wait for Mira's order message, bring a pouch, and complete the sale.",
+          "placeholderDialogue": "Mira: Not bad. Rust Quay may have standards after all.",
+          "rewards": [
+            { "id": "reward.tutorial.sale_bonus", "kind": "cash", "amount": 40 }
+          ]
+        },
+        {
+          "id": "step.tutorial.deposit_cash",
+          "title": "Deposit Cash",
+          "objectiveText": "Deposit cash at an ATM so it becomes account balance.",
+          "completionSignalId": "tutorial.cash_deposited",
+          "blockedHint": "Use the motel row ATM and deposit enough cash for the room purchase.",
+          "placeholderDialogue": "Jetty: Cash buys snacks. Account balance buys doors."
+        },
+        {
+          "id": "step.tutorial.buy_tide_room",
+          "title": "Buy the Tide Motel Room",
+          "objectiveText": "Buy the Tide Motel Room as your first safehouse.",
+          "completionSignalId": "tutorial.tide_motel_purchased",
+          "blockedHint": "Deposit enough funds, then buy the Tide Motel Room from the property screen.",
+          "placeholderDialogue": "Jetty: Congratulations. The rain has somewhere to knock now.",
+          "rewards": [
+            { "id": "reward.tutorial.complete_flag", "kind": "storyFlag", "targetId": "story.tutorial_complete" }
+          ]
+        }
+      ]
+    }
+  ]
+}

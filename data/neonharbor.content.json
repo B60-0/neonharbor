@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "packId": "neonharbor_v1_baseline",
+  "displayName": "Neon Harbor Baseline V1 Content",
+  "notes": "Canonical V1 definitions are split by category files in this directory so JsonContentPackLoader.LoadDirectory can merge them without duplicate IDs."
+}

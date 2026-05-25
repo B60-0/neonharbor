@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "policeRules": [
+    { "id": "rust_quay_low", "displayName": "Rust Quay Low Patrol", "patrolDensity": 0.18, "curfewStartHour": 2, "curfewEndHour": 5, "checkpointScheduleIds": [ "checkpoint_rust_bridge_night" ] },
+    { "id": "police_lantern_row", "displayName": "Lantern Row Apartment Patrol", "patrolDensity": 0.28, "curfewStartHour": 2, "curfewEndHour": 5, "checkpointScheduleIds": [ "checkpoint_lantern_underpass_weekend" ] },
+    { "id": "police_glass_market", "displayName": "Glass Market Plaza Patrol", "patrolDensity": 0.45, "curfewStartHour": 1, "curfewEndHour": 5, "checkpointScheduleIds": [ "checkpoint_glass_plaza_midday" ] },
+    { "id": "police_tideworks", "displayName": "Tideworks Dock Gate Patrol", "patrolDensity": 0.6, "curfewStartHour": 0, "curfewEndHour": 5, "checkpointScheduleIds": [ "checkpoint_tideworks_gate_commute" ] },
+    { "id": "police_coral_heights", "displayName": "Coral Heights Causeway Patrol", "patrolDensity": 0.72, "curfewStartHour": 1, "curfewEndHour": 6, "checkpointScheduleIds": [ "checkpoint_coral_causeway_evening" ] },
+    { "id": "police_skyline_pier", "displayName": "Skyline Pier Turnstile Patrol", "patrolDensity": 0.88, "curfewStartHour": 0, "curfewEndHour": 6, "checkpointScheduleIds": [ "checkpoint_skyline_turnstile_night" ] },
+    { "id": "police_storm_drains", "displayName": "Storm Drains Access Patrol", "patrolDensity": 0.08, "curfewStartHour": 23, "curfewEndHour": 6, "checkpointScheduleIds": [] }
+  ]
+}

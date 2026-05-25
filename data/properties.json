@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "properties": [
+    { "id": "tide_motel_room", "displayName": "Tide Motel Room", "districtId": "rust_quay", "price": 750, "buildableWidth": 4, "buildableDepth": 5, "loadingBays": 0, "employeeCap": 1, "baseTemperature": 20, "hasWater": true, "hasPower": true, "supportedFeatures": [ "starter_production", "bed", "small_storage" ] },
+    { "id": "old_print_shop", "displayName": "Old Print Shop", "districtId": "rust_quay", "price": 800, "buildableWidth": 8, "buildableDepth": 18, "loadingBays": 0, "employeeCap": 1, "baseTemperature": 21, "hasWater": true, "hasPower": true, "supportedFeatures": [ "employee_capable", "starter_production", "retail_backroom" ] },
+    { "id": "orchid_flat", "displayName": "Orchid Flat", "districtId": "lantern_row", "price": 2800, "buildableWidth": 9, "buildableDepth": 16, "loadingBays": 0, "employeeCap": 2, "baseTemperature": 22, "hasWater": true, "hasPower": true, "supportedFeatures": [ "apartment", "quiet_storage" ] },
+    { "id": "lantern_bungalow", "displayName": "Lantern Bungalow", "districtId": "lantern_row", "price": 6000, "buildableWidth": 14, "buildableDepth": 28, "loadingBays": 1, "employeeCap": 5, "baseTemperature": 20, "hasWater": true, "hasPower": true, "supportedFeatures": [ "mid_size_production", "employee_housing" ] },
+    { "id": "market_backroom", "displayName": "Market Backroom", "districtId": "glass_market", "price": 12000, "buildableWidth": 12, "buildableDepth": 18, "loadingBays": 1, "employeeCap": 4, "baseTemperature": 23, "hasWater": true, "hasPower": true, "supportedFeatures": [ "front_adjacent", "packing_focus" ] },
+    { "id": "wake_warehouse", "displayName": "Wake Warehouse", "districtId": "tideworks", "price": 18000, "buildableWidth": 24, "buildableDepth": 32, "loadingBays": 2, "employeeCap": 8, "baseTemperature": 18, "hasWater": true, "hasPower": true, "supportedFeatures": [ "warehouse", "loading_bay", "bulk_storage" ] },
+    { "id": "rail_barn", "displayName": "Rail Barn", "districtId": "tideworks", "price": 25000, "buildableWidth": 31, "buildableDepth": 39, "loadingBays": 2, "employeeCap": 10, "baseTemperature": 17, "hasWater": false, "hasPower": true, "supportedFeatures": [ "large_production", "vehicle_loading" ] },
+    { "id": "coral_manor", "displayName": "Coral Manor", "districtId": "coral_heights", "price": 250000, "buildableWidth": 41, "buildableDepth": 43, "loadingBays": 3, "employeeCap": 12, "baseTemperature": 21, "hasWater": true, "hasPower": true, "supportedFeatures": [ "endgame_property", "premium_storage", "employee_housing" ] },
+    { "id": "cool_vault", "displayName": "Cool Vault", "districtId": "storm_drains", "price": 42000, "buildableWidth": 18, "buildableDepth": 24, "loadingBays": 1, "employeeCap": 4, "baseTemperature": 12, "hasWater": true, "hasPower": false, "supportedFeatures": [ "cool_temperature", "hidden", "spore_bonus" ] }
+  ]
+}

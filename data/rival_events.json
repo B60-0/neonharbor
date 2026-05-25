@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "rivalEvents": [
+    { "id": "blacklight_watch", "displayName": "Blacklight Watch", "eventType": "watch", "districtId": "rust_quay", "minRivalState": "Watching", "weight": 8 },
+    { "id": "blacklight_probe", "displayName": "Blacklight Probe", "eventType": "customer_probe", "districtId": "lantern_row", "minRivalState": "Watching", "weight": 7 },
+    { "id": "blacklight_price_cut", "displayName": "Blacklight Price Cut", "eventType": "price_pressure", "districtId": "glass_market", "minRivalState": "Watching", "weight": 6 },
+    { "id": "blacklight_drop_theft", "displayName": "Blacklight Drop Theft", "eventType": "stolen_drop", "districtId": "tideworks", "minRivalState": "Hostile", "weight": 5 },
+    { "id": "blacklight_broker_threat", "displayName": "Blacklight Broker Threat", "eventType": "broker_threat", "districtId": "coral_heights", "minRivalState": "Hostile", "weight": 4 },
+    { "id": "blacklight_tribute_note", "displayName": "Blacklight Tribute Note", "eventType": "tribute_offer", "districtId": "", "minRivalState": "OfferMade", "weight": 3 },
+    { "id": "blacklight_ambush", "displayName": "Blacklight Ambush", "eventType": "ambush", "districtId": "skyline_pier", "minRivalState": "Hostile", "weight": 3 },
+    { "id": "blacklight_truce_offer", "displayName": "Blacklight Truce Offer", "eventType": "truce_offer", "districtId": "", "minRivalState": "OfferMade", "weight": 2 },
+    { "id": "blacklight_last_signal", "displayName": "Blacklight Last Signal", "eventType": "finale_pressure", "districtId": "skyline_pier", "minRivalState": "Hostile", "weight": 1 }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    { "id": "bloom_seafoam", "displayName": "Seafoam Bloom", "family": "Bloom", "baseValue": 35, "defaultQuality": "Standard", "unlockId": "drifter_i", "startingEffectIds": [ "calm" ] },
+    { "id": "bloom_lantern", "displayName": "Lantern Bloom", "family": "Bloom", "baseValue": 48, "defaultQuality": "Standard", "unlockId": "runner_i", "startingEffectIds": [ "munch" ] },
+    { "id": "spark_chorus", "displayName": "Chorus Spark", "family": "Spark", "baseValue": 65, "defaultQuality": "Standard", "unlockId": "mixer_i", "startingEffectIds": [ "rush", "static" ] },
+    { "id": "spark_switch", "displayName": "Switch Spark", "family": "Spark", "baseValue": 82, "defaultQuality": "Premium", "unlockId": "fixer_i", "startingEffectIds": [ "focus", "spark" ] },
+    { "id": "spore_mistcap", "displayName": "Mistcap Spore", "family": "Spore", "baseValue": 92, "defaultQuality": "Standard", "unlockId": "operator_i", "startingEffectIds": [ "fog", "zen" ] },
+    { "id": "spore_cistern", "displayName": "Cistern Spore", "family": "Spore", "baseValue": 118, "defaultQuality": "Premium", "unlockId": "captain_i", "startingEffectIds": [ "float", "calm" ] },
+    { "id": "velvet_luma", "displayName": "Luma Velvet", "family": "Velvet", "baseValue": 145, "defaultQuality": "Premium", "unlockId": "mogul_i", "startingEffectIds": [ "glow", "spice" ] },
+    { "id": "velvet_nocturne", "displayName": "Nocturne Velvet", "family": "Velvet", "baseValue": 180, "defaultQuality": "Pristine", "unlockId": "baron_i", "startingEffectIds": [ "mirror", "eerie" ] }
+  ]
+}

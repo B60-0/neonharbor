@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "suppliers": [
+    {
+      "id": "vendor_tide_kiosk",
+      "displayName": "Tide Kiosk",
+      "districtId": "rust_quay",
+      "maxItemsPerOrder": 10,
+      "preferredDistrictId": "rust_quay",
+      "unlock": { "requiresContact": true, "minimumRelationship": 5, "meetupRelationship": 10, "deliveryAppRelationship": 25 },
+      "orderPolicy": { "maxDeadDropItems": 10, "minutesPerItem": 30 },
+      "debtPolicy": { "debtPerLimitReduction": 250, "itemsReducedPerStep": 1, "blockDebtThreshold": 1000 },
+      "catalog": [
+        { "definitionType": "additive", "definitionId": "zest_cola", "price": 2 },
+        { "definitionType": "additive", "definitionId": "moon_banana", "price": 2 },
+        { "definitionType": "product", "definitionId": "bloom_seafoam", "price": 20 },
+        { "definitionType": "package", "definitionId": "pouch", "price": 1 }
+      ]
+    },
+    {
+      "id": "supplier_emberlock",
+      "displayName": "Emberlock Counter",
+      "districtId": "glass_market",
+      "maxItemsPerOrder": 14,
+      "preferredDistrictId": "glass_market",
+      "unlock": { "requiresContact": true, "minimumRelationship": 15, "meetupRelationship": 20, "deliveryAppRelationship": 35 },
+      "orderPolicy": { "maxDeadDropItems": 14, "minutesPerItem": 30 },
+      "debtPolicy": { "debtPerLimitReduction": 350, "itemsReducedPerStep": 1, "blockDebtThreshold": 1400 },
+      "catalog": [
+        { "definitionType": "additive", "definitionId": "blue_rinse", "price": 4 },
+        { "definitionType": "additive", "definitionId": "bolt_drink", "price": 6 },
+        { "definitionType": "product", "definitionId": "spark_chorus", "price": 42 },
+        { "definitionType": "package", "definitionId": "jar", "price": 4 }
+      ]
+    },
+    {
+      "id": "supplier_sable_chain",
+      "displayName": "Sable Chain Depot",
+      "districtId": "tideworks",
+      "maxItemsPerOrder": 18,
+      "preferredDistrictId": "tideworks",
+      "unlock": { "requiresContact": true, "minimumRelationship": 25, "meetupRelationship": 30, "deliveryAppRelationship": 45 },
+      "orderPolicy": { "maxDeadDropItems": 18, "minutesPerItem": 30 },
+      "debtPolicy": { "debtPerLimitReduction": 500, "itemsReducedPerStep": 1, "blockDebtThreshold": 2000 },
+      "catalog": [
+        { "definitionType": "additive", "definitionId": "mega_bean", "price": 7 },
+        { "definitionType": "additive", "definitionId": "copper_cell", "price": 8 },
+        { "definitionType": "product", "definitionId": "spore_mistcap", "price": 60 },
+        { "definitionType": "package", "definitionId": "crate", "price": 12 }
+      ]
+    },
+    {
+      "id": "supplier_vault_marrow",
+      "displayName": "Vault Marrow",
+      "districtId": "storm_drains",
+      "maxItemsPerOrder": 12,
+      "preferredDistrictId": "storm_drains",
+      "unlock": { "requiresContact": true, "minimumRelationship": 35, "meetupRelationship": 40, "deliveryAppRelationship": 55 },
+      "orderPolicy": { "maxDeadDropItems": 12, "minutesPerItem": 30 },
+      "debtPolicy": { "debtPerLimitReduction": 500, "itemsReducedPerStep": 1, "blockDebtThreshold": 2000 },
+      "catalog": [
+        { "definitionType": "additive", "definitionId": "violet_drops", "price": 8 },
+        { "definitionType": "additive", "definitionId": "prism_salt", "price": 10 },
+        { "definitionType": "product", "definitionId": "velvet_luma", "price": 95 },
+        { "definitionType": "product", "definitionId": "velvet_nocturne", "price": 120 }
+      ]
+    }
+  ]
+}

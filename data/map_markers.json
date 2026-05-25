@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "markers": [
+    {
+      "id": "marker.objective_first_sale",
+      "kind": "Objective",
+      "districtId": "rust_quay",
+      "displayName": "First Sale Rendezvous",
+      "coordinate": { "x": 7, "y": 5, "z": 0 },
+      "isActive": true,
+      "isDiscovered": true,
+      "requiresUnlockedDistrict": true,
+      "sourceId": "quest_first_sale",
+      "tags": ["tutorial"]
+    },
+    {
+      "id": "marker.vehicle_starter_van",
+      "kind": "Vehicle",
+      "districtId": "rust_quay",
+      "displayName": "Starter Van Parking",
+      "coordinate": { "x": 6, "y": 8, "z": 0 },
+      "isActive": true,
+      "isDiscovered": true,
+      "requiresUnlockedDistrict": true,
+      "sourceId": "vehicle_starter_van",
+      "tags": ["parking"]
+    }
+  ]
+}

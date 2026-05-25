@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    { "id": "pouch", "displayName": "Pouch", "unitCapacity": 1, "stackLimit": 20, "unlockId": "drifter_i" },
+    { "id": "jar", "displayName": "Jar", "unitCapacity": 5, "stackLimit": 12, "unlockId": "runner_i" },
+    { "id": "crate", "displayName": "Crate", "unitCapacity": 20, "stackLimit": 4, "unlockId": "captain_i" }
+  ]
+}

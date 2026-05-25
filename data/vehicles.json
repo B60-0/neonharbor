@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "vehicles": [
+    { "id": "rustline_compact", "displayName": "Rustline Compact", "price": 2200, "cargoSlots": 6, "speedRating": 2, "topSpeed": 72, "acceleration": 5.2, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" },
+    { "id": "quaystep_scooter", "displayName": "Quaystep Scooter", "price": 1200, "cargoSlots": 2, "speedRating": 3, "topSpeed": 58, "acceleration": 6.5, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" },
+    { "id": "dockrunner_van", "displayName": "Dockrunner Van", "price": 4300, "cargoSlots": 14, "speedRating": 2, "topSpeed": 82, "acceleration": 4.5, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" },
+    { "id": "glasswing_coupe", "displayName": "Glasswing Coupe", "price": 7800, "cargoSlots": 5, "speedRating": 4, "topSpeed": 106, "acceleration": 7.4, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" },
+    { "id": "tidehaul_box", "displayName": "Tidehaul Box", "price": 14500, "cargoSlots": 28, "speedRating": 1, "topSpeed": 76, "acceleration": 3.2, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" },
+    { "id": "coral_sedan", "displayName": "Coral Sedan", "price": 24000, "cargoSlots": 8, "speedRating": 4, "topSpeed": 116, "acceleration": 7.0, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" },
+    { "id": "skyline_courier", "displayName": "Skyline Courier", "price": 36000, "cargoSlots": 18, "speedRating": 5, "topSpeed": 128, "acceleration": 8.1, "spawnLocationId": "vendor_harbor_auto", "defaultParkingLocationId": "parking_harbor_auto" }
+  ]
+}
