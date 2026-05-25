@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" role="img" aria-labelledby="title">
+  <title id="title">Rainbolt Moped thumbnail</title>
+  <rect width="160" height="96" rx="8" fill="#10171b"/>
+  <path d="M24 70h112" stroke="#263746" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="48" cy="68" r="11" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+  <circle cx="111" cy="68" r="11" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+  <path d="M45 57h34l23-24" fill="none" stroke="#21d4a7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 51l12-17 17 12-8 12z" fill="#75ffd9"/>
+  <rect x="36" y="46" width="22" height="9" rx="3" fill="#f2c94c"/>
+  <path d="M101 34h20" stroke="#7df9ff" stroke-width="5" stroke-linecap="round"/>
+</svg>

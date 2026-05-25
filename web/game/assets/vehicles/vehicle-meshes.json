@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "coordinateSystem": "y-up",
+  "units": "meters",
+  "materialDefaults": {
+    "roughness": 0.72,
+    "metalness": 0.08,
+    "emissiveTrim": "#7df9ff"
+  },
+  "meshes": [
+    {
+      "id": "mesh-quaystep-scooter",
+      "body": { "size": [0.72, 0.62, 1.82], "offset": [0, 0.58, 0], "shape": "rounded-box" },
+      "cabin": null,
+      "wheels": { "count": 2, "radius": 0.26, "width": 0.08, "positions": [[0, 0.26, 0.66], [0, 0.26, -0.66]] },
+      "trim": [{ "shape": "handlebar", "size": [0.82, 0.08, 0.12], "offset": [0, 1.05, 0.52] }]
+    },
+    {
+      "id": "mesh-rainbolt-moped",
+      "body": { "size": [0.78, 0.58, 1.68], "offset": [0, 0.55, 0], "shape": "wedge-box" },
+      "cabin": null,
+      "wheels": { "count": 2, "radius": 0.24, "width": 0.08, "positions": [[0, 0.24, 0.58], [0, 0.24, -0.58]] },
+      "trim": [{ "shape": "cargo-rack", "size": [0.54, 0.1, 0.36], "offset": [0, 0.82, -0.62] }]
+    },
+    {
+      "id": "mesh-rustline-compact",
+      "body": { "size": [1.72, 0.74, 3.46], "offset": [0, 0.64, 0], "shape": "box" },
+      "cabin": { "size": [1.32, 0.74, 1.36], "offset": [0, 1.18, -0.2], "shape": "trapezoid" },
+      "wheels": { "count": 4, "radius": 0.32, "width": 0.18, "positions": [[-0.78, 0.32, 1.12], [0.78, 0.32, 1.12], [-0.78, 0.32, -1.12], [0.78, 0.32, -1.12]] },
+      "trim": [{ "shape": "bumper", "size": [1.74, 0.18, 0.12], "offset": [0, 0.58, 1.8] }]
+    },
+    {
+      "id": "mesh-canal-echo-hatch",
+      "body": { "size": [1.78, 0.78, 3.72], "offset": [0, 0.66, 0], "shape": "tapered-box" },
+      "cabin": { "size": [1.38, 0.78, 1.48], "offset": [0, 1.22, -0.34], "shape": "trapezoid" },
+      "wheels": { "count": 4, "radius": 0.33, "width": 0.18, "positions": [[-0.82, 0.33, 1.2], [0.82, 0.33, 1.2], [-0.82, 0.33, -1.22], [0.82, 0.33, -1.22]] },
+      "trim": [{ "shape": "roof-light-strip", "size": [1.08, 0.06, 0.12], "offset": [0, 1.67, -0.2] }]
+    },
+    {
+      "id": "mesh-glasswing-coupe",
+      "body": { "size": [1.86, 0.64, 4.12], "offset": [0, 0.58, 0], "shape": "low-wedge" },
+      "cabin": { "size": [1.24, 0.62, 1.28], "offset": [0, 1.08, -0.28], "shape": "sloped-trapezoid" },
+      "wheels": { "count": 4, "radius": 0.34, "width": 0.2, "positions": [[-0.86, 0.34, 1.34], [0.86, 0.34, 1.34], [-0.86, 0.34, -1.34], [0.86, 0.34, -1.34]] },
+      "trim": [{ "shape": "side-neon", "size": [0.04, 0.06, 2.72], "offset": [-0.95, 0.72, 0] }, { "shape": "side-neon", "size": [0.04, 0.06, 2.72], "offset": [0.95, 0.72, 0] }]
+    },
+    {
+      "id": "mesh-dockrunner-van",
+      "body": { "size": [2.08, 1.42, 4.58], "offset": [0, 0.96, 0], "shape": "box" },
+      "cabin": { "size": [1.92, 1.02, 1.28], "offset": [0, 1.22, 1.08], "shape": "cab-box" },
+      "wheels": { "count": 4, "radius": 0.4, "width": 0.24, "positions": [[-0.96, 0.4, 1.48], [0.96, 0.4, 1.48], [-0.96, 0.4, -1.48], [0.96, 0.4, -1.48]] },
+      "trim": [{ "shape": "rear-door-lines", "size": [1.62, 1.04, 0.04], "offset": [0, 1.1, -2.31] }]
+    },
+    {
+      "id": "mesh-coral-sedan",
+      "body": { "size": [1.9, 0.76, 4.38], "offset": [0, 0.66, 0], "shape": "smooth-box" },
+      "cabin": { "size": [1.42, 0.74, 1.62], "offset": [0, 1.22, -0.18], "shape": "arched-trapezoid" },
+      "wheels": { "count": 4, "radius": 0.35, "width": 0.2, "positions": [[-0.88, 0.35, 1.42], [0.88, 0.35, 1.42], [-0.88, 0.35, -1.42], [0.88, 0.35, -1.42]] },
+      "trim": [{ "shape": "hood-line", "size": [1.24, 0.04, 0.88], "offset": [0, 1.02, 1.38] }]
+    },
+    {
+      "id": "mesh-tidehaul-box",
+      "body": { "size": [2.24, 1.86, 5.62], "offset": [0, 1.18, -0.28], "shape": "cargo-box" },
+      "cabin": { "size": [2.0, 1.28, 1.42], "offset": [0, 0.98, 2.2], "shape": "cab-box" },
+      "wheels": { "count": 6, "radius": 0.42, "width": 0.26, "positions": [[-1.02, 0.42, 1.86], [1.02, 0.42, 1.86], [-1.02, 0.42, -0.42], [1.02, 0.42, -0.42], [-1.02, 0.42, -1.82], [1.02, 0.42, -1.82]] },
+      "trim": [{ "shape": "loading-panel", "size": [1.72, 1.28, 0.06], "offset": [0, 1.2, -3.12] }]
+    },
+    {
+      "id": "mesh-skyline-courier",
+      "body": { "size": [1.96, 0.86, 4.72], "offset": [0, 0.72, 0], "shape": "aero-box" },
+      "cabin": { "size": [1.5, 0.88, 1.74], "offset": [0, 1.34, 0.06], "shape": "panoramic-trapezoid" },
+      "wheels": { "count": 4, "radius": 0.38, "width": 0.22, "positions": [[-0.9, 0.38, 1.56], [0.9, 0.38, 1.56], [-0.9, 0.38, -1.56], [0.9, 0.38, -1.56]] },
+      "trim": [{ "shape": "roof-cargo-fin", "size": [0.58, 0.16, 1.18], "offset": [0, 1.88, -0.2] }]
+    }
+  ]
+}

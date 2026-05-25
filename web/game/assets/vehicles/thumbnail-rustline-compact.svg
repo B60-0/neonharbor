@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" role="img" aria-labelledby="title">
+  <title id="title">Rustline Compact thumbnail</title>
+  <rect width="160" height="96" rx="8" fill="#111820"/>
+  <path d="M22 72h116" stroke="#263746" stroke-width="4" stroke-linecap="round"/>
+  <path d="M34 58l13-22h52l22 22v13H34z" fill="#ff6b6b"/>
+  <path d="M54 39h20v18H43zM79 39h19l16 18H79z" fill="#bdefff"/>
+  <rect x="30" y="62" width="96" height="9" fill="#c94646"/>
+  <circle cx="51" cy="70" r="10" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+  <circle cx="108" cy="70" r="10" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+</svg>

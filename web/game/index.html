@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Harbor 3D</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../node_modules/three/build/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hud">
+      <section class="meters" aria-label="Player status">
+        <span id="cash">$0</span>
+        <span id="account">$0 acct</span>
+        <span id="wanted">Wanted 0</span>
+        <span id="rank">Drifter I</span>
+      </section>
+
+      <section class="objective">
+        <strong id="objectiveTitle">Rust Quay</strong>
+        <span id="objectiveText">Click to lock pointer. WASD to move, mouse to look, E to interact.</span>
+      </section>
+
+      <div id="prompt" class="prompt hidden"></div>
+      <canvas id="minimap" class="minimap" width="180" height="180" aria-label="Minimap"></canvas>
+
+      <section id="phone" class="phone hidden" aria-label="Phone">
+        <div class="phone-head">
+          <strong>Harbor Phone</strong>
+          <button id="closePhone" type="button">x</button>
+        </div>
+        <div class="phone-tabs">
+          <button data-phone-tab="orders" type="button">Orders</button>
+          <button data-phone-tab="inventory" type="button">Inventory</button>
+          <button data-phone-tab="map" type="button">Map</button>
+          <button data-phone-tab="debug" type="button">Debug</button>
+        </div>
+        <div id="phoneBody" class="phone-body"></div>
+      </section>
+
+      <section id="debugPanel" class="debug-panel hidden" aria-label="Debug console">
+        <form id="debugForm">
+          <input id="debugInput" value="nh_help" autocomplete="off" spellcheck="false">
+          <button type="submit">Run</button>
+        </form>
+        <pre id="debugLog"></pre>
+      </section>
+    </div>
+
+    <div id="boot" class="boot">
+      <h1>Neon Harbor</h1>
+      <p>First-person web prototype</p>
+      <button id="startGame" type="button">Enter Rust Quay</button>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

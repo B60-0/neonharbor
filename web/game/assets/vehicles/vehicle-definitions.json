@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "packId": "neon-harbor-browser-vehicle-starter",
+  "units": {
+    "speed": "gameplayRating1To10",
+    "handling": "gameplayRating1To10",
+    "color": "hex"
+  },
+  "vehicles": [
+    {
+      "id": "quaystep-scooter",
+      "displayName": "Quaystep Scooter",
+      "class": "scooter",
+      "speed": 6,
+      "handling": 9,
+      "color": "#f2c94c",
+      "spawnDistrictId": "rust_quay",
+      "meshId": "mesh-quaystep-scooter",
+      "thumbnail": "thumbnail-quaystep-scooter.svg"
+    },
+    {
+      "id": "rainbolt-moped",
+      "displayName": "Rainbolt Moped",
+      "class": "moped",
+      "speed": 5,
+      "handling": 8,
+      "color": "#21d4a7",
+      "spawnDistrictId": "lantern_row",
+      "meshId": "mesh-rainbolt-moped",
+      "thumbnail": "thumbnail-rainbolt-moped.svg"
+    },
+    {
+      "id": "rustline-compact",
+      "displayName": "Rustline Compact",
+      "class": "compact",
+      "speed": 5,
+      "handling": 7,
+      "color": "#ff6b6b",
+      "spawnDistrictId": "rust_quay",
+      "meshId": "mesh-rustline-compact",
+      "thumbnail": "thumbnail-rustline-compact.svg"
+    },
+    {
+      "id": "canal-echo-hatch",
+      "displayName": "Canal Echo Hatch",
+      "class": "hatchback",
+      "speed": 6,
+      "handling": 7,
+      "color": "#56ccf2",
+      "spawnDistrictId": "lantern_row",
+      "meshId": "mesh-canal-echo-hatch",
+      "thumbnail": "thumbnail-canal-echo-hatch.svg"
+    },
+    {
+      "id": "glasswing-coupe",
+      "displayName": "Glasswing Coupe",
+      "class": "coupe",
+      "speed": 8,
+      "handling": 8,
+      "color": "#9b5cff",
+      "spawnDistrictId": "glass_market",
+      "meshId": "mesh-glasswing-coupe",
+      "thumbnail": "thumbnail-glasswing-coupe.svg"
+    },
+    {
+      "id": "dockrunner-van",
+      "displayName": "Dockrunner Van",
+      "class": "van",
+      "speed": 4,
+      "handling": 5,
+      "color": "#f2994a",
+      "spawnDistrictId": "tideworks",
+      "meshId": "mesh-dockrunner-van",
+      "thumbnail": "thumbnail-dockrunner-van.svg"
+    },
+    {
+      "id": "coral-sedan",
+      "displayName": "Coral Sedan",
+      "class": "sedan",
+      "speed": 7,
+      "handling": 6,
+      "color": "#f26fb5",
+      "spawnDistrictId": "coral_heights",
+      "meshId": "mesh-coral-sedan",
+      "thumbnail": "thumbnail-coral-sedan.svg"
+    },
+    {
+      "id": "tidehaul-box",
+      "displayName": "Tidehaul Box",
+      "class": "box-truck",
+      "speed": 3,
+      "handling": 4,
+      "color": "#b7c7d9",
+      "spawnDistrictId": "tideworks",
+      "meshId": "mesh-tidehaul-box",
+      "thumbnail": "thumbnail-tidehaul-box.svg"
+    },
+    {
+      "id": "skyline-courier",
+      "displayName": "Skyline Courier",
+      "class": "courier",
+      "speed": 9,
+      "handling": 7,
+      "color": "#2f80ed",
+      "spawnDistrictId": "skyline_pier",
+      "meshId": "mesh-skyline-courier",
+      "thumbnail": "thumbnail-skyline-courier.svg"
+    }
+  ]
+}

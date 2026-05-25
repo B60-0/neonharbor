@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" role="img" aria-labelledby="title">
+  <title id="title">Skyline Courier thumbnail</title>
+  <rect width="160" height="96" rx="8" fill="#101722"/>
+  <path d="M22 72h116" stroke="#263746" stroke-width="4" stroke-linecap="round"/>
+  <path d="M27 61l18-23h64l24 21-4 12H31z" fill="#2f80ed"/>
+  <path d="M56 41h25v18H42zM87 41h20l18 18H87z" fill="#d7ecff"/>
+  <path d="M70 34h22l10 7H60z" fill="#7df9ff"/>
+  <path d="M39 63h82" stroke="#f2c94c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="51" cy="70" r="10" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+  <circle cx="112" cy="70" r="10" fill="#1b2430" stroke="#d6e4f0" stroke-width="4"/>
+</svg>
