@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "notes": "Placeholder metadata for future browser-generated or recorded audio cues. No audio binaries are included.",
+  "cues": [
+    {
+      "id": "footstep_concrete_light",
+      "category": "footsteps",
+      "description": "Light first-person step on dry concrete sidewalks.",
+      "suggestedSynth": "short filtered noise click with low-mid body",
+      "volume": 0.38,
+      "tags": ["player", "movement", "concrete", "dry"]
+    },
+    {
+      "id": "footstep_concrete_sprint",
+      "category": "footsteps",
+      "description": "Sharper rapid step for sprinting across pavement.",
+      "suggestedSynth": "tight noise transient layered with muted thud",
+      "volume": 0.48,
+      "tags": ["player", "movement", "sprint", "concrete"]
+    },
+    {
+      "id": "footstep_puddle_splash",
+      "category": "footsteps",
+      "description": "Wet splash step through shallow rainwater.",
+      "suggestedSynth": "pitched noise burst with quick high-pass tail",
+      "volume": 0.44,
+      "tags": ["player", "movement", "rain", "wet"]
+    },
+    {
+      "id": "footstep_metal_grate",
+      "category": "footsteps",
+      "description": "Hollow step on dockside metal grating.",
+      "suggestedSynth": "short metallic FM ping under soft impact",
+      "volume": 0.42,
+      "tags": ["player", "movement", "dock", "metal"]
+    },
+    {
+      "id": "car_engine_idle",
+      "category": "car",
+      "description": "Loopable low engine idle for parked vehicles.",
+      "suggestedSynth": "low oscillator rumble with subtle random wobble",
+      "volume": 0.34,
+      "tags": ["vehicle", "loop", "engine", "ambient"]
+    },
+    {
+      "id": "car_engine_accelerate",
+      "category": "car",
+      "description": "Rising engine tone for vehicle acceleration.",
+      "suggestedSynth": "saw bass pitch ramp with mild distortion",
+      "volume": 0.55,
+      "tags": ["vehicle", "engine", "drive", "speed"]
+    },
+    {
+      "id": "car_brake_squeal",
+      "category": "car",
+      "description": "Brief tire chirp for hard braking.",
+      "suggestedSynth": "high sine glide with band-passed noise scrape",
+      "volume": 0.5,
+      "tags": ["vehicle", "brake", "street", "alert"]
+    },
+    {
+      "id": "car_door_close",
+      "category": "car",
+      "description": "Muted vehicle door close from first-person proximity.",
+      "suggestedSynth": "low thump with short resonant body tail",
+      "volume": 0.46,
+      "tags": ["vehicle", "interaction", "door", "close"]
+    },
+    {
+      "id": "ui_hover_tick",
+      "category": "UI",
+      "description": "Quiet tick for highlighting an interactive control.",
+      "suggestedSynth": "single soft triangle blip",
+      "volume": 0.22,
+      "tags": ["interface", "hover", "menu", "short"]
+    },
+    {
+      "id": "ui_confirm_chime",
+      "category": "UI",
+      "description": "Positive confirmation tone for accepted actions.",
+      "suggestedSynth": "two-note sine chime with fast decay",
+      "volume": 0.32,
+      "tags": ["interface", "confirm", "positive", "menu"]
+    },
+    {
+      "id": "ui_error_buzz",
+      "category": "UI",
+      "description": "Low warning buzz for invalid actions or blocked purchases.",
+      "suggestedSynth": "short square wave buzz with low-pass filter",
+      "volume": 0.34,
+      "tags": ["interface", "error", "warning", "blocked"]
+    },
+    {
+      "id": "sale_cash_count",
+      "category": "sale",
+      "description": "Quick cash-count flutter for completed sales.",
+      "suggestedSynth": "cluster of crisp noise ticks and coin-like pings",
+      "volume": 0.4,
+      "tags": ["commerce", "cash", "transaction", "reward"]
+    },
+    {
+      "id": "sale_inventory_update",
+      "category": "sale",
+      "description": "Subtle inventory change cue after buying or selling stock.",
+      "suggestedSynth": "muted woodblock tick with soft chime tail",
+      "volume": 0.3,
+      "tags": ["commerce", "inventory", "transaction", "stock"]
+    },
+    {
+      "id": "sale_deal_success",
+      "category": "sale",
+      "description": "Compact success sting for a profitable exchange.",
+      "suggestedSynth": "ascending three-note pluck arpeggio",
+      "volume": 0.42,
+      "tags": ["commerce", "profit", "success", "reward"]
+    },
+    {
+      "id": "police_siren_distant",
+      "category": "police",
+      "description": "Distant siren loop for neighborhood threat atmosphere.",
+      "suggestedSynth": "modulated dual sine siren with reverb send",
+      "volume": 0.32,
+      "tags": ["law", "loop", "distant", "threat"]
+    },
+    {
+      "id": "police_radio_chatter",
+      "category": "police",
+      "description": "Abstract radio chatter burst when enforcement is nearby.",
+      "suggestedSynth": "band-limited noise with chopped formant tones",
+      "volume": 0.28,
+      "tags": ["law", "radio", "nearby", "alert"]
+    },
+    {
+      "id": "police_wanted_ping",
+      "category": "police",
+      "description": "Immediate cue when wanted pressure increases.",
+      "suggestedSynth": "sharp high ping followed by low pulse",
+      "volume": 0.45,
+      "tags": ["law", "wanted", "alert", "pressure"]
+    },
+    {
+      "id": "rain_light_loop",
+      "category": "rain",
+      "description": "Loopable light rain bed for open streets.",
+      "suggestedSynth": "wide filtered pink noise with randomized droplets",
+      "volume": 0.26,
+      "tags": ["weather", "loop", "ambient", "street"]
+    },
+    {
+      "id": "rain_heavy_loop",
+      "category": "rain",
+      "description": "Loopable heavy rain wash for storm conditions.",
+      "suggestedSynth": "dense pink noise bed with low rumble and droplets",
+      "volume": 0.42,
+      "tags": ["weather", "loop", "storm", "ambient"]
+    },
+    {
+      "id": "rain_under_awning",
+      "category": "rain",
+      "description": "Muffled rain perspective while under cover.",
+      "suggestedSynth": "low-passed rain loop with occasional roof taps",
+      "volume": 0.24,
+      "tags": ["weather", "loop", "shelter", "muffled"]
+    },
+    {
+      "id": "phone_vibrate",
+      "category": "phone",
+      "description": "Short phone vibration against a pocket or dashboard.",
+      "suggestedSynth": "rapid low sine tremolo with tiny plastic rattle",
+      "volume": 0.36,
+      "tags": ["device", "message", "notification", "short"]
+    },
+    {
+      "id": "phone_message_ping",
+      "category": "phone",
+      "description": "Clean incoming message notification.",
+      "suggestedSynth": "bright sine pluck with quick delay echo",
+      "volume": 0.34,
+      "tags": ["device", "message", "notification", "UI"]
+    },
+    {
+      "id": "phone_call_ring",
+      "category": "phone",
+      "description": "Loopable incoming call ring for contact events.",
+      "suggestedSynth": "two-tone pulse pattern with soft compression",
+      "volume": 0.4,
+      "tags": ["device", "call", "loop", "contact"]
+    },
+    {
+      "id": "npc_murmur_crowd",
+      "category": "NPC",
+      "description": "Abstract crowd murmur for market and station spaces.",
+      "suggestedSynth": "layered formant pads with randomized low-volume syllables",
+      "volume": 0.25,
+      "tags": ["character", "crowd", "ambient", "loop"]
+    },
+    {
+      "id": "npc_greeting_neutral",
+      "category": "NPC",
+      "description": "Nonverbal neutral greeting chirp for nearby NPC interaction.",
+      "suggestedSynth": "short midrange formant blip with natural pitch bend",
+      "volume": 0.3,
+      "tags": ["character", "interaction", "greeting", "short"]
+    },
+    {
+      "id": "npc_suspicion_sting",
+      "category": "NPC",
+      "description": "Tense cue when an NPC becomes suspicious.",
+      "suggestedSynth": "low bowed pad swell with narrow metallic overtone",
+      "volume": 0.38,
+      "tags": ["character", "suspicion", "stealth", "threat"]
+    },
+    {
+      "id": "station_platform_ambience",
+      "category": "station",
+      "description": "Loopable transit platform air with distant movement.",
+      "suggestedSynth": "broad room tone, filtered noise, and distant clacks",
+      "volume": 0.28,
+      "tags": ["transit", "loop", "ambient", "platform"]
+    },
+    {
+      "id": "station_train_arrival",
+      "category": "station",
+      "description": "Approaching train swell and braking texture.",
+      "suggestedSynth": "rising filtered noise with metallic brake harmonics",
+      "volume": 0.48,
+      "tags": ["transit", "train", "arrival", "movement"]
+    },
+    {
+      "id": "station_gate_beep",
+      "category": "station",
+      "description": "Ticket gate acceptance beep.",
+      "suggestedSynth": "short square-sine layered beep",
+      "volume": 0.32,
+      "tags": ["transit", "gate", "UI", "confirm"]
+    },
+    {
+      "id": "rival_presence_pulse",
+      "category": "rival",
+      "description": "Low pulse indicating a rival crew presence nearby.",
+      "suggestedSynth": "sub bass pulse with quiet dissonant upper tone",
+      "volume": 0.36,
+      "tags": ["rival", "threat", "nearby", "loop"]
+    },
+    {
+      "id": "rival_spotted_sting",
+      "category": "rival",
+      "description": "Fast sting when a rival spots the player.",
+      "suggestedSynth": "staccato minor interval hit with noise impact",
+      "volume": 0.52,
+      "tags": ["rival", "spotted", "alert", "combat"]
+    },
+    {
+      "id": "rival_territory_marker",
+      "category": "rival",
+      "description": "Short cue when crossing into rival-controlled territory.",
+      "suggestedSynth": "detuned pluck motif with low reverse swell",
+      "volume": 0.4,
+      "tags": ["rival", "territory", "navigation", "warning"]
+    }
+  ]
+}

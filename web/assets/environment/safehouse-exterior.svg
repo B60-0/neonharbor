@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Safehouse exterior</title>
+  <desc id="desc">A fictional compact canalside safehouse with rain awnings, coded color lights, and no real-world markings.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#314052"/>
+      <stop offset="1" stop-color="#1a2231"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#101721"/>
+  <rect x="40" y="410" width="432" height="62" rx="12" fill="#182637"/>
+  <path d="M92 183l164-95 164 95v236H92z" fill="url(#wall)"/>
+  <path d="M68 196l188-111 188 111-20 36-168-97L88 232z" fill="#0e141f"/>
+  <path d="M104 178l152-88 152 88" fill="none" stroke="#5af0d7" stroke-width="8" opacity=".7"/>
+  <rect x="185" y="277" width="142" height="142" rx="8" fill="#111823"/>
+  <rect x="207" y="301" width="98" height="118" rx="6" fill="#1f2a3a"/>
+  <circle cx="292" cy="361" r="6" fill="#ffc857" filter="url(#glow)"/>
+  <g fill="#23364d">
+    <rect x="118" y="234" width="58" height="76" rx="6"/>
+    <rect x="336" y="234" width="58" height="76" rx="6"/>
+  </g>
+  <g fill="#70ffdf" filter="url(#glow)">
+    <rect x="129" y="248" width="15" height="49" rx="3"/>
+    <rect x="151" y="248" width="15" height="49" rx="3"/>
+    <rect x="347" y="248" width="15" height="49" rx="3"/>
+    <rect x="369" y="248" width="15" height="49" rx="3"/>
+  </g>
+  <path d="M80 222h352l-20 44H100z" fill="#263247"/>
+  <path d="M96 258h320" stroke="#ff6adf" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+  <rect x="144" y="151" width="88" height="30" rx="6" fill="#f25cc3" filter="url(#glow)"/>
+  <text x="159" y="172" fill="#1b1221" font-family="Arial, sans-serif" font-size="17" font-weight="700">LOW LAMP</text>
+  <path d="M142 420h228l28 52H114z" fill="#0c1119"/>
+  <g stroke="#51647d" stroke-width="5">
+    <path d="M121 445h270"/>
+    <path d="M153 420l-24 52"/>
+    <path d="M256 420v52"/>
+    <path d="M359 420l24 52"/>
+  </g>
+</svg>

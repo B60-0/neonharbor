@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Rain weather overlay</title>
+  <desc id="desc">A transparent fictional rain and mist overlay for a Neon Harbor browser game scene.</desc>
+  <defs>
+    <linearGradient id="mist" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9f7ff" stop-opacity=".08"/>
+      <stop offset=".68" stop-color="#70ffdf" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#ff6adf" stop-opacity=".09"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#mist)"/>
+  <g stroke="#d9f7ff" stroke-linecap="round" opacity=".42">
+    <path d="M36 8 9 94" stroke-width="3"/>
+    <path d="M102 25 69 129" stroke-width="2"/>
+    <path d="M171 2 143 90" stroke-width="3"/>
+    <path d="M231 39 203 124" stroke-width="2"/>
+    <path d="M309 8 279 101" stroke-width="3"/>
+    <path d="M385 29 353 130" stroke-width="2"/>
+    <path d="M461 4 435 84" stroke-width="3"/>
+    <path d="M526 34 497 121" stroke-width="2"/>
+    <path d="M601 11 573 96" stroke-width="3"/>
+    <path d="M671 31 641 123" stroke-width="2"/>
+    <path d="M747 1 719 88" stroke-width="3"/>
+    <path d="M811 36 784 118" stroke-width="2"/>
+    <path d="M884 9 855 101" stroke-width="3"/>
+    <path d="M948 28 918 119" stroke-width="2"/>
+    <path d="M63 160 31 259" stroke-width="2"/>
+    <path d="M144 145 113 242" stroke-width="3"/>
+    <path d="M218 172 189 260" stroke-width="2"/>
+    <path d="M296 144 268 230" stroke-width="3"/>
+    <path d="M374 166 342 263" stroke-width="2"/>
+    <path d="M443 142 415 227" stroke-width="3"/>
+    <path d="M519 170 489 260" stroke-width="2"/>
+    <path d="M592 148 561 244" stroke-width="3"/>
+    <path d="M666 168 637 257" stroke-width="2"/>
+    <path d="M741 142 710 237" stroke-width="3"/>
+    <path d="M819 165 790 252" stroke-width="2"/>
+    <path d="M897 147 866 243" stroke-width="3"/>
+    <path d="M42 316 13 405" stroke-width="3"/>
+    <path d="M119 337 89 430" stroke-width="2"/>
+    <path d="M199 307 169 398" stroke-width="3"/>
+    <path d="M279 337 249 428" stroke-width="2"/>
+    <path d="M354 314 324 406" stroke-width="3"/>
+    <path d="M433 338 404 427" stroke-width="2"/>
+    <path d="M511 312 482 401" stroke-width="3"/>
+    <path d="M587 335 557 425" stroke-width="2"/>
+    <path d="M666 310 636 401" stroke-width="3"/>
+    <path d="M742 338 713 426" stroke-width="2"/>
+    <path d="M818 312 789 400" stroke-width="3"/>
+    <path d="M897 336 867 428" stroke-width="2"/>
+  </g>
+  <g fill="#d9f7ff" opacity=".18">
+    <ellipse cx="134" cy="492" rx="72" ry="8"/>
+    <ellipse cx="311" cy="471" rx="91" ry="7"/>
+    <ellipse cx="517" cy="501" rx="116" ry="9"/>
+    <ellipse cx="769" cy="478" rx="104" ry="8"/>
+  </g>
+</svg>

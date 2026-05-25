@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Vendor kiosk</title>
+  <desc id="desc">A fictional neon street vendor kiosk for snacks, repairs, and rumors in a browser game environment.</desc>
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#111721"/>
+  <ellipse cx="256" cy="437" rx="180" ry="32" fill="#070b10" opacity=".65"/>
+  <rect x="116" y="190" width="280" height="228" rx="18" fill="#202b3a"/>
+  <rect x="134" y="220" width="244" height="110" rx="10" fill="#111823"/>
+  <path d="M96 160h320l-38 72H134z" fill="#f25cc3"/>
+  <path d="M116 160h280l-28 54H144z" fill="#ffc857" opacity=".95"/>
+  <g fill="#111823">
+    <path d="M152 160h30l-18 54h-33z"/>
+    <path d="M225 160h30l-10 54h-34z"/>
+    <path d="M298 160h30l-3 54h-35z"/>
+    <path d="M371 160h25l-28 54h-32z"/>
+  </g>
+  <rect x="159" y="245" width="86" height="56" rx="8" fill="#2c3a4d"/>
+  <rect x="266" y="245" width="86" height="56" rx="8" fill="#2c3a4d"/>
+  <g filter="url(#glow)">
+    <rect x="177" y="259" width="50" height="12" rx="5" fill="#70ffdf"/>
+    <rect x="284" y="259" width="50" height="12" rx="5" fill="#ff6adf"/>
+    <circle cx="190" cy="288" r="7" fill="#ffc857"/>
+    <circle cx="310" cy="288" r="7" fill="#70ffdf"/>
+  </g>
+  <rect x="146" y="351" width="220" height="36" rx="8" fill="#0d121b"/>
+  <rect x="171" y="361" width="68" height="9" rx="4" fill="#52647c"/>
+  <rect x="259" y="361" width="78" height="9" rx="4" fill="#52647c"/>
+  <rect x="184" y="104" width="144" height="45" rx="10" fill="#5af0d7" filter="url(#glow)"/>
+  <text x="205" y="133" fill="#10232b" font-family="Arial, sans-serif" font-size="24" font-weight="700">GLOWMART</text>
+  <rect x="206" y="418" width="22" height="44" fill="#151d29"/>
+  <rect x="284" y="418" width="22" height="44" fill="#151d29"/>
+  <path d="M88 462h336" stroke="#324157" stroke-width="10" stroke-linecap="round"/>
+</svg>

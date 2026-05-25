@@ -1,0 +1,44 @@
+[
+  {
+    "id": "district-backdrop",
+    "file": "district-backdrop.svg",
+    "title": "Neon Harbor District Backdrop",
+    "tags": ["backdrop", "district", "harbor", "city", "night"]
+  },
+  {
+    "id": "safehouse-exterior",
+    "file": "safehouse-exterior.svg",
+    "title": "Safehouse Exterior",
+    "tags": ["safehouse", "exterior", "building", "canalside"]
+  },
+  {
+    "id": "safehouse-interior-tile",
+    "file": "safehouse-interior-tile.svg",
+    "title": "Safehouse Interior Tile",
+    "tags": ["safehouse", "interior", "tile", "room"]
+  },
+  {
+    "id": "vendor-kiosk",
+    "file": "vendor-kiosk.svg",
+    "title": "Vendor Kiosk",
+    "tags": ["vendor", "kiosk", "street", "market"]
+  },
+  {
+    "id": "police-checkpoint",
+    "file": "police-checkpoint.svg",
+    "title": "Harbor Watch Checkpoint",
+    "tags": ["checkpoint", "security", "barrier", "street"]
+  },
+  {
+    "id": "dead-drop-cache",
+    "file": "dead-drop-cache.svg",
+    "title": "Dead-Drop Cache",
+    "tags": ["cache", "prop", "fictional", "street"]
+  },
+  {
+    "id": "rain-overlay",
+    "file": "rain-overlay.svg",
+    "title": "Rain Weather Overlay",
+    "tags": ["weather", "rain", "overlay", "transparent"]
+  }
+]

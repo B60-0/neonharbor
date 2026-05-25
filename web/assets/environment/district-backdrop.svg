@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Neon Harbor district backdrop</title>
+  <desc id="desc">A fictional rain-wet harbor district with towers, signs, elevated rails, and glowing canals.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#172035"/>
+      <stop offset=".54" stop-color="#26344a"/>
+      <stop offset="1" stop-color="#10151f"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0d6770"/>
+      <stop offset=".5" stop-color="#192b53"/>
+      <stop offset="1" stop-color="#6b2e7a"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <path d="M0 178c120-38 207-18 286-52 67-29 123-75 220-62 104 14 135 78 218 88 80 10 151-37 236-3v391H0z" fill="#202a3d" opacity=".7"/>
+  <g fill="#111927">
+    <path d="M46 232h86v206H46z"/>
+    <path d="M151 184h112v254H151z"/>
+    <path d="M293 214h78v224h-78z"/>
+    <path d="M394 151h126v287H394z"/>
+    <path d="M548 205h93v233h-93z"/>
+    <path d="M677 168h118v270H677z"/>
+    <path d="M827 225h81v213h-81z"/>
+  </g>
+  <g opacity=".76">
+    <path d="M174 160h61l16 24h-93z" fill="#192338"/>
+    <path d="M421 122h68l21 29H403z" fill="#192338"/>
+    <path d="M707 142h58l23 26H685z" fill="#192338"/>
+  </g>
+  <g filter="url(#softGlow)" font-family="Arial, sans-serif" font-weight="700" letter-spacing="2">
+    <rect x="170" y="235" width="68" height="22" rx="4" fill="#f25cc3"/>
+    <text x="181" y="251" font-size="13" fill="#1a1125">TIDE</text>
+    <rect x="425" y="205" width="68" height="20" rx="4" fill="#5af0d7"/>
+    <text x="438" y="220" font-size="12" fill="#0f2430">NOVA</text>
+    <rect x="712" y="224" width="52" height="82" rx="6" fill="#ffc857"/>
+    <text x="730" y="274" font-size="13" fill="#20140f" transform="rotate(-90 730 274)">PIER</text>
+  </g>
+  <g fill="#70ffdf" opacity=".75">
+    <rect x="71" y="261" width="11" height="18" rx="2"/>
+    <rect x="98" y="303" width="11" height="18" rx="2"/>
+    <rect x="178" y="206" width="13" height="21" rx="2"/>
+    <rect x="223" y="292" width="13" height="21" rx="2"/>
+    <rect x="326" y="238" width="12" height="18" rx="2"/>
+    <rect x="444" y="174" width="13" height="20" rx="2"/>
+    <rect x="475" y="268" width="13" height="20" rx="2"/>
+    <rect x="584" y="232" width="12" height="18" rx="2"/>
+    <rect x="713" y="190" width="12" height="20" rx="2"/>
+    <rect x="754" y="323" width="12" height="20" rx="2"/>
+    <rect x="856" y="252" width="12" height="20" rx="2"/>
+  </g>
+  <path d="M0 368h960v72H0z" fill="#171c29"/>
+  <path d="M0 392h960" stroke="#33405a" stroke-width="8"/>
+  <path d="M0 414h960" stroke="#0f121b" stroke-width="8"/>
+  <g fill="#26344a">
+    <rect x="0" y="372" width="960" height="12"/>
+    <rect x="58" y="356" width="18" height="92"/>
+    <rect x="202" y="356" width="18" height="92"/>
+    <rect x="346" y="356" width="18" height="92"/>
+    <rect x="490" y="356" width="18" height="92"/>
+    <rect x="634" y="356" width="18" height="92"/>
+    <rect x="778" y="356" width="18" height="92"/>
+    <rect x="922" y="356" width="18" height="92"/>
+  </g>
+  <rect y="438" width="960" height="102" fill="url(#water)"/>
+  <g opacity=".42" stroke-linecap="round">
+    <path d="M58 468c68 22 136-22 204 0s136-22 204 0 136-22 204 0 136-22 204 0" stroke="#67ffe7" stroke-width="4"/>
+    <path d="M116 506c74 18 148-18 222 0s148-18 222 0 148-18 222 0" stroke="#ff6adf" stroke-width="3"/>
+    <path d="M0 487c56-14 112 14 168 0s112 14 168 0 112 14 168 0 112 14 168 0 112 14 168 0" stroke="#ffc857" stroke-width="2"/>
+  </g>
+</svg>

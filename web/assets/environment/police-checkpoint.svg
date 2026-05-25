@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Fictional harbor security checkpoint</title>
+  <desc id="desc">A non-real fictional civic security checkpoint with barriers, scanner arch, and stylized lights.</desc>
+  <defs>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#111721"/>
+  <path d="M30 419h452v46H30z" fill="#202a38"/>
+  <path d="M65 420l72-102h238l72 102z" fill="#151e2b"/>
+  <rect x="154" y="128" width="204" height="42" rx="10" fill="#263449"/>
+  <text x="185" y="156" fill="#d9f7ff" font-family="Arial, sans-serif" font-size="20" font-weight="700">HARBOR WATCH</text>
+  <path d="M142 366V177c0-26 21-47 47-47h134c26 0 47 21 47 47v189h-44V181c0-8-7-15-15-15H201c-8 0-15 7-15 15v185z" fill="#2b384c"/>
+  <path d="M208 192h96v158h-96z" fill="#0e141f"/>
+  <path d="M218 207h76v128h-76z" fill="#223149"/>
+  <path d="M236 221h40M228 249h56M236 277h40M228 305h56" stroke="#70ffdf" stroke-width="5" stroke-linecap="round" opacity=".7" filter="url(#glow)"/>
+  <g fill="#ffc857">
+    <rect x="68" y="333" width="150" height="38" rx="8"/>
+    <rect x="294" y="333" width="150" height="38" rx="8"/>
+  </g>
+  <g fill="#111721">
+    <path d="M88 333h34l-34 38H54z"/>
+    <path d="M156 333h34l-34 38h-34z"/>
+    <path d="M314 333h34l-34 38h-34z"/>
+    <path d="M382 333h34l-34 38h-34z"/>
+  </g>
+  <rect x="89" y="371" width="28" height="64" rx="5" fill="#303f55"/>
+  <rect x="395" y="371" width="28" height="64" rx="5" fill="#303f55"/>
+  <circle cx="133" cy="119" r="12" fill="#ff6adf" filter="url(#glow)"/>
+  <circle cx="379" cy="119" r="12" fill="#70ffdf" filter="url(#glow)"/>
+  <path d="M102 435h308" stroke="#56667c" stroke-width="7" stroke-linecap="round" stroke-dasharray="18 16"/>
+</svg>
